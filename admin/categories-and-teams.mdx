@@ -28,11 +28,58 @@ Categories group candidates by their age or educational level. To manage categor
     
     By default, these are set to 100. For normal festivals, you can ignore this and leave it at 100. 
     However, if candidates in the Senior category can only participate in 5 items (max 50 points) while Junior candidates can participate in 10 items (max 100 points), setting the correct `Candidate Max Point` ensures the system calculates the "Toppers" fairly based on percentages.
+
+    Skill toppers don't use these values. They use each skill's own max points. See [Set a skill's max points](/admin/skills#set-a-skills-max-points).
   </Step>
   <Step title="Create a New Category">
     To add a new category, use the **Template** option. You can select an existing category (like Junior) as a base template, rename it, and click **Create Category**.
   </Step>
 </Steps>
+
+---
+
+## Import max points for many categories
+
+Use this to set the max points of many categories at once from a spreadsheet.
+
+**Who can do it:** admins with the **Import** permission on Categories.
+
+1. Open the **Categories** page.
+2. Click **Import max points**.
+3. Download a file to start from:
+   - **Sample Excel** gives you an empty example.
+   - **Current max points** gives you the values that are set now.
+4. Fill in the file and save it as CSV or XLSX. It can have up to 500 rows.
+5. Upload the file.
+6. Check the preview. Each row shows **Ready** or an error. Rows with errors are skipped.
+7. Click **Save (n)**, where n is the number of rows that will be saved.
+8. On the result screen, see how many rows were **Uploaded**, **Saved** and **Failed**, with the reason for each failure. Click **Go to categories** to leave, or **Import another** to upload a new file.
+
+### Columns
+
+Use one row for each category.
+
+| Column | What to enter |
+| --- | --- |
+| `Category` | The category name. |
+| `Candidate Max Points` | The most a candidate can score in this category. |
+| `Team Max Points` | The most a team can score in this category. |
+| `Team Max Points Mode` | `Uniform` (one value for every team) or `Per team`. |
+| One column per team | Optional. The column header is the team name or display name. |
+
+### Set a different max for each team
+
+1. Add a column for each team you want to change. Use the team's name or display name as the header.
+2. Fill in a team's cell to set that team's own max. The category switches to **Per team**.
+3. Leave a cell blank to keep the current value.
+
+<Warning>
+  If a row's mode is `Uniform`, its team cells must be empty. A filled team cell on a `Uniform` row is an error. If a column header doesn't match any team or any column above, the whole file is rejected.
+</Warning>
+
+<Note>
+  If sync is on, category-level values (candidate max, team max and mode) are copied to your other sub-fests. Per-team values are not copied.
+</Note>
 
 ---
 

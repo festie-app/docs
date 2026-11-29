@@ -16,8 +16,8 @@ To generate an API key for your festival:
   <Step title="Verify Subscription Feature">
     Ensure your festival's plan includes the **Developer API** feature. If needed, upgrade to an eligible plan in **Billing**.
   </Step>
-  <Step title="Create API Key">
-    Enter a recognizable name for the key (e.g. `Stage-LED-Display` or `Mobile-App-Client`). Optionally choose an expiration date and time, then click **Create**.
+  <Step title="Generate the key">
+    Enter a recognizable name for the key (e.g. `Stage-LED-Display` or `Mobile-App-Client`). Optionally choose an expiration date and time, then click **Generate Key**. Keys made here return published data only. To read unpublished data, see the [Internal API](/api/internal/authentication).
   </Step>
   <Step title="Copy and Store Key Securely">
     Your raw API key will be displayed once. Copy and save it in your environment variables or secret manager.
@@ -64,7 +64,7 @@ sequenceDiagram
 import { NextResponse } from "next/server";
 
 export async function GET() {
-  const res = await fetch("https://api.festie.app/public-api/v1/summary?subFestSlug=arts-2026", {
+  const res = await fetch("https://public-api.festie.app/public-api/v1/summary?subFestSlug=arts-2026", {
     headers: {
       "X-API-Key": process.env.FESTIE_API_KEY!, // Safe on the server!
     },
@@ -82,13 +82,13 @@ Send your API key in the `X-API-Key` HTTP header with every request:
 
 <CodeGroup>
 ```bash cURL
-curl -X GET "https://api.festie.app/public-api/v1/subfests" \
+curl -X GET "https://public-api.festie.app/public-api/v1/subfests" \
   -H "X-API-Key: fst_live_abcdef1234567890" \
   -H "Accept: application/json"
 ```
 
 ```typescript TypeScript / JavaScript
-const response = await fetch("https://api.festie.app/public-api/v1/subfests", {
+const response = await fetch("https://public-api.festie.app/public-api/v1/subfests", {
   method: "GET",
   headers: {
     "X-API-Key": process.env.FESTIE_API_KEY!,
@@ -115,7 +115,7 @@ headers = {
 }
 
 response = requests.get(
-    "https://api.festie.app/public-api/v1/subfests",
+    "https://public-api.festie.app/public-api/v1/subfests",
     headers=headers,
 )
 response.raise_for_status()
@@ -130,7 +130,7 @@ print(data["data"])
 Festie protects API availability with a dual-layer quota mechanism:
 
 ### 1. Per-Minute Rate Limit
-Each key is allocated a per-minute rate limit (defaults to `60` requests per minute, or as configured in your festival key settings). If exceeded within a 60-second sliding window, the API responds with:
+Each key is allocated a per-minute rate limit (defaults to `120` requests per minute, or as configured in your festival key settings). If exceeded within a 60-second sliding window, the API responds with:
 
 ```json
 {

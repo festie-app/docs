@@ -27,7 +27,7 @@ Click the **Add Programme** button. You will go through several configuration ta
   - *Manual Score:* Admins input the raw scores given by the judges on paper, and the system calculates the result.
   - *Online Judgement:* Judges use a separate online portal to enter scores directly on their phones.
 - **Category:** The category this programme belongs to.
-- **Collections & Skills:** Group the programme into Collections (like "Stage" or "Off-stage") and tag it with Skills (like "Language" or "Athletics") for deep analytics later.
+- **Programme collections** and **Skills:** Group the programme into collections (like "Stage" or "Off-stage") and tag it with skills (like "Language" or "Athletics") for skill toppers and analytics. You can change both at any result status. See [Change collections and skills after results](#change-collections-and-skills-after-results).
 - **Concept Note:** A brief explanation of what the programme is about.
 
 ### 2. Registration Settings
@@ -51,6 +51,33 @@ You can change these later, even after scoring. See [Change score settings after
 - **Custom Order:** For certain sports or track events, you may need teams to perform in a specific order (e.g., Alpha Team first, Blue Team second). You can manually set the team appearance order here.
 
 Click **Save** once you've configured the settings. The programme will appear in your list.
+
+---
+
+## Send congratulations by WhatsApp
+
+After results are published, you can send candidates their results on WhatsApp from the **Programmes** page. You can do this for many programmes at once.
+
+**Before you start**
+
+- WhatsApp must be turned on for your festival, and **Result** messages must be turned on in the sub-fest WhatsApp settings.
+- You need permission to edit results.
+- At least one programme you select must have **Published** results. The button doesn't show otherwise.
+
+**Send congratulations**
+
+1. Go to **Programmes** and tick the programmes you want.
+2. In the toolbar, click **Send congratulations**. A dialog opens with the programmes that have published results. Programmes without published results are skipped. You see how many, for example "2 skipped (not published)".
+3. Click **Next**. To stop, click **Cancel**.
+4. Choose how to send:
+   - **Send with poster:** the result message plus the candidate's own poster. This is off until candidate posters are generated.
+   - **Send without poster:** the result message only.
+
+   The default follows the WhatsApp setting for sending posters.
+5. If some candidates already got a message, you see "X of Y already notified". They are skipped. To message them again, tick **Resend to notified**.
+6. Click **Send**. Click **Back** to go to the previous step.
+
+Messages are sent in the background. Follow the progress in the background jobs panel, as with **Notify result** on the results page. Only candidates with a WhatsApp number get a message.
 
 ---
 
@@ -98,6 +125,20 @@ To change them, archive the result first.
 <Note>
 **Judgement criteria** and **Judgement type** are not part of this. They stay locked once scores exist.
 </Note>
+
+---
+
+## Change collections and skills after results
+
+You can change a programme's collections and skills at any result status, even after results are **Checked to publish** or **Published**. The **Programme collections** and **Skills** fields in the programme form stay editable after **Draft**.
+
+You can also change them on the **Collections** page, on the **Skills** page, and with programme import.
+
+- Results and points don't change.
+- Only the toppers that use the change are marked **Needs regeneration**: toppers with a **Skill** dimension when skills change, and toppers grouped by that collection key when collections change.
+- Click **Regenerate** on those toppers to update them. See [Toppers](/admin/toppers#when-toppers-need-regeneration).
+
+See [Programme collections](/admin/programme-collections) and [Skills](/admin/skills).
 
 ---
 
