@@ -105,7 +105,8 @@
                   "admin/trophies",
                   "admin/toppers",
                   "admin/reports",
-                  "admin/billing"
+                  "admin/billing",
+                  "admin/backup-and-restore"
                 ]
               }
             ]

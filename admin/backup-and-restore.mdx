@@ -1,0 +1,117 @@
+---
+title: "Back up and restore a festival"
+description: "Save a full copy of your festival, download it, and restore it into a new festival."
+---
+
+A backup is a full copy of your festival. You can download it and keep it safe. On the Pro plan, you can restore it into a new, empty festival.
+
+## Who can do this
+
+Only the festival owner can back up and restore. Admins with roles don't see the **Backup** tab.
+
+## Create a backup
+
+Backups work on every plan, even if your plan has expired.
+
+1. Open your festival and go to **Settings**.
+2. Click the **Backup** tab. It's after **Plan**, **Usage** and **Payments**.
+3. In **Backups**, click **Create backup**.
+
+The new backup appears in the table. While it runs, **Status** shows the current step and a percentage. You can't start another backup until it finishes.
+
+The table shows each backup's **Created** date, **Status**, **Size**, **Records** and who made it (**By**). A backup can be **Pending**, **Running**, **Completed** or **Failed**.
+
+<Tip>
+  You can also press Ctrl K, type "Backup", and open the tab from search.
+</Tip>
+
+<Note>
+  Festie keeps your last 10 backups. Older ones are removed automatically.
+</Note>
+
+## Download or delete a backup
+
+To download a backup:
+
+1. Find a backup with the status **Completed**.
+2. Click the **Download** icon on its row.
+3. Pick a format from the menu.
+
+You can download a backup in four formats:
+
+- **Backup file (for restore)**: a file that ends in `.festie-backup`. Keep this file safe. It's the only file you can restore from.
+- **Excel**: a workbook with one sheet for each kind of data, like candidates, teams, programmes and results, plus a **festival** sheet.
+- **CSV (zip)**: a zip file with one CSV file for each kind of data. It opens in Excel or Google Sheets, and non-English names show correctly.
+- **JSON**: one file for developers or other tools.
+
+<Note>
+  Only the **Backup file (for restore)** can be restored. Excel, CSV and JSON are read-only copies. Use them to view your data, make reports or move data to another tool.
+</Note>
+
+Excel, CSV and JSON show your data as it's stored. Links between records appear as ids, which are long codes, not names.
+
+The download link works for a few minutes. If it has expired, click **Download** again.
+
+Very large tables may be cut at Excel's row limit, which is over a million rows. If that happens, a **_notes** sheet tells you which tables were cut.
+
+To delete a backup:
+
+1. Click the delete icon on its row.
+2. Click **Delete backup** to confirm.
+
+The backup is removed for good.
+
+## Restore a backup into a new festival
+
+Restore is available on the Pro plan only. On other plans, the **Restore** section shows **Upgrade to Pro**.
+
+You can only restore into an empty festival. It must have no candidates, programmes, judges, venues or teams yet. If the festival isn't empty, **Restore from backup** is turned off.
+
+1. Create a new festival.
+2. In the new festival, go to **Settings** and click the **Backup** tab.
+3. In **Restore**, click **Restore from backup**.
+4. Choose your `.festie-backup` file.
+5. Click **Next**.
+6. Read the warning. Restoring replaces this festival's setup with the backup, and you can't undo it.
+7. Click **Restore**.
+
+Progress shows in the **Restore** section. When it's done, you see:
+
+- The name of the festival the backup came from.
+- How many records were restored.
+- How many records were skipped.
+- How many people were not found, if some user accounts no longer exist.
+
+Click **Reload** to see your restored data.
+
+### What happens after a restore
+
+- Admins, members, judges and panel users get access to the new festival automatically. They sign in with the same accounts.
+- The new festival keeps its own name and web address.
+- You stay the owner.
+
+<Warning>
+  Only one backup or restore can run at a time in a festival.
+</Warning>
+
+Only backup files made by Festie can be restored. If a file was edited or damaged, you see **Invalid backup file**.
+
+## What's included
+
+A backup includes everything in your festival:
+
+- All sub-festivals, with their candidates, teams, categories, programmes, registrations, schedules, judges, scores, results and toppers.
+- Templates, the website, settings and roles.
+- Who has access: admins, members, judges, and team and volunteer panel accounts.
+
+A backup doesn't include:
+
+- Billing and payments
+- API keys and connected apps
+- Activity logs and AI chats
+- Pending invitations and share links
+- Certificate verification records
+
+<Warning>
+  Uploaded files, like images, logos and documents, aren't copied into the backup. A restored festival keeps using the original festival's files. If you rely on a restored copy, don't delete files from the original festival.
+</Warning>
