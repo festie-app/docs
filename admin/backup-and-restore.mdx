@@ -1,9 +1,9 @@
 ---
 title: "Back up and restore a festival"
-description: "Save a full copy of your festival, download it, and restore it into a new festival."
+description: "Save a full copy of your festival, download it, and restore it when you need to."
 ---
 
-A backup is a full copy of your festival. You can download it and keep it safe. On the Pro plan, you can restore it into a new, empty festival.
+A backup is a full copy of your festival. You can download it and keep it safe. On the Pro plan, you can restore it to bring your festival back to how it was.
 
 ## Who can do this
 
@@ -17,7 +17,7 @@ Backups work on every plan, even if your plan has expired.
 2. Click the **Backup** tab. It's after **Plan**, **Usage** and **Payments**.
 3. In **Backups**, click **Create backup**.
 
-The new backup appears in the table. While it runs, **Status** shows the current step and a percentage. You can't start another backup until it finishes.
+The new backup appears in the table. While it runs, **Status** shows how far it has got, like **85%**. You can't start another backup until it finishes.
 
 The table shows each backup's **Created** date, **Status**, **Size**, **Records** and who made it (**By**). A backup can be **Pending**, **Running**, **Completed** or **Failed**.
 
@@ -61,38 +61,47 @@ To delete a backup:
 
 The backup is removed for good.
 
-## Restore a backup into a new festival
+## Restore a backup
 
-Restore is available on the Pro plan only. On other plans, the **Restore** section shows **Upgrade to Pro**.
+Restore is available on the Pro plan only. On other plans, the **Restore** section shows **Pro plan only.** and an **Upgrade to Pro** button.
 
-You can only restore into an empty festival. It must have no candidates, programmes, judges, venues or teams yet. If the festival isn't empty, **Restore from backup** is turned off.
+You can restore into any festival. Restoring replaces all of the festival's current data with the data in the backup.
 
-1. Create a new festival.
-2. In the new festival, go to **Settings** and click the **Backup** tab.
+<Warning>
+  Restoring deletes all current data in this festival and loads the backup instead. Festie backs up your current data first, so you can go back to it if you need to.
+</Warning>
+
+1. Open the festival you want to restore into.
+2. Go to **Settings** and click the **Backup** tab.
 3. In **Restore**, click **Restore from backup**.
-4. Choose your `.festie-backup` file.
+4. Choose your backup file. It's the file that ends in `.festie-backup`.
 5. Click **Next**.
-6. Read the warning. Restoring replaces this festival's setup with the backup, and you can't undo it.
+6. Read the warning. You can click **Back** to choose a different file.
 7. Click **Restore**.
 
-Progress shows in the **Restore** section. When it's done, you see:
+### What happens during a restore
+
+- Festie first makes a backup of your current data. It appears in the **Backups** list like any other backup. If this backup fails, the restore stops and nothing in your festival changes.
+- The festival is locked for everyone until the restore finishes. This includes you, admins, judges, teams and volunteers. Every page shows a **Restoring festival** screen with the progress as a percentage and the message **Locked until it finishes.**
+- When the restore ends, the page reloads by itself.
+- If the restore fails, nothing is changed. Your festival keeps all the data it had before.
+
+When the restore is done, the **Restore** section shows:
 
 - The name of the festival the backup came from.
 - How many records were restored.
 - How many records were skipped.
 - How many people were not found, if some user accounts no longer exist.
 
-Click **Reload** to see your restored data.
-
 ### What happens after a restore
 
-- Admins, members, judges and panel users get access to the new festival automatically. They sign in with the same accounts.
-- The new festival keeps its own name and web address.
+- Admins, members, judges and panel users from the backup get access automatically. They sign in with the same accounts.
+- The festival keeps its own name and web address.
 - You stay the owner.
 
-<Warning>
-  Only one backup or restore can run at a time in a festival.
-</Warning>
+<Note>
+  Only one backup or restore can run at a time in a festival. While one is running, **Restore from backup** is turned off.
+</Note>
 
 Only backup files made by Festie can be restored. If a file was edited or damaged, you see **Invalid backup file**.
 
