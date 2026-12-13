@@ -60,24 +60,28 @@ After results are published, you can send candidates their results on WhatsApp f
 
 **Before you start**
 
-- WhatsApp must be turned on for your festival, and **Result** messages must be turned on in the sub-fest WhatsApp settings.
+- In the sub-fest WhatsApp settings, turn on **Enable WhatsApp Notifications** and **Enable Result Notifications**.
 - You need permission to edit results.
-- At least one programme you select must have **Published** results. The button doesn't show otherwise.
+- To send, at least one programme you select must have **Published** results.
 
 **Send congratulations**
 
 1. Go to **Programmes** and tick the programmes you want.
-2. In the toolbar, click **Send congratulations**. A dialog opens with the programmes that have published results. Programmes without published results are skipped. You see how many, for example "2 skipped (not published)".
+2. In the toolbar, click **Send congratulations**. If none of the selected programmes has published results, WhatsApp result messages are off, or Festie is still checking or cannot check the WhatsApp settings, an error toast tells you why you can't proceed. Otherwise, the dialog lists the programmes with published results and shows how many were skipped.
 3. Click **Next**. To stop, click **Cancel**.
 4. Choose how to send:
    - **Send with poster:** the result message plus the candidate's own poster. This is off until candidate posters are generated.
    - **Send without poster:** the result message only.
 
-   The default follows the WhatsApp setting for sending posters.
+   Festie selects **Send with poster** by default when the WhatsApp setting is on and a poster is available.
 5. If some candidates already got a message, you see "X of Y already notified". They are skipped. To message them again, tick **Resend to notified**.
-6. Click **Send**. Click **Back** to go to the previous step.
+6. Click **Send**. While Festie starts the job, the button shows **Queuing…**. Click **Back** to go to the previous step before sending.
 
-Messages are sent in the background. Follow the progress in the background jobs panel, as with **Notify result** on the results page. Only candidates with a WhatsApp number get a message.
+If Festie is still checking recipients, the check fails, a request is already in progress, or there are no eligible recipients, an error toast explains what happened when you click **Send**.
+
+Candidates need a valid WhatsApp number and a published result with a position or grade. If you selected **Target Categories** in the sub-fest WhatsApp settings, the programme must be in one of those categories.
+
+Follow the send in the background jobs panel.
 
 ---
 
