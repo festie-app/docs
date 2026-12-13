@@ -65,6 +65,7 @@
                 "group": "Setup",
                 "pages": [
                   "admin/dashboard",
+                  "admin/apps-and-plugins",
                   "admin/categories-and-teams",
                   "admin/position-and-grade-criteria",
                   "admin/judgement-criteria",

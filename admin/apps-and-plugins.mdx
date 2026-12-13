@@ -1,0 +1,76 @@
+---
+title: "Apps and plugins"
+description: "Enable WhatsApp for your festival, choose sub-fest notifications and check message activity."
+---
+
+Open **Apps** in your festival. The **Apps** tab lists connected and available apps together. Festival owners also see **Plugins**, where they can turn on WhatsApp for the festival.
+
+## Find an app or plugin
+
+Press **Ctrl K** and type the name of an available or connected app. Select the result under **Apps** to jump to its card. Festival owners can also search for **WhatsApp** and select the result under **Plugins**.
+
+If you have access to **AI Assistant**, search for it by name and select it to open the assistant panel.
+
+## Enable WhatsApp
+
+1. As the festival owner, open **Apps → Plugins**.
+2. Turn on the **WhatsApp** switch if it’s off.
+3. Open the sub-fest and choose **Plugins → WhatsApp**. You need WhatsApp view access to see the page and edit access to complete setup.
+
+If you see **Overview**, your sub-fest is already set up. Open **Notifications** to review your saved choices.
+
+## Set up a new sub-fest
+
+1. In **Get started**, click **Continue**. Messages come from Festie’s WhatsApp number.
+2. In **Notifications**, choose the updates you want and click **Continue**.
+3. In **Preferences**, turn on **Enable WhatsApp Notifications**. Open a notification type to adjust its options and preview a sample message. Click **Save Changes** for each edit. Topic rejections save automatically.
+4. Return to the list and click **Continue**. In **Activate**, review your choices and click **Activate WhatsApp**.
+
+## Choose which updates to send
+
+Open **Plugins → WhatsApp → Notifications** in the sub-fest. The main switch and topic rejection switch save immediately. For other changes, click **Save Changes**.
+
+Open a notification type to see a sample message to the right of the settings on desktop or above them on mobile. Previewing a message sends nothing. In **Result Notifications**, turn **Send poster with result** on or off to see the sample change before you save.
+
+- **Results**. Choose eligible categories, whether to include a poster by default and where the result button leads. A custom link must include `{chestno}`. See [Send congratulations](/admin/programmes#send-congratulations-by-whatsapp).
+- **Substitutions**. Choose whether to notify team managers of approvals, rejections or both.
+- **Programme and topic registrations**. Set categories for each type. Choose whether to send updates when registration opens, when you schedule it or both.
+- **Topic rejections**. Notify team managers when a topic submission is rejected.
+
+## Choose who receives result notifications
+
+You need WhatsApp view access to open the plugin and edit access to save the recipient choice.
+
+1. In the sub-fest, go to **Plugins → WhatsApp → Notifications**.
+2. Open **Result Notifications**.
+3. Under **Result notification recipient**, choose an option.
+   - **Candidate only** is the default. It uses the candidate's WhatsApp number.
+   - **Parent only** uses the parent's WhatsApp number.
+   - **Candidate first, parent as fallback** uses the parent's WhatsApp number if the candidate's number is missing or invalid.
+4. Click **Save Changes**.
+
+Festie uses one destination per candidate for each result. It skips the candidate if the selected option has no valid number. The choice applies to **Send congratulations**, **Notify result** and **Send Notifications** from a result archive, with or without a poster.
+
+If your sub-fest is linked to others through **Settings → Syncing rules** at the festival level, the **WhatsApp** rule controls where the choice is saved. **Sync on** copies it to the linked sub-fests. With **Ask every time**, choose **Sync** to copy it or **Only here** to save it locally. **Sync off** saves it locally. Syncing the recipient choice preserves existing contact records, category targeting and WhatsApp setup.
+
+## Check message activity
+
+For one sub-fest, open **Plugins → WhatsApp → Overview**. For the whole festival, the owner can open **Apps → Plugins** and click **View analytics** on the **WhatsApp** card. The **WhatsApp analytics** page opens with festival activity and daily and monthly plan usage.
+
+Choose **7 days**, **30 days** or **90 days**. The chart groups messages by day in UTC and excludes sign-in codes.
+
+| Metric | Meaning |
+| --- | --- |
+| **Sent** | The provider accepted the message. Delivery and read status are unconfirmed. |
+| **Failed** | The send failed. Check **Failures and skips** for the reason. |
+| **Pending** | The message is waiting for a send outcome. |
+| **Skipped** | Festie skipped the send, for example because the festival reached its quota. |
+| **Credits** | The number of message credits used. |
+
+Use **Notification types** to see which updates account for the activity. Festival totals may exceed the sum of the sub-fests. **Subfests and website** also includes website posters and older messages marked **Unassigned**.
+
+## Pause messages
+
+To pause one sub-fest, turn off **Enable WhatsApp Notifications** in its **Notifications** tab.
+
+To pause all sub-fests and website poster messages, the festival owner can turn off the **WhatsApp** switch in **Apps → Plugins**. Festie hides the sub-fest plugin and keeps your preferences. Pending messages skipped during the pause won't be sent when you enable WhatsApp again. Sign-in codes continue to work.
