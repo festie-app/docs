@@ -12,6 +12,14 @@ Programmes represent the actual competitions happening in your festival (e.g., E
 
 Navigate to `Subfest > Programmes` to view, add, or import your programmes.
 
+## Filter programmes on desktop
+
+1. Open your subfest and select **Programmes**.
+2. Hover over a filter below the search bar to see its options. You may see placeholder rows while the options load.
+3. Click the filter to keep it open. Choose your options and click **Apply**.
+
+Click **Cancel** to discard your changes or **Clear filters** to show all programmes matching your search.
+
 ---
 
 ## Adding a Programme Manually
@@ -70,18 +78,20 @@ After results are published, you can send result messages on WhatsApp from the *
 2. In the toolbar, click **Send congratulations**. If none of the selected programmes has published results, WhatsApp result messages are off, or Festie is still checking or cannot check the WhatsApp settings, an error toast tells you why you can't proceed. Otherwise, the dialog lists the programmes with published results and shows how many were skipped.
 3. Click **Next**. To stop, click **Cancel**.
 4. Compare the two sample WhatsApp messages. Select the preview for the format you want.
-   - **Send with poster** sends the result message with the candidate's **Candidate Result Poster**. Generate the poster first.
+   - **Send with poster** sends the result message with the candidate's **Candidate Result Poster** when available. Generate at least one poster first. Candidates without a poster receive the result message alone.
    - **Send without poster** sends only the result message.
 
    Festie selects **Send with poster** by default when the WhatsApp setting is on and a poster is available.
-5. If some candidates already got a message, you see "X of Y already notified". They are skipped. To message them again, tick **Resend to notified**.
+5. **Already notified** counts messages that WhatsApp accepted. Festie skips those recipients by default. To message them again, tick **Resend to notified**.
 6. Click **Send**. While Festie starts the job, the button shows **Queuing…**. Click **Back** to go to the previous step before sending.
 
 If Festie is still checking recipients, the check fails, a request is already in progress, or there are no eligible recipients, an error toast explains what happened when you click **Send**.
 
 Each candidate needs a published result with a position or grade and a valid number under your [result notification recipient setting](/admin/apps-and-plugins#choose-who-receives-result-notifications). If you selected **Target Categories** in the sub-fest WhatsApp settings, the programme must be in one of those categories.
 
-Follow the send in the background jobs panel.
+In the floating panel, look for **Result notifications**. The job shows how many messages are pending while WhatsApp processes or retries them. It shows a completed send once WhatsApp accepts every message in the job. If any messages could not be sent, it shows how many were unsent.
+
+To message one programme, open its published result from **Results** and click **Notify result**. Follow the job in the same panel.
 
 ---
 
