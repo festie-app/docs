@@ -3,57 +3,94 @@ title: "Users & Roles"
 description: "Manage who has access to your festival, create custom roles, and assign team managers."
 ---
 
-You can delegate festival management by adding other users and assigning them specific roles, like Team Managers, Judges, or Volunteers. 
+Choose an admin role for someone who needs specific permissions. For team managers, judges and volunteers, use the panel for their job.
 
 ## Prerequisites
 
-- The user you want to invite must have already created a Festie account using their email address.
-- If you are adding a Team Manager, your Teams must already be created.
+- For a festival-only admin role, the person needs an existing Festie account. If you assign a sub-fest role, you can invite someone without an account. Ask them to [register with the invited address](/getting-started/sign-in-and-account).
+- Create the team before assigning a **Team Manager**.
 
-Navigate to `Festival > Users` (or from the dashboard sidebar). You will see three main sections: **Festival Owners**, **Roles**, and **Users**.
+Open **Users** in the festival. Use **All Users** to find people and **Roles** to manage roles. Festival owners also see **Owners**.
 
----
+## 1. Share festival ownership
 
-## 1. Festival Owners
-If you created the festival, you are the primary owner. If you want to give another person full administrative ownership:
-1. Click **Add Owner**.
-2. Enter their registered Festie email address.
-3. Once added, they will appear as a "Shared Owner" and have the exact same full access as you do.
+The festival creator is the primary owner. Only the primary owner can add and remove shared owners.
 
----
+1. Open **Users** → **Owners** → **Add Owner**.
+2. Check the email addresses and select **Add Owner**. People with accounts immediately gain shared ownership and admin access to the sub-fests.
+3. Check **Active** for owners and **Invited** for pending invitations. People without accounts have seven days to register with the invited address.
 
-## 2. Managing Roles & Custom Roles
-Festie comes with several default roles: *Admin*, *Team Manager*, *Judge*, *Media*, and *Volunteer*. 
+If an email fails, check both lists before trying again. Learn how to [review requests and remove access](/admin/festival-management#review-requests-and-remove-access).
 
-If you need a specific type of access, you can create a **Custom Role**.
-For example, if you want a volunteer whose ONLY job is to manage Candidate data:
-1. Go to the **Roles** tab and click **Create Role**.
-2. Name it (e.g., `Candidate Volunteer`).
-3. Under permissions, grant *Read* and *Write* access strictly to the `Candidates` module, and leave everything else blank.
-4. Save the role. Users assigned this role will not be able to see or edit anything other than Candidates.
+## 2. Find people and check their access
 
----
+1. Open **Users → All Users** for the festival. To work on a single event in a festival with multiple events, open that sub-fest’s **Settings → Users**. Standalone festivals use festival **Users**.
+2. Search by person or open a section such as **Admins**, **Team Managers** or **Judges**. On mobile, use the section menu. **Judges** requires online judgement.
+3. Check **Active**, **Invited** and **Expired**. Use the role, sub-fest, panel or status filters where available.
 
-## 3. Adding Users & Team Managers
-To invite people to help run the festival, go to the **Users** tab (you can also access this via `Settings > Users`).
+Owners and admins with permission to manage users can make changes in their assigned area. View access alone lets you check assignments. If an import or invitation cancellation fails from a sub-fest, ask an owner or someone with festival-wide user management access to do it.
 
-<Steps>
-  <Step title="Add User">
-    Click **Add User** and enter their registered email address.
-  </Step>
-  <Step title="Select the Role">
-    Choose the role they should have (e.g., *Team Manager*).
-  </Step>
-  <Step title="Select the Team (For Team Managers)">
-    If you selected *Team Manager*, a new option will appear asking which team they manage. Select their specific team (e.g., *Green Team*).
-  </Step>
-  <Step title="Grant Access">
-    Click **Add Access**. The user will now have permission.
-  </Step>
-</Steps>
+## 3. Create or change an admin role
 
-## The Team Manager Dashboard Experience
+1. Open festival **Users → Roles → Add Role**.
+2. Enter a unique **Name** of 3–63 characters. **Description** is optional, up to 160 characters.
+3. Under **Festival**, choose **View** or **Manage** for the tools the person needs. You can only grant festival permissions you hold.
+4. Choose sub-fest permissions separately. **Start from preset** replaces the current sub-fest selection. **Full access** in this section selects every sub-fest permission.
+5. Use **Search permissions…** and expand an area. Review **View access**, **Add/edit/delete access** and **Extra permissions**. Editing and action permissions include the view access they need. Selecting a parent includes its children. Clearing its view access clears the area.
+6. Select **Create role**. Assign the role to people in the next step.
 
-When a user assigned as a **Team Manager** logs into Festie, they will see a completely different, restricted dashboard compared to an Admin.
-- They will only see options for Candidate Registration, Topic Registration, Substitutions, and Appeals.
-- They will **only** see the data and candidates belonging to their specific assigned team (e.g., Green Team). They cannot view or manage candidates from other teams.
+For example, to let a reviewer check candidate lists, give them view access to candidates and leave editing off. You can limit them to a particular team when you assign the role.
+
+To change a role for everyone who uses it, open its row menu and choose **Edit → Save changes**. To change one person’s access, edit their assignment instead. You can **Delete** an unused custom role. Fixed panels have their own access rules.
+
+## 4. Invite an admin
+
+1. Open **Users → All Users → Add User** (**Add** on mobile). Choose **Admin** and enter the email addresses.
+2. Choose a **Role**. For festival-only access, leave **Access to subfests** off. Otherwise turn it on and select individual events or **All subfests**.
+3. Expand each selected event to limit teams, categories, programmes or collections where available. Review every section before saving.
+4. Select **Add Access**. Existing users gain access immediately. New users with sub-fest assignments have seven days to register. If delivery fails, check **Active** and **Invited** before retrying.
+
+<Warning>
+  Leaving all admin restrictions blank gives access to everything the role allows in that event. Once you select any restriction, empty sections show no records. For example, selecting a team and leaving the programme section empty gives access to no programmes.
+</Warning>
+
+Owners cannot also receive a regular role. Each person can have one assignment per panel in a sub-fest and up to five distinct sub-fest panel types across the festival.
+
+## 5. Assign a panel
+
+1. Choose **Users → All Users → Add User**, select the user type and enter the email addresses.
+2. Select **Add** for each event and complete the assignment.
+
+   | Panel | What to choose |
+   | --- | --- |
+   | **Team Manager** | Choose one existing team in that event. Team access settings determine which tools the manager can use. |
+   | **Judge** | Choose the programmes to judge where offered. |
+   | **Stage Volunteer** | Choose **Stage venues (empty = all)**. A blank selection includes every stage venue. |
+   | **Stage Volunteer** and **Non-Stage Volunteer** | Under **Access (empty = all)**, choose teams, categories, programmes and collections. Leave the selection blank for all. |
+
+3. Select **Add Access** and check the person’s status.
+
+### Give someone festival-wide media access
+
+Open **Users → Media Managers → Add Media Manager**. Enter the email addresses and choose **Add**. Existing accounts get immediate access. New users have 14 days to register. Use the row menu to **Cancel invite** or **Remove** a media manager.
+
+## 6. Import several people
+
+1. Open **Import → Sample Excel** in the relevant user section. Use a CSV or XLSX file. Split longer lists into files of up to 200 rows. Only the first 200 rows are read.
+2. Choose **Upload**, then **Map**. Map each column once. Include **Email**, **Role** and **Sub-fest** as requested. Use **Team** for team managers, **Venues** for stage volunteers and **Categories** for admins where offered. Add media managers separately.
+3. In **Preview**, fix highlighted errors and duplicate combinations of email, event and panel.
+4. Select **Save** and check **Result**. Each row saves separately. Choose **Import another** with only the missing rows after correcting errors.
+
+**Non-Stage Volunteers → Import** uses a separate format. Include email and the sub-fest if shown. Optional columns include **Categories**, **Teams**, **Programs** and one column per collection key. Separate multiple values with commas or semicolons. Use programme codes when names repeat.
+
+## 7. Review requests and remove access
+
+- **Requests** — If available, open sub-fest **Settings → Users → Requests**. Choose **Approve**, select the role and any required team or applicable venues, then select **Approve** again. Choose **Reject** to decline.
+- **Change an assignment** — Open **Edit User** for an active user or editable invitation. Keep the assignments they still need and select **Save Access**.
+- **Cancel a pending invitation** — Select **Cancel Invitation** or select several pending entries and choose **Cancel Invitations**.
+
+<Warning>
+  Festival **Remove Access** clears the person’s festival admin role and every sub-fest assignment, even from a filtered list. In a sub-fest, it clears all panels in that event only. To remove just one panel, use **Edit User**.
+</Warning>
+
+To revoke access, check the festival or sub-fest, select one or more active users and choose **Remove Access**. Review **Media Managers** and **Owners** separately. You cannot remove yourself or an owner using regular user actions. To restore access, assign the role or panel again.

@@ -1,51 +1,74 @@
 ---
-title: "Billing & Subscriptions"
-description: "Upgrade from the trial plan, choose a subscription, apply coupons, and manage add-ons for your festival."
+title: "Billing and subscriptions"
+description: "Check usage, change a festival plan, confirm payments, download invoices and claim referral rewards."
 ---
 
-When you create a new festival, it starts on the default **Trial Plan**. To unlock full features and increase your limits, you will need to upgrade to a paid subscription.
+## Check your trial and limits
 
-## Prerequisites
+A new festival starts on a trial. Only [festival owners](/admin/users-and-roles) can open the festival's billing settings. If you're an admin, ask an owner to check the plan.
 
-- You are the owner or an admin of the festival.
-- You have access to a payment method that supports QR code scanning (UPI, etc.).
+1. Open the festival and select **Settings → Plan**. Check the status, expiry date and **Plan Limits**.
+2. Open **Usage** and select **Recalculate** to refresh counts across the festival. Check distinct users, candidates, programmes, sub-fests and storage. Website and WhatsApp quotas appear where available.
+3. Select **Resources** to open shared data or **Storage** to see what takes up space. Hidden files still count.
 
-## Upgrading Your Plan
+To free space, select **Clear** beside the file group and confirm with **Clear**. Clearing **Avatar originals** keeps cropped photos but limits future recropping. Clearing **Exports** removes finished files and leaves running exports alone. Save any files you need first.
 
-To change your plan or purchase an upgrade, navigate to `Festival > Billing` from the sidebar. 
+## Increase a limit
 
-<Steps>
-  <Step title="Select an Upgrade">
-    On the billing page, click the **Subscribe Now** or **Upgrade** button. You will see three main plans:
-    - **Basic Plan:** Ideal for normal, single-event festivals at schools or colleges.
-    - **Pro Plan:** Required if you are hosting multiple Sub Fests under one main festival.
-    - **Ultra Plan:** For large-scale or multi-level festivals.
-  </Step>
-  <Step title="Enter Billing Address & Phone Number">
-    Provide your billing address. You can use the default festival address or check the option to provide a custom billing address. **Ensure you include a valid phone number.**
-  </Step>
-  <Step title="Apply a Coupon Code">
-    If you received a discount coupon code from the Festie team, enter it here and click **Apply** to see your discounted total.
-  </Step>
-  <Step title="Make the Payment via QR Code">
-    Click **Continue**. The page will show that your subscription is "Pending" and display a **Payment QR Code**. 
-    Scan this code with your payment app and complete the transaction.
-  </Step>
-  <Step title="Confirm via WhatsApp">
-    After paying, click the **"I have Paid"** button. This will redirect you to WhatsApp to send a confirmation message to the Festie support team.
-  </Step>
-  <Step title="Wait for Approval">
-    Our team will verify the payment and approve your pending subscription. Once approved, refresh the page to see your new plan active!
-  </Step>
-</Steps>
+For example, if you're on Basic and need more candidate places for the same event, check the available add-ons before upgrading. Only Pro lets you add sub-fests.
 
-## Managing Limits and Add-ons
+1. On an active Basic or Pro plan, open **Plan → Add on**. Trial users need to upgrade first.
+2. Select a **+** increment for the limit you need. Compare **Base** with the extra amount. Use **Reset** to start over.
+3. Check **Summary** and the price before [paying](#confirm-the-amount-and-pay).
 
-Once your plan is active, the Billing page will display your **Usage Limits**, such as the maximum number of candidates and programmes allowed.
+## Upgrade or renew
 
-If you reach your limit (for example, you have 300 candidates but need to add 100 more):
-1. Click on **Add-ons**.
-2. Select the amount of additional quota you need (e.g., +100 Candidates).
-3. Proceed to checkout and complete the payment just like a regular subscription.
+1. Open **Settings → Plan** and choose the action for your plan.
+   - **Trial** — Select **Upgrade** for Basic or Pro, including after expiry.
+   - **Basic** — Select **Upgrade** for Pro. After expiry, you can also select **Renew** to keep Basic.
+   - **Pro** — Select **Renew** after expiry. Renewal uses the existing plan and billing cycle.
+2. When choosing a plan, check the features and available terms (**3 months**, **6 months** or **1 year**). Select **Continue**. For Ultra, **Contact sales** opens WhatsApp.
 
-Your usage statistics (how many candidates, users, and programmes you are currently using) are always visible on the Billing page so you can track your limits.
+<Warning>
+  Basic supports only one sub-fest. Activating Basic converts your festival to a standalone event. The sub-fest takes the festival name. Its web address uses the festival subdomain as the sub-fest identifier. Choose Pro if you need multiple sub-fests.
+</Warning>
+
+## Confirm the amount and pay
+
+1. If asked, select **Use festival address** or **Use custom billing address**. Check the country, state, address line 1, city, postal code and phone. Line 2 is optional. Select **Save this billing address** to reuse it when offered.
+2. If you have a **Coupon code**, enter it and select **Apply**. Look for **Applied** and **Coupon discount**. If rejected, check eligibility, expiry and usage limits.
+3. Review **Payable now**. If the total is zero, select **Continue** when shown. Otherwise follow the payment option you see.
+   - **Continue to Razorpay** — Complete payment in the window that opens and wait for verification.
+   - **Continue** with a pending payment — Scan the UPI QR code for the displayed amount or tap **Pay Now** on mobile. After paying, select **I've paid**. Attach payment proof to the WhatsApp draft and send it for verification. If **Activate** appears, use it to request activation through WhatsApp.
+4. Check **Plan** and **Payments**. Once active, verify the new dates, limits, features and each sub-fest's substitution settings.
+
+If you were charged but the plan still shows as pending, contact support before paying again or cancelling.
+
+## Change a pending request
+
+Only one plan change can be pending at a time. Other plan actions may be hidden until it's resolved.
+
+- Before paying for an initial selection, use **Change plan** to replace it.
+- To withdraw a pending change request, select **Cancel plan**. Your active subscription stays in place. Cancelling the request does **not** issue a refund.
+
+## Download an invoice
+
+1. Open **Settings → Payments** in the festival. Select **Invoice** for the payment.
+2. If a PDF exists, it opens directly. If prompted, complete the billing address and select **Download invoice**.
+
+For payment history across festivals you own, open your profile menu and select **Manage Account → Payments**. Choose **Add billing address** or **Change billing address**, then **Save**.
+
+## Refer an organizer
+
+1. Sign in and select the gift icon **Refer & earn** in the header when available.
+2. To personalize the link, select **Edit code**, enter a unique **Referral code** of up to 50 letters, digits, underscores or hyphens, and select **Save**. Share the updated link after any change.
+3. Select **Copy link** or **Share link**. Ask the new organizer to use it before registering. You can't refer yourself.
+4. Check **Referrals**. The organizer's first festival as an owner must have an active paid plan with a payment greater than zero. A trial doesn't qualify.
+5. When a reward appears, select **Open scratch card** and scratch it before expiry. Check **Wallet** for the one-time credit.
+
+### Request a payout
+
+1. When your balance reaches the UPI minimum, select **Get paid**.
+2. Choose **UPI** and enter your UPI ID, or choose **Bank transfer** and enter the account holder name, account number, IFSC code and bank name.
+3. Enter an **Amount** at least as large as the displayed minimum for that method and within your balance. Review the details and select **Submit request**.
+4. Your wallet balance decreases when you submit. Check **Payouts** for the status, transfer reference or rejection reason.

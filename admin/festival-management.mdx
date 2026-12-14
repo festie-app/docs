@@ -1,0 +1,111 @@
+---
+title: "Manage a festival and its sub-fests"
+description: "Edit festival details, share ownership, change the public address, and organize events and levels."
+---
+
+Open your festival from **Festivals**. Use the festival's **Settings** for changes that affect the whole festival. Open a sub-fest first to change just that event.
+
+## Edit festival or institution details
+
+Owners and people with permission to edit general festival settings can save these changes. If you can view the page but cannot save, ask an owner to check your access.
+
+1. Open **Settings** and select **General**. On a phone, choose **General** from the sections menu.
+2. Choose **Edit** beside the details you want to change.
+   - **Festival Details** includes **Festival Name** (2–255 characters), **Festival Logo**, **Motto** (up to 500 characters) and **Description**. Renaming a standalone festival also renames its event.
+   - **Institution Profile** includes **Institution Name**, **Website**, **Contact Email**, **Institution Logo**, country and address. Select a country. If you include a website or email, enter a complete web address or valid email address. Templates can use the institution logo.
+3. Select **Save**. If an error appears, reopen the section and check which details were saved before trying again.
+
+## Change the festival address
+
+Only an owner can change the subdomain. This changes both the public Festie address and the link you use to manage the festival.
+
+1. Open **Settings** → **General** → **Festival Configuration**.
+2. Edit **Subdomain**. Use 2–63 lowercase letters, digits or hyphens. Keep hyphens between letters or digits.
+3. Wait for the availability check. If the name is reserved or taken, try another. Select **Cancel** to keep the current address or **Update Subdomain** to save.
+4. Copy the new address, update bookmarks and share the new links with your team and visitors. For a standalone festival, the event's own link also changes.
+
+## Share ownership
+
+Only the primary owner can add and remove shared owners. A shared owner also gets admin access to the festival's sub-fests. For a narrower assignment, [give the person a role](/admin/users-and-roles).
+
+1. Open **Users** → **Owners** and select **Add Owner**.
+2. Enter one or more email addresses. Check each address before you select **Add Owner**. People with accounts receive access immediately.
+3. Check **Active** for owners and **Invited** for pending invitations. People without accounts have seven days to register with the invited address.
+
+If the email fails, check both lists before trying again. Some people may already have access or a pending invitation.
+
+### Review requests and remove access
+
+In **Users** → **Owners**, use **All** to see the full list or choose a filter.
+
+- **Invited** — Choose **Cancel invitation** to withdraw a pending invitation.
+- **Requests** — Choose **Approve request** to grant shared ownership or **Reject request** to decline. On a phone, use **Approve** or **Reject**.
+- **Active** — Choose **Remove shared owner**, then **Remove**. On a phone, open **Owner actions** → **Remove Owner**. You can't remove the primary owner.
+
+Removing shared ownership also removes the associated built-in Admin assignments in the sub-fests. Check any other roles separately if the person should no longer have access.
+
+## Change the festival type
+
+Owners can change how events are organized. The Basic plan supports only a standalone festival and hides the edit option.
+
+1. Open **Settings** → **General** → **Festival Configuration**.
+2. Beside **Festival Type**, choose **Edit**.
+3. Choose [the type that fits your event](/getting-started/create-your-first-festival) and select **Save Changes**.
+
+You can switch to **A single standalone festival** only if one sub-fest remains. That event takes the festival's name and uses the festival subdomain as its slug. Check its link after switching.
+
+## Create a sub-fest
+
+A standalone festival opens its dashboard from **Fest**. For other festival types, open **Subfests** to see the events you can access. Your festival may use a different name for sub-fests.
+
+Only owners can create sub-fests. Check **Settings** → **Plan** if you've reached your plan's limit.
+
+1. Open **Subfests** and select **+ Subfest**.
+2. Under **Basic Details**, enter **Name** (up to 120 characters) and optionally **Host** (up to 120 characters).
+3. Check **Slug** last. Changing the name regenerates this part of the event's link. Use 3–63 lowercase letters, digits or single internal hyphens, such as `river-arts`. Wait for the check to finish. Retry if the check fails. Choose another slug if it's reserved, already taken or belonged to a deleted sub-fest.
+4. Choose **Use Festival's Location** to copy the saved festival address when available. Otherwise, select a country and enter address line 1, state or region, city and postal code. Address line 2 is optional.
+5. Optionally set **Start Date** and **End Date**. The end date can be the same day as the start date or later.
+6. For a multi-level festival, [choose a parent](#organize-a-multi-level-festival).
+7. Select **Create**. The new sub-fest appears as **Active** with initial settings and admin access for festival owners.
+
+### Organize a multi-level festival
+
+Under **Hierarchy** → **Parent Subfest**, choose **No parent** for a root event. Choose an existing parent to place the new event one level below it. For example, create a district event first, then select it as the parent of two zone events. Both zones share a level.
+
+Open **Subfests** and switch between **Tree view** to check relationships and **Card view** to browse events. Choose the parent during creation. Dragging a card in the tree does not save a new parent. Setting up the hierarchy alone does not move winners between events.
+
+When at least two sub-fests share a level, look for **Syncing rules** to manage shared settings.
+
+## Edit a sub-fest
+
+1. Open **Subfests**. Search by name or change **All status** to **Active**, **Inactive** or **Archived**.
+2. Open the event's **Settings** → **General**. You need permission to edit sub-fest settings.
+3. Update **Subfest Name**, **Slug**, **Time Zone**, **Host**, location or dates, then select **Save**. Share the new event link if you changed the slug.
+
+In a standalone festival, changing the event name or slug also changes the festival name or subdomain.
+
+## Duplicate a sub-fest
+
+<Warning>
+  A copy can include candidates, registrations, programmes, schedules, judge assignments, scores, results and publication settings. If you need an empty event, create a new sub-fest instead.
+</Warning>
+
+For festivals with multiple events or levels, you can copy an event if you can edit its settings.
+
+1. Open the original event's **Settings** → **General** → **Duplicate Subfest**.
+2. Enter **New Subfest Name** and **New Subfest Slug**, then select **Duplicate**.
+3. Check **Duplicates** in the background jobs panel. If the copy fails, review the error before retrying.
+4. Open the copy and check its data, rules, templates and public visibility before sharing its link.
+
+## Check an inactive festival
+
+If a trial or paid plan expires, the festival can become inactive. Ask an owner to check **Plan** and **Payments** in festival **Settings** and review the [billing guide](/admin/billing).
+
+## Delete an event or the whole festival
+
+<Warning>
+  You cannot undo either deletion in Festie. Check the festival and event names before confirming.
+</Warning>
+
+- **One sub-fest** — If you can edit its settings, open the sub-fest's **Settings** → **General** → **Danger Zone**. Select **Delete Subfest**, type the exact sub-fest name and select **Delete Subfest** again. You return to the festival. You cannot delete the last remaining sub-fest. Standalone festivals hide this option.
+- **Entire festival** — As an owner, open the festival's **Settings** → **General** → **Danger Zone**. Select **Delete Festival**, type the festival name and select **Delete Permanently**. You return to **Festivals**.
