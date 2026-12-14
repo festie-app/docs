@@ -252,6 +252,7 @@
                 "group": "Setup",
                 "pages": [
                   "ml/admin/dashboard",
+                  "ml/admin/ai-assistant",
                   "ml/admin/categories-and-teams",
                   "ml/admin/position-and-grade-criteria",
                   "ml/admin/candidate-chest-number-rules",
