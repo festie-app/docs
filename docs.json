@@ -239,7 +239,8 @@
                   "ml/quickstart",
                   "ml/getting-started/sign-in-and-account",
                   "ml/getting-started/create-your-first-festival",
-                  "ml/getting-started/navigation-map"
+                  "ml/getting-started/navigation-map",
+                  "ml/getting-started/troubleshooting"
                 ]
               }
             ]
@@ -252,9 +253,13 @@
                 "group": "Setup",
                 "pages": [
                   "ml/admin/dashboard",
+                  "ml/admin/festival-management",
+                  "ml/admin/sub-fest-settings",
+                  "ml/admin/apps-and-plugins",
                   "ml/admin/ai-assistant",
                   "ml/admin/categories-and-teams",
                   "ml/admin/position-and-grade-criteria",
+                  "ml/admin/judgement-criteria",
                   "ml/admin/candidate-chest-number-rules",
                   "ml/admin/users-and-roles"
                 ]
@@ -268,6 +273,7 @@
                   "ml/admin/programmes",
                   "ml/admin/import-programmes",
                   "ml/admin/programme-collections",
+                  "ml/admin/skills",
                   "ml/admin/curbs"
                 ]
               },
@@ -277,7 +283,11 @@
                   "ml/admin/open-registration",
                   "ml/admin/registrations",
                   "ml/admin/topic-registration",
+                  "ml/admin/judge-management",
                   "ml/admin/judgement-sheets-and-call-letters",
+                  "ml/admin/event-operations",
+                  "ml/admin/volunteer-panels",
+                  "ml/admin/communication",
                   "ml/admin/schedules",
                   "ml/admin/schedule-conflicts"
                 ]
@@ -288,9 +298,11 @@
                   "ml/admin/results-entry",
                   "ml/admin/result-release",
                   "ml/admin/point-adjustments",
+                  "ml/admin/trophies",
                   "ml/admin/toppers",
                   "ml/admin/reports",
-                  "ml/admin/billing"
+                  "ml/admin/billing",
+                  "ml/admin/backup-and-restore"
                 ]
               }
             ]
@@ -334,6 +346,8 @@
                 "pages": [
                   "ml/media/content-files",
                   "ml/media/templates",
+                  "ml/media/screens",
+                  "ml/media/visitors",
                   "ml/media/public-website",
                   "ml/media/gallery-and-downloads"
                 ]
