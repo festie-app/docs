@@ -148,9 +148,9 @@ curl -X GET "https://public-api.festie.app/public-api/v1/summary?subFestSlug=art
 
 ---
 
-## List Topper Placeholders
+## Get available topper lists
 
-Topper placeholders represent the award categories configured in your festival (e.g., Overall Individual Champion, Junior Category Champion, Overall House Trophy). Query this endpoint to discover available placeholder IDs.
+Get the IDs of published topper lists in a subfest. Use a list ID to retrieve its rankings.
 
 ```http
 GET /public-api/v1/topper-placeholders
@@ -225,7 +225,7 @@ curl -X GET "https://public-api.festie.app/public-api/v1/topper-placeholders?sub
 
 ## Get Topper Entries
 
-Retrieve the computed rankings and awarded points for candidates or teams assigned to a specific topper placeholder.
+Retrieve the computed rankings and awarded points for candidates or teams assigned to a specific topper list.
 
 ```http
 GET /public-api/v1/toppers
@@ -235,7 +235,7 @@ GET /public-api/v1/toppers
 
 | Parameter | Type | Required | Description |
 | :--- | :--- | :--- | :--- |
-| `topperPlaceholderId` | `UUID` | Yes | **Required.** The UUID of the topper placeholder to fetch rankings for. |
+| `topperPlaceholderId` | `UUID` | Yes | **Required.** The UUID of the topper list to fetch rankings for. |
 | `subFestSlug` | `string` | No | Sub-festival slug. |
 | `subFestId` | `UUID` | No | Sub-festival identifier. |
 | `page` | `integer` | No | Pagination page number (default: `1`). |
@@ -310,7 +310,7 @@ curl -X GET "https://public-api.festie.app/public-api/v1/toppers?topperPlacehold
 
 ## Page Toppers (Aggregated Leaderboard)
 
-Retrieve all topper placeholders and their active ranking entries configured for a subfest or website page. This is the primary endpoint used by website leaderboards and stage walls to display multiple standings in one call.
+Retrieve all topper lists and their active ranking entries configured for a subfest or website page. This is the primary endpoint used by website leaderboards and stage walls to display multiple standings in one call.
 
 ```http
 GET /public-api/v1/page-toppers
@@ -322,8 +322,8 @@ GET /public-api/v1/page-toppers
 | :--- | :--- | :--- | :--- |
 | `subFestSlug` | `string` | Optional* | Sub-festival slug. |
 | `subFestId` | `UUID` | Optional* | Sub-festival UUID. |
-| `pageSlug` | `string` | No | Optional website page slug to filter placeholders assigned to that page. |
-| `placeholderId` | `UUID` | No | Optional placeholder ID filter. |
+| `pageSlug` | `string` | No | Optional website page slug to filter topper lists assigned to that page. |
+| `placeholderId` | `UUID` | No | Filter by topper list ID. |
 | `scopeType` | `string` | No | Optional scope type filter: `GLOBAL`, `CATEGORY`, `SECTION`, `TEAM`. |
 
 ### Example Request
@@ -429,7 +429,7 @@ curl -X GET "https://public-api.festie.app/public-api/v1/page-toppers?subFestSlu
 
 ## Topper Pages
 
-Retrieve website page structures that contain attached topper placeholders.
+Retrieve website page structures that contain attached topper lists.
 
 ```http
 GET /public-api/v1/topper-pages

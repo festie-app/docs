@@ -1,42 +1,15 @@
 ---
-title: "Toppers"
-description: "Review team and candidate toppers."
+title: "Topper Lists"
+description: "Review and update rankings for candidates, teams and sections."
 ---
 
-Toppers show leaders based on published or total result data.
+A topper list saves the rules for ranking candidates, teams or sections in a subfest. You can update the rankings without setting up the list again.
 
-## Topper placeholders
+Each row shows a rank, points and programme count. A new list can be empty until you enter results and regenerate the list.
 
-A topper placeholder is a saved leaderboard block in a subfest. It defines what
-kind of topper list Festie should prepare or show, such as top candidates, top
-teams, or top sections.
+## Review a topper list
 
-The placeholder is the configuration. Ranking entries are the actual rows inside
-that placeholder, such as first place, second place, points, programme count,
-candidate, team, section, or category details.
-
-Use topper placeholders when you want the same leaderboard to be regenerated,
-reviewed, filtered, or connected to public website sections without rebuilding
-the leaderboard setup each time.
-
-## Ranking entries
-
-Ranking entries are generated or maintained under a topper placeholder. They
-represent the current standings for that placeholder. For example, a Top
-Candidates placeholder can contain candidate rows with rank, points, programme
-count, and category context.
-
-If a topper placeholder has no ranking entries yet, it means the leaderboard
-block exists but Festie has no rows to show for it. This can happen before
-results are entered, before results are published, or before toppers are
-regenerated.
-
-## Prerequisites
-
-- Results are entered.
-- Result releases are published if you want public topper standings.
-
-In your subfest, click **Toppers** in the sidebar. Each topper list is a tab.
+You need access to **Topper Lists**. In your subfest, click **Topper Lists** in the sidebar. Open a list by selecting its tab. On a phone, tap the list name.
 
 <Steps>
   <Step title="Review published toppers">
@@ -45,8 +18,8 @@ In your subfest, click **Toppers** in the sidebar. Each topper list is a tab.
   <Step title="See all entered results when needed">
     Switch to **All programmes** to see standings that include entered results before publishing.
   </Step>
-  <Step title="Filter and search">
-    Use rank, limit, and search options to narrow the list.
+  <Step title="Filter a topper list">
+    Use the filters available for your list, such as category or skill. In **All programmes**, use **Rows** to limit the number of entries.
   </Step>
   <Step title="Update if requested">
     If Festie shows **Topper list is not updated.**, click **Update now**. To update one list, click **Regenerate**.
@@ -69,7 +42,7 @@ You need permission to download topper posters and certificates. Open a list in 
 2. On a desktop, choose **Poster** or **Certificate** on a visible ranking row to generate a file for that entry.
 3. Choose a template and click **Generate**. Download the file from **Downloads** when it is ready.
 
-To prepare a design, see [Find a topper template](/media/templates#find-a-topper-template).
+To prepare a design, see [Find a poster or certificate design for toppers](/media/templates#find-a-poster-or-certificate-design-for-toppers).
 
 ## Break ties
 
@@ -81,7 +54,7 @@ To change tie breakers, you need permission to edit topper lists.
 
 <Steps>
   <Step title="Open the topper list">
-    Click **Toppers** in the sidebar. To change an existing list, open its tab and click **Configure** in its menu. To start a new one, click **+ Add your own topper list**.
+    Click **Topper Lists** in the sidebar. To change an existing list, open its tab and click **Configure** in its menu. To start a new one, click **+ Add your own topper list**.
   </Step>
   <Step title="Turn off tied ranks">
     In **Tie Breaker**, turn off **Allow tied ranks**. The rules appear only when this is off.
@@ -128,19 +101,19 @@ The team's max is the skill's **Team max points**. If the skill is set to **Per 
 
 Points from common-category programmes count toward the candidate's own category.
 
-If no max is set, the percentage is 0 and that row is left out of the topper.
+If no max is set, the percentage is 0 and that row is left out of the topper list.
 
 Ranking works as before: highest first, and equal values share a rank, unless you turned off ties for candidate toppers. Only the top entries up to your limit are shown.
 
 <Note>
-  Existing toppers keep their old numbers until you regenerate them.
+  Regenerate existing topper lists to update their percentages.
 </Note>
 
 ## When toppers need regeneration
 
-Some changes don't change results or points, but they change which programmes a topper counts. Festie marks only the toppers they affect with **Needs regeneration**:
+Some changes don't change results or points, but they change which programmes count toward a topper list. Festie marks only the affected topper lists with **Needs regeneration**:
 
-- **Skills change** (a programme is added to or removed from a skill): toppers with a **Skill** dimension.
-- **Collections change** (a programme is added to or removed from a collection): toppers grouped by that collection key.
+- **Skills change** (a programme is added to or removed from a skill): topper lists with a **Skill** dimension.
+- **Collections change** (a programme is added to or removed from a collection): topper lists grouped by that collection key.
 
-This also applies to programmes whose results are checked or published. Click **Regenerate** on a marked topper to update it.
+This also applies to programmes whose results are checked or published. Click **Regenerate** on a marked topper list to update it.

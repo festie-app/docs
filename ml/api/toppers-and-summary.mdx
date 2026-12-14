@@ -89,9 +89,9 @@ curl -X GET "https://public-api.festie.app/public-api/v1/summary?subFestSlug=art
 
 ---
 
-## ടോപ്പർ കാറ്റഗറികൾ (Placeholders)
+## ലഭ്യമായ ടോപ്പർ ലിസ്റ്റുകൾ
 
-ഫെസ്റ്റിവലിൽ നിർവ്വചിച്ചിട്ടുള്ള ടോപ്പർ അവാർഡുകളുടെ ലിസ്റ്റ് (ഉദാ: കലാപ്രതിഭ, കലാതിലകം, ജനറൽ ചാമ്പ്യൻഷിപ്പ്) അറിയാൻ:
+സബ്‌ഫെസ്റ്റിൽ പബ്ലിഷ് ചെയ്ത ടോപ്പർ ലിസ്റ്റുകളുടെ ഐഡികൾ ലഭിക്കാൻ ഈ എൻഡ്‌പോയിന്റ് ഉപയോഗിക്കുക.
 
 ```http
 GET /public-api/v1/topper-placeholders
@@ -166,7 +166,7 @@ curl -X GET "https://public-api.festie.app/public-api/v1/topper-placeholders?sub
 
 ## ടോപ്പർ റാങ്കിംഗ് ലിസ്റ്റ് (Topper Entries)
 
-ഒരു പ്രത്യേക ടോപ്പർ അവാർഡിലേക്ക് (Placeholder) നിലവിൽ ഒന്നാമതോ തുടർന്നുള്ള സ്ഥാനങ്ങളിലോ ഉള്ള പ്രതിഭകളുടെയോ ടീമുകളുടെയോ പോയിന്റ് നില ലഭിക്കാൻ:
+ഒരു ടോപ്പർ ലിസ്റ്റിലെ മത്സരാർത്ഥികളുടെയോ ടീമുകളുടെയോ റാങ്കും പോയിന്റും ലഭിക്കാൻ:
 
 ```http
 GET /public-api/v1/toppers
@@ -176,7 +176,7 @@ GET /public-api/v1/toppers
 
 | Parameter | Type | നിർബന്ധമാണോ | വിവരണം |
 | :--- | :--- | :--- | :--- |
-| `topperPlaceholderId` | `UUID` | നിർബന്ധം | **നിർബന്ധം.** ടോപ്പർ പ്ലേസ്‌ഹോൾഡറിന്റെ UUID. |
+| `topperPlaceholderId` | `UUID` | നിർബന്ധം | **നിർബന്ധം.** ടോപ്പർ ലിസ്റ്റിന്റെ UUID. |
 | `subFestSlug` | `string` | അല്ല | സബ് ഫെസ്റ്റ് സ്ലഗ്. |
 | `subFestId` | `UUID` | അല്ല | സബ് ഫെസ്റ്റ് ഐഡി. |
 | `page` | `integer` | അല്ല | പേജ് നമ്പർ (ഡിഫോൾട്ട്: `1`). |
@@ -264,7 +264,7 @@ GET /public-api/v1/page-toppers
 | `subFestSlug` | `string` | നിർബന്ധം* | സബ് ഫെസ്റ്റ് സ്ലഗ്. |
 | `subFestId` | `UUID` | നിർബന്ധം* | സബ് ഫെസ്റ്റ് ഐഡി. |
 | `pageSlug` | `string` | അല്ല | വെബ് പേജ് സ്ലഗ് ഫിൽട്ടർ. |
-| `placeholderId` | `UUID` | അല്ല | പ്രത്യേക പ്ലേസ്‌ഹോൾഡർ ഐഡി. |
+| `placeholderId` | `UUID` | അല്ല | ടോപ്പർ ലിസ്റ്റ് ഐഡി. |
 | `scopeType` | `string` | അല്ല | സ്കോപ്പ്: `GLOBAL`, `CATEGORY`, `SECTION`, `TEAM`. |
 
 ### ഉദാഹരണം
@@ -370,7 +370,7 @@ curl -X GET "https://public-api.festie.app/public-api/v1/page-toppers?subFestSlu
 
 ## ടോപ്പർ പേജുകൾ (Topper Pages)
 
-ടോപ്പർ പ്ലേസ്‌ഹോൾഡറുകൾ നൽകിയിട്ടുള്ള വെബ്‌സൈറ്റ് പേജ് ഘടനകൾ ലഭിക്കാൻ:
+ടോപ്പർ ലിസ്റ്റുകൾ നൽകിയിട്ടുള്ള വെബ്‌സൈറ്റ് പേജ് ഘടനകൾ ലഭിക്കാൻ:
 
 ```http
 GET /public-api/v1/topper-pages
