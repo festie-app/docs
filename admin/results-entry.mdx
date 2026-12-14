@@ -88,41 +88,17 @@ Festie removes the edited totals and regenerates the results from the judge scor
 
 ## Mark a programme to review
 
-Use this to flag a programme that is scored but needs a second look before you generate its results. Flagged programmes get a **To review** badge, and you can filter the Results page to see only them.
+Flag a programme for a second look before or after generating results. You need **Mark to review** permission in the admin panel. Judges and team managers can't mark programmes from their panels.
 
-**Who can do this:** admins whose role has the **Mark to review** permission ("Flag evaluated programmes to review."). Roles that can already manage results get it automatically. Judges and teams can't.
+1. In **Results**, open **Scored** for an **Evaluated** programme or **Generated** for a programme with **Results generated**.
+2. Open the programme and select **Mark to review** in the drawer header. The **To review** badge appears on the card and in the drawer.
+3. After checking the programme, select **Mark as resolved** to remove the badge.
 
-**When it is available:** the programme is **Evaluated** (scored, results not generated yet). The button doesn't show for other programmes.
+To update several programmes, choose **Select**, tick the programmes and use **Mark to review** or **Mark as resolved** in the bottom bar. Only **Evaluated** and **Results generated** programmes can receive a new flag.
 
-### Mark one programme
+On **All**, **Scored** or **Generated**, set **To review** to **Yes** to see flagged programmes or **No** to hide them.
 
-1. Go to `Subfest > Results`.
-2. Open an **Evaluated** programme.
-3. In the drawer header, click **Mark to review**.
-
-The **To review** badge appears next to the status badge on the programme card and at the top of the drawer. The **Mark to review** button becomes a filled **Mark as resolved** button. Click it to remove the flag.
-
-The **⋯** (More actions) menu in the header holds other actions: **Judgement** (change the judgement type), **History** and **Score settings**. It does not hold the review buttons.
-
-### Mark several programmes
-
-1. Go to `Subfest > Results` and click **Select**.
-2. Tick the programmes.
-3. In the bar at the bottom, click **Mark to review** or **Mark as resolved**.
-
-Programmes that are not **Evaluated** are skipped.
-
-### Show only flagged programmes
-
-Use the **To review** filter in the filter row on the Results page, after **Position Allowed**. Choose **Yes** to see only flagged programmes, or **No** to hide them.
-
-This filter only shows on the **All** and **Scored** tabs. It is most useful on the **Scored** tab.
-
-### When the flag clears
-
-- Festie clears it when results are generated for the programme.
-- Festie clears it when you remove the scores and the programme goes back to **Draft**.
-- Saving scores again does **not** clear it. Click **Mark as resolved** yourself.
+Saving scores again keeps the flag. Generating results clears it. If the generated result still needs checking, mark the programme again. Removing scores and returning to **Draft** also clears the flag.
 
 <Note>
   The flag belongs to one sub-festival. It is not copied to other sub-festivals when you sync settings.
