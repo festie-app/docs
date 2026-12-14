@@ -1,16 +1,9 @@
 ---
-title: "Programmes & Settings"
-description: "Create and configure individual or group programmes (competitions) with detailed rules."
+title: "Programmes and settings"
+description: "Create an individual, group or team competition, control who enters and choose how to score it."
 ---
 
-Programmes represent the actual competitions happening in your festival (e.g., Essay Writing, 100m Dash). Because every competition has unique rules, Festie provides extensive settings to configure them.
-
-## Prerequisites
-
-- Categories and Teams are set up.
-- You know the specific rules for the competition (limits, scoring, team participation).
-
-Navigate to `Subfest > Programmes` to view, add, or import your programmes.
+Open a sub-fest and select **Programmes**. You need permission to add programmes. Editing individual settings, importing and uploading concept notes can require separate access. If you cannot find a programme, clear your filters and ask an owner to check which categories you can access.
 
 ## Filter programmes on desktop
 
@@ -20,47 +13,56 @@ Navigate to `Subfest > Programmes` to view, add, or import your programmes.
 
 Click **Cancel** to discard your changes or **Clear filters** to show all programmes matching your search.
 
----
+Use **Table view** or **Column view**, adjust **Columns** and choose **Export** for a copy of the list. On mobile, use **Select** to pick programmes and **Done** to leave selection mode.
 
-## Adding a Programme Manually
+## Add a programme
 
-Click the **Add Programme** button. You will go through several configuration tabs:
+1. Set up [categories](/admin/categories-and-teams). Choose **Add Programme** (**Add** on mobile). The first screen only asks for **Basic Details**.
+2. Enter **Programme Code** and **Programme Name**. Add an optional **Concept note** to explain the competition.
+3. Choose **Programme Type**. **Individual** is the default for solo entrants. **Group** registers several candidates together. **Team** requires teams to be enabled and automatically registers each eligible team once, without individual members.
+4. Choose **Judgment Type**. With **Manual Result** (default), enter the outcome directly. With **Manual Score**, enter the judges’ marks. **Online Judgment** lets judges score in their portal if your plan includes it.
+5. Check **Category**. The first option may already be selected. Add **Programme collections** and **Skills** if available.
+6. Click **Create** to return to the list. For a spreadsheet or another sub-fest, see [Import programmes](/admin/import-programmes).
 
-### 1. Basic Details
-- **Programme Code:** A unique identifier for the programme. For example, a Junior Song might be `JN-01` or `F01`.
-- **Programme Name:** The official name of the item.
-- **Programme Type:** Choose **Individual** (candidates participate alone) or **Group** (candidates participate as a team of 3, 4, etc.).
-- **Judgement Type:** How will the results be recorded?
-  - *Manual Result:* Admins directly input who came 1st, 2nd, 3rd.
-  - *Manual Score:* Admins input the raw scores given by the judges on paper, and the system calculates the result.
-  - *Online Judgement:* Judges use a separate online portal to enter scores directly on their phones.
-- **Category:** The category this programme belongs to.
-- **Programme collections** and **Skills:** Group the programme into collections (like "Stage" or "Off-stage") and tag it with skills (like "Language" or "Athletics") for skill toppers and analytics. You can change both at any result status. See [Change collections and skills after results](#change-collections-and-skills-after-results).
-- **Concept Note:** A brief explanation of what the programme is about.
+<Warning>
+Use a fresh code for an independent event, such as **SONG-JR** and **SONG-SR**. A new code counts toward your plan limit. An existing festival code links the same programme, sharing its code, name, type and concept note. You cannot link it twice in one sub-fest. To change type, every linked programme must be in **Draft** without registrations or results.
+</Warning>
 
-### 2. Registration Settings
-- **Open Registration:** Choose if registration is open immediately.
-- **Topic Registration:** Enable this if candidates must register a specific topic (e.g., Speech Topic) prior to the event.
-- **Substitution Rules:** Define if team managers are allowed to swap candidates later due to medical or other reasons.
+## Set participation and registration rules
 
-### 3. Participant Settings (Curbs & Limits)
-- **Min/Max Limits:** Set the minimum and maximum number of candidates/groups a team can field for this programme. For no limit, leave them as `0`.
-- **Team Eligibility:** By default, "All Teams can participate" is checked. If this is a restricted event, uncheck it and specify which teams are allowed.
-- **Category Eligibility:** By default, only candidates from the selected Category can participate. For "General" events where anyone can join, uncheck this box and specify the allowed categories.
+Use **Edit Programme** and **Update** to change basic details. For other options, open the programme, select **Settings**, make your changes and click **Save**.
 
-### 4. Score Settings
-- Turn on **Enable Position** and **Enable Grading** if this event awards positions or grades, then pick the **Position Criteria** and **Grade Criteria** to use.
-- **Point Percentages:** You can control how many points are actually awarded. If a 1st place gives 10 points, but you want the candidate to receive 0 points (perhaps it's a fun event), you can set **Position Candidate Point %** to `0`. You can set the candidate and team percentages for position and grade independently.
+1. In **Registration**, change **Programme Registration** from **Off** to **Open now** or **Schedule** with **Start** and **End**. If entrants need a topic, enable **Requires Topic Registration** and set its window separately.
+2. Leave **Use Default Substitution Rules** on to follow the sub-fest. Otherwise set **Allow Substitution**, **Substitution Timing** and the fallback closing time for an unscheduled event.
+3. Under **Participants**, set **Participants per team** for individuals, or **Groups per team** and **Participants per group** for groups. Use **No limit** or positive whole numbers. The maximum must equal or exceed the minimum. Team entries have no member limits.
+4. To restrict teams or sections, turn off the corresponding **No restriction** option and choose a subset. Selecting all or none leaves entry unrestricted.
+5. **Default category participation** admits the assigned category or all members of a common category. Turn it off to select **Allowed Categories** yourself.
+6. With teams enabled, open **Code Letter**, turn on **Enable Generation** and choose **Letters** or **Numbers** under **Mode**. Set **Members Per Team Per Turn** to at least one. Leave **Team Order** blank for random order. Recheck the order if you restrict eligible teams.
 
-You can change these later, even after scoring. See [Change score settings after evaluation](#change-score-settings-after-evaluation).
+## Plan rounds and scoring
 
-### 5. Call Letter Settings
-- **Generation Mode:** Choose whether the system should generate call letters using Alphabets (A, B, C) or Numbers (1, 2, 3).
-- **Custom Order:** For certain sports or track events, you may need teams to perform in a specific order (e.g., Alpha Team first, Blue Team second). You can manually set the team appearance order here.
+1. Under **Duration**, leave **Rounds** at **None** for a single event. Set **Overall** time or time **Per participant** (initially 45 minutes). Keep **Ring warning at (minutes)** below the duration.
+2. For **Elimination** or **Cumulative**, enter at least two rounds. Set each round’s name, minutes, judgment, criteria and ties there instead of on the **Judgment** tab. Cumulative rounds require scores, so you cannot use **Manual Result**. Returning to **None** removes the rounds. Round type and count lock once marks or results exist.
+3. Under **Score**, check **Enable Position** and **Enable Grading** (both initially on), choose criteria and review candidate and team percentages for each. Switching manually to **Group** or **Team** sets the candidate share to 0% and team share to 100%. **Individual** sets each to 100%. For groups, check whether to divide points equally where offered.
+4. Click **Save**. After scoring, check [what you can still change](#change-score-settings-after-evaluation).
 
-Click **Save** once you've configured the settings. The programme will appear in your list.
+## Change several programmes or remove a programme
 
----
+1. Select programmes and click **Settings**. In **Bulk Programme Settings**, tick only the fields you intend to change.
+2. Click **Review Changes** and remove unwanted settings or programmes. Click **Apply Settings**. Check individual failures before retrying.
+3. If changes sync to other sub-fests, verify the copies. Categories and teams match by name and collections by key and value. Check skills and sections separately.
+
+To remove one programme, choose **Delete Programme**. For several, select them and click **Delete**. Check the sync destinations before confirming. Every selection must be accessible and in **Draft**. Deletion removes the link here and can affect matching codes in synced sub-fests. Removing the last active link retires the shared programme.
+
+## Update concept notes
+
+1. Choose **Upload Concept Note** (**Concept Note** on mobile). Choose **Enter Manually**, or use **Upload Document (PDF, TXT, DOCX)** or **Paste Text** followed by **Analyze & Draft with AI**.
+2. Check the programme matches and edit each draft. Use **Load More** for more programmes.
+3. Clear filters and review all loaded notes before **Save Changes (n)**. Saving includes loaded rows hidden by filters. Blank notes can clear existing notes across linked sub-fests.
+
+## Find programmes across sub-fests
+
+As an owner, switch to the festival and use **Ctrl K** to open **Global Programmes**. Search by name or code, filter by type and use **Save as** to keep the view. Each row or mobile card shows the linked sub-fests. **Export** downloads the current page as CSV. Increase the page size or export each page separately for a longer list.
 
 ## Send congratulations by WhatsApp
 
@@ -158,7 +160,7 @@ See [Programme collections](/admin/programme-collections) and [Skills](/admin/sk
 
 ## Judgment settings
 
-Judgment settings control how judges score a programme and how ties are handled. Open a programme and go to **Settings** > **Judgment**.
+Judgment settings control how judges score a programme and how ties are handled. For a programme without rounds, open **Settings** > **Judgment**. For multiple rounds, edit each round under **Duration**.
 
 You need permission to edit programme settings to change them.
 

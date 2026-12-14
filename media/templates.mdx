@@ -1,11 +1,9 @@
 ---
-title: "Customizing Templates"
+title: "Customize templates"
 description: "Design custom certificates, ID cards, judgement sheets, and posters."
 ---
 
-You can fully customize the look and feel of the documents Festie generates to match your festival's branding.
-
-Open your festival, go to **Media**, and click **Templates**.
+At festival level, open **Templates** or find it with **Ctrl K**. Media managers can use their **Templates** page. You need template editing access to change a design. Frame editing access is limited to frame designs.
 
 Choose a section at the top of **Templates**.
 
@@ -29,29 +27,56 @@ When you start from **Blank Canvas**, use **Poster type** or **Certificate type*
 
 ---
 
-## Editing Existing Templates
+## Create, import or reuse a design
 
-1. In **My Templates**, select a category and open a saved design. To start with a preset, open **Explore** and select **Use design** on a preset.
-2. **Backgrounds & Colors:** You can upload a new background image and change the page background colour, or make it transparent. See [Change the page background](#change-the-page-background).
-3. **Logos:** You don't need to manually place your logo on every template; the system will automatically inject your festival's logo when generating the document.
-4. **Text & Content:** You can edit the static text on the template.
+1. In **My Templates**, choose the correct category and **New Template** → **Blank Canvas**. Choose a type, name and page size. To reuse a preset, select **Explore** → **Use design**.
+2. To convert artwork, choose **Import PSD / AI** instead. Select your PSD or Illustrator file, **Template Type** and **Template Name**. Choose **Import & Convert Template**. Wait for conversion, then check fonts, images, layers and field bindings.
+3. Open a saved design with **Edit Template**. Use **Duplicate** to keep the original. You can also rename or delete a design. Check which sub-fests use it before deleting.
 
-<Warning>
-  You will see "Variables" in the text like `$1`, `$2`, or `$3`. **Do not delete or change these variables.** The system uses them to inject the actual candidate names, chest numbers, and programme names when the document is generated.
-</Warning>
+## Share designs and signatures
 
----
+1. In a festival template's menu, choose **Available to sub-fests**. Choose **All sub-fests** or **Selected sub-fests** and pick at least one. Check **Sub-fests can customize** if local edits are allowed, then **Save**.
+2. Open **Signs** → **Add Signature**. Choose **Signature Image**, enter **Person Name** and **Designation**, and use the arrows to set the order. Remove obsolete signatures and choose **Save changes**.
+3. Add the corresponding signature and logo fields to your layout. Check them in the preview for the intended sub-fest.
 
-## Creating a Custom Template
+## Add text, photos and fields
 
-If you want a completely unique design from scratch:
-1. In **My Templates**, select a category, then click **New Template** and choose **Blank Canvas**.
-2. Give it a name and select the paper size (e.g., ID Card Size).
-3. Upload your custom background image.
-4. Drag and drop data fields (like Candidate Name, Team, QR code) wherever you want them to appear over your background.
-5. Save the template. It will now be available as an option whenever you download ID cards or certificates!
+1. Click an item to add it in the centre or drag it into place. Choose **Text** for a fixed heading. Double-click to edit specific words. Select the box itself to change the whole text layer. Use **More** for case, spacing and vertical alignment.
+2. In the font picker, use **Upload fonts** for up to 120 WOFF, WOFF2 or TTF files at once, up to 10 MB each. Select the family and an available weight. If a weight is missing, upload the corresponding font file.
+3. Use **Fields** to insert changing values such as candidate name or photo. Select a filter when prompted. For a programme certificate, **Add verification block** places verification information on the design.
+4. For a fixed logo or photo, use **Uploads**. Under **Fit**, **Fill & crop** covers the box, **Fit inside** keeps the whole image visible and **Stretch** changes its proportions.
+5. To clip an image to an outline, open **Elements** → **Frames**. Choose a preset, draw an outline with **Custom**, or start **From image**. Drop a photo or image field onto the frame. Select **Crop**, move and zoom the image, then choose **Done**.
 
----
+## Arrange the page
+
+Search **Layers** and drag items into stacking order. Select **Position** for precise coordinates, width, height and rotation. Use **Lock** to protect a layer and **Unlock** before changing it. Right-click for copy, paste, duplicate and order actions.
+
+Select multiple layers to align them or **Group** them. With three or more, distribute the space horizontally or vertically. Use **Ungroup** to edit them separately. Turn on rulers in the zoom controls and use **Undo** or **Redo** to review changes.
+
+## Add a QR code or barcode
+
+1. In **Elements**, choose a **QR code** or **Barcode** style. Select the code to edit it. For QR codes choose **Edit QR**.
+2. Under **Content**, enter a fixed value or choose a field. Set **Used when empty** where available. Avoid using a common fallback for a code that must identify one person.
+3. Check dot and background contrast and keep space around a QR logo. For a barcode, choose **Barcode type**, check **Show numbers** and leave room around the bars.
+4. Review **Scan check**. Check the code on a sample print at the intended size before printing the batch.
+
+## Build a table or repeated layout
+
+1. Choose **Elements** → **Tables**, select a preset and open **Edit table**. Set up columns and rows. For a sheet, open **Table Eligibility Rules** when you need to limit which entries appear.
+2. Select a cell and Shift-click another to extend the range. Use **Merge cells** for a shared heading and **Unmerge cells** to separate it. Check the top-left cell first because its content is shown. Review merges after moving columns.
+3. Adjust borders, padding, wrapping and row heights. For a growing table, enable **Push layers below** to move content below it as it expands.
+4. Use **Overflow new page** for long lists. Check **Repeat header on next pages** and the margins. Preview a list long enough for a second page.
+5. For repeated cards, select only text, shapes and images together and turn on **Repeat per row** where available. Choose **Down** or **Across**, **Gap** and **Max copies**. Use **Hide empty lines** for optional details. For **Down**, use **Move whole** to keep an item together, **Fit lines** to break between rows or **Split text** to continue long text on the next page. Check page breaks in a generated file with a long entry.
+
+Sheets and ID cards can have several design pages. Select the page background to add, duplicate, move or delete pages. Certificates and posters use one design page. Eligible sheet plans also show **Remove watermark** in **Settings**.
+
+## Preview, save and recover changes
+
+1. Check layer warnings for missing fields. **Sample values** shows examples when visible layers contain fields. Choose **Preview** and select the intended sub-fest to check real records. Frame designs omit this data preview.
+2. **Export preview** saves the active page as a PNG. For personalized files, use [document generation](/admin/judgement-sheets-and-call-letters).
+3. Use **Save** or **Ctrl S** (**Cmd S** on Mac). Turn on **Autosave** to save edits as you work. If you see **Offline changes** or **Save failed**, keep the editor open, reconnect and select **Retry save**. Wait for saving to finish before leaving.
+
+On a phone, tap a layer to show its tools and open panels from the bottom. Use the preview image option to check the current page. Use a larger screen for the full condition strip.
 
 ## Show ranks as 1st, 2nd, 3rd
 
@@ -110,7 +135,6 @@ Every page has a background colour. It is white by default. You can pick another
 You can also change it in these places:
 
 - In the toolbar, click **Edit** to open the background panel. Pick a colour from the **Document colors** list. This panel also lets you add, replace or remove a background image.
-- Click the page settings button in the top bar and use **Page background**.
 - When you create a new template, set **Page Background** in the create dialog.
 
 When the page is transparent, the editor shows a grey checkerboard behind your design. The checkerboard only appears in the editor. It is never printed or exported.
@@ -130,9 +154,9 @@ The template thumbnail in your template list shows the page colour. It is see-th
 
 ## Use conditions to pick a design
 
-A template can have several conditions. Each condition has its own design and a rule that says which items it is for. For example, winners can get one certificate design and everyone else another. Anyone who can edit templates can set conditions.
+Where supported, a template can have several conditions. ID cards omit the condition strip. Each condition has its own design and a rule that says which items it is for. For example, winners can get one certificate design and everyone else another. Anyone who can edit templates can set conditions.
 
-The conditions show as cards on the right of the editor. Click a card to edit its design.
+On desktop, select a card on the right to edit its design. Drag cards to put specific rules first. The card menu also lets you duplicate or delete a condition.
 
 1. Open a template in the editor.
 2. To add a condition, click the **+** button below the cards (**Add condition**).
@@ -198,7 +222,7 @@ Select a shape on the page, then click **Edit** in the left panel. The **Shape**
 - **Opacity**.
 - **Corner radius**: rectangles only.
 
-Drag the handles to resize or rotate a shape. Shapes stretch freely, so you can make a wide hexagon or a tall star. Your PDF or image export looks exactly like the shape in the editor.
+Drag the handles to resize or rotate a shape. Shapes stretch freely, so you can make a wide hexagon or a tall star. Check the result in **Preview** before printing.
 
 <Note>
   The **Frames** section uses the same outlines. A frame holds an image inside the outline. A shape is a filled outline with no image.

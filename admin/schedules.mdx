@@ -1,90 +1,61 @@
 ---
-title: "Scheduling & Auto-Scheduling"
-description: "Assign times, venues, and judges manually or use AI Auto-Scheduling."
+title: "Build and publish a schedule"
+description: "Set up venues, schedule programmes and rounds, review conflicts and publish selected changes."
 ---
 
-Festie provides a powerful scheduling interface to organize when and where your programmes happen, and who will judge them. You can do this manually or let our AI handle it.
+In the sub-fest, open **Schedule**. You need schedule editing access. Importing, automatic scheduling and publication can require additional permission. **Edits stay in draft until you publish them.** Other users keep seeing the published schedule.
 
-## Prerequisites
+## Add venues
 
-- Programmes are created.
-- You have added your Venues and Judges in the Schedule settings.
+1. Open **Venues** → **Add Venue**. Enter **Name** and any **Location**, **Capacity**, **Display Order**, **Description** and facilities.
+2. Click **Create Venue**. Choose **Edit** for corrections. Review affected slots before using **Delete** on one or more venues.
+3. For a list, choose **Import**. When importing from the festival, choose **All** or at least one sub-fest.
 
-Navigate to `Subfest > Schedule`.
+## Import venues
 
----
+1. Open **Schedule** → **Venues** → **Import**. Festival owners can also press **Ctrl K** at festival level and choose **Global Venues**.
+2. Download **Sample Excel**. Use CSV or XLSX and split larger lists into files of up to 250 rows. Only the first 250 are processed.
+3. Map **Name** for each venue. Optionally include **Description**, **Location**, **Capacity** and **Display order**. Use whole numbers for capacity and order. Choose **Override existing** only if you want to update matching venues.
+4. Select **Preview**, check the rows and choose **Save**. Review **Saved**, **Skipped** and **Failed** before correcting and retrying rows.
 
-## 1. Manual Scheduling Views
+## Print one venue or judge schedule
 
-You have three main views to manually build your schedule:
+1. In **Schedule** → **Venues** or **Judges**, open the relevant row. Check for scheduled programmes. You need at least one to export. To correct venue details, choose **Edit** → **Save Changes**.
+2. Choose **Export PDF** to print or save that schedule.
+3. For a judge's scoring sheet, choose **Download sheet**. In **Download Judge Sheet**, select a template and choose **Generate**. Check **Downloads**. If the action is missing, ask the organizer to check judge sheet download access.
 
-### Calendar View
-This is a standard calendar interface.
-- **Drag and Drop:** Grab an unscheduled programme and drop it onto a time slot.
-- **Adjust Duration:** Click and drag the bottom of the programme block to extend or reduce its duration.
-- **Edit Details:** Click a scheduled programme to assign the Venue and Judges.
+## Coordinate multiple sub-fests
 
-### Column View
-This view shows each day as a separate column.
-- **Insert Breaks:** You can click the `+` button to quickly insert a Lunch Break or Tea Break between programmes.
-- **Adjust Times:** You can tweak times and see how it pushes the rest of the day's schedule down.
+If an organizer shares a festival schedule link, open it with festival schedule access. Standalone festivals use the sub-fest editor. If changes fail even though you see editing tools, ask the owner to check your festival schedule editing access.
 
-### Table View
-If you prefer a spreadsheet-like experience, the Table view lets you rapidly type in the Start Time, Duration, Venue, and Judges row by row.
+1. Choose **All** or a sub-fest tab. Narrow the list by programme type, category or collection.
+2. Place, move or remove slots at venues available to the event. For programmes with rounds, **Schedule rounds separately** replaces the combined slot. **Schedule rounds together** replaces the individual slots and uses the first slot's venue. Check each time and venue after a change, especially if you see an error.
+3. Open each affected sub-fest to add breaks and [publish the changes](#publish-selected-changes).
 
----
+## Place programmes and breaks
 
-## 2. Assigning Judges (Lead & Substitute)
+1. Open **Schedule** → **Editor**. Choose **Table view** or **Column view**. On mobile, open **More actions** for **Import**, **Export** and **Auto Schedule**.
+2. In schedule settings, set **Gap between programmes (minutes)**, **Start time** and **End time**. Set **Colour cards by** to **Venue** or **Category** and click **Save**.
+3. Choose **Show panel**, select a programme or round and enter the date, time and duration. Check the duration if the editor supplies 30 minutes. Choose a venue and judges. Click **Add**. Avoid scheduling the whole programme alongside its rounds.
+4. To reschedule, open the slot and change its time or use **Remove** before adding a replacement. Select several slots to assign or remove judges or a venue together.
+5. For a break, name the block, choose a date for a date-specific block and set times that end by midnight.
 
-When you assign judges to a programme, you can give them specific roles:
-- **Normal Judge:** A standard evaluator.
-- **Lead Judge:** If there is a tie in scores, the system will prioritize the marks given by the Lead Judge to break the tie.
-- **Substitute Judge:** A backup judge assigned just in case the primary judge cannot make it. If the primary judge is absent, the Admin can quickly promote the Substitute to a Normal Judge.
+## Import a schedule
 
----
+1. Select **Import** → **Sample Excel**. Prepare up to 500 rows in CSV or XLSX. Check the sub-fest time zone first.
+2. Map **Programme Code**, **Scheduled Date**, **Scheduled Time** and **Duration (Minutes)**. Add **Venue** and **Judges** where needed. For blocks, include **Type** and **Name**.
+3. Check **Preview**, correct invalid rows and click **Import**. Wait for the background job to finish. Check **Failed** and correct those rows before retrying.
 
-## 3. Conflict Checker
+## Generate a draft automatically
 
-When scheduling manually, it's easy to accidentally schedule the same student in two different venues at the exact same time. 
-To prevent this, go to `Registrations > Conflict Checker`. Select any two programmes, and the system will warn you if the exact same candidate or judge is booked for both simultaneously.
+1. Choose **Auto Schedule** (beta). Under **Scope**, select **Unscheduled only** to keep existing slots or **Include existing schedules** to let those slots move.
+2. Under **Days**, click **Add schedule day**. Set working hours under **Timing**, then set **Gap**. In **Breaks & sessions**, choose **Add break** or **Add session** as needed.
+3. Choose **Venues** and click **Add rule**. For a programme, collection, category or type, use **Must use** for a required venue or **Prefer** if alternatives are acceptable.
+4. Choose **Generate now**. You can **Cancel generation**. Review **Conflicts** and unplaced programmes. Adjust your constraints and **Regenerate**, **Discard draft** or choose **Apply schedule** to transfer the proposal to the editor. Applying does not publish it.
 
----
+## Publish selected changes
 
-## 4. Auto-Scheduling (AI Beta)
-
-If you don't want to schedule manually, you can use Festie's AI Auto-Scheduler.
-
-<Steps>
-  <Step title="Start Auto-Scheduler">
-    Click the **Auto Schedule** button. Select whether you want to schedule all unprogrammed events or just specific selected ones.
-  </Step>
-  <Step title="Set Global Times">
-    - Define the default duration for a programme (e.g., 30 mins).
-    - Define the gap between programmes (e.g., 10 mins).
-    - Define your global breaks (e.g., Lunch from 1:00 PM to 2:00 PM).
-  </Step>
-  <Step title="Set Daily Working Hours">
-    Tell the AI when the festival starts and ends each day (e.g., 9:00 AM to 10:00 PM) and select which Venues are available.
-  </Step>
-  <Step title="Add Custom Rules">
-    You can tell the AI specific rules, for example:
-    - *Duration Rule:* "All Group programmes must be 45 minutes long."
-    - *Venue Rule:* "All Senior Category programmes MUST happen at Stage A."
-  </Step>
-  <Step title="Generate">
-    Provide any custom text instructions to the AI if needed, and let it generate a complete conflict-free schedule for you!
-  </Step>
-</Steps>
-
----
-
-## 5. Importing Schedules (Excel / CSV)
-
-You can import bulk schedule entries using a spreadsheet:
-
-1. Navigate to `Subfest > Schedule > Import`.
-2. Download the sample Excel template or prepare your `.xlsx` or `.csv` file with Programme Code, Scheduled Date/Time, Duration (Minutes), and Venue.
-3. Upload the file and verify column mappings.
-4. Preview rows in the interactive grid, correct any validation errors, and click **Import**.
-5. **Timezone Awareness**: All uploaded dates and times are interpreted in the **Subfest setting's configured timezone** (`Subfest Settings > Timezone`). Any spreadsheet date fractions are rounded to the exact nearest minute to eliminate truncation discrepancies.
-
+1. [Check for conflicts](/admin/schedule-conflicts) in the editor’s draft and fix any overlaps.
+2. Click **Publish**. All changes are selected initially. Deselect programmes and blocks that are not ready.
+3. Review every slot for each selected programme, including removals, before confirming. Publication replaces the whole published schedule for that programme. Excluded programmes retain their previous published slots.
+4. If a time changes later, edit the draft, check again and publish that programme again.

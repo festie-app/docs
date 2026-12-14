@@ -1,49 +1,39 @@
 ---
-title: "Curbs (Limits)"
-description: "Define participation limits for candidates to ensure fair competition rules."
+title: "Set participation limits"
+description: "Use curbs to limit entries, flag shortfalls and investigate blocked registrations."
 ---
 
-Curbs allow you to define strict participation rules for your festival. For example, you might have a rule that a single candidate can only participate in a maximum of 3 programmes, or that they can only choose 1 language song out of 3 options.
+Open **Programme** → **Curbs** in your sub-fest. Ask the owner for editing access to change a curb or import access to upload a spreadsheet.
 
-## Prerequisites
+## Set quick category limits
 
-- Categories and Programmes are fully set up.
-- If your limits apply to a specific group of programmes (like "Stage" events), the Programme Collection must be created first.
+You can set these limits before creating programmes.
 
-Navigate to `Subfest > Programmes > Curbs`.
+1. Select **Quick Category Limits**. Find the category row. Use **Total** for all its programmes or a [collection](/admin/programme-collections) column for a particular value, such as Stage.
+2. Under **Min**, choose **Not required** or **Required** and enter a minimum. Under **Max**, choose **No limit** or **Limit** and enter a maximum.
+3. Choose whether to refuse excess registrations or **Allow & flag in report**. Select **Save**. To remove a limit, set the minimum to **Not required** and maximum to **No limit** and save.
 
-## Creating a Curb Rule
+## Create a custom curb
 
-Click the **Create Curb** button to add a new limit.
+For example, to let each junior enter only one of three song contests, choose Junior under **Applicable Categories**, pick all three programmes and set the candidate maximum to 1.
 
-<Steps>
-  <Step title="Name and Description">
-    Give the curb a descriptive name, such as `Max 3 Stage Programmes` or `Junior Candidate Limit`.
-  </Step>
-  <Step title="Applicable Categories">
-    Select which candidate categories this rule applies to. 
-    - If the rule only applies to *Juniors*, select only Junior. 
-    - If the rule applies to everyone, select all categories (Junior, Senior, Higher Secondary, etc.).
-  </Step>
-  <Step title="Target Options (Candidates or Teams)">
-    Choose whether this limit applies to individual **Candidates** or to the **Team** as a whole.
-    - Set the **Minimum** (e.g., `1`) and **Maximum** (e.g., `3`). 
-    - *Note: A maximum value of `0` means unlimited.*
-  </Step>
-  <Step title="Mandatory Curb">
-    Check the **Mandatory** box if this rule must be strictly enforced during registration. If checked, the system will prevent team managers from adding candidates who exceed the limit.
-  </Step>
-  <Step title="Scope Type (What programmes does this limit?)">
-    You have a few ways to target the limit:
-    
-    1. **Use Filters (All Matching Programmes):** This is the most common. You can limit based on:
-       - *Programme Category:* (e.g., limit only applies to Junior programmes).
-       - *Collections:* (e.g., select the `Stage` collection to limit them to 3 Stage events only).
-       - *Programme Type:* (e.g., select `Individual` if the limit doesn't apply to group events).
-    
-    2. **Pick Specific Programmes:** Use this for very specific choices. For example, if you have *Malayalam Song*, *English Song*, and *Arabic Song*, and a student is only allowed to pick 1 out of the 3. You can select "Pick Specific Programmes", choose those 3 exact songs, and set the Max limit to 1.
-  </Step>
-  <Step title="Save">
-    Click **Save** to enforce the curb immediately across the registration system.
-  </Step>
-</Steps>
+1. Select **Create Curb**. Give it a name and optionally a description.
+2. Choose at least one **Applicable Categories** entry. This decides whose entries count. **Programme Scope** decides which contests count.
+3. Use **Pick programmes** for a fixed list or **Filters** to match programme categories, collections or types. **Filters + extra programmes** includes both the matches and your additional selections. A custom curb must match at least one programme.
+4. Set limits for **Candidates**, **Teams** or both. Use positive numbers, keep the minimum at or below the maximum and disable unused limits.
+5. Select **Strict** to block registrations above the maximum or **Flexible** to allow them and flag the violation. A minimum shortfall appears in reports.
+6. For minus points, use **Default** to follow [Point Adjustment rules](/admin/point-adjustments), **Off** to skip deductions or **Custom** to choose positive points per missing or extra entry and who receives the deduction. Select **Create**.
+
+To change a curb, open it and select **Update** after editing. If you turn a quick limit into a custom rule, manage it from the curb list. **Delete** permanently removes selected rules. Check the [sync destinations](/admin/sub-fest-settings#sync-changes-between-sub-fests) before confirming an individual change.
+
+## Resolve a blocked registration
+
+Check **Candidate Curb Report** and **Team Curb Report** for overlapping limits. Each individual entry and group membership counts for the candidate. For the team, each individual entry or whole group counts once. Team-type programmes use the programme category.
+
+Check existing entries before retrying [registration](/admin/registrations), a substitution or an import. Withdraw an incorrect entry or ask the organizer to correct the rule. Raising the candidate limit alone cannot resolve a team limit.
+
+## Generate or import several curbs
+
+- **Auto-Curb Generator** — Enter instructions or upload a PDF, then select **Generate Curbs**. You can **Cancel**. Check the draft categories, programmes, limits and enforcement, edit them and select **Create Curbs** with the count.
+- **Import Curbs** — Download **Sample Excel**. Upload CSV or XLSX with **Curb Name** and **Applicable Categories**. Only the first 250 rows are selected. Map optional scope, programme categories, collections, programme type, programme codes, candidate and team minimums and maximums, **Mandatory** and **Violation Message**. **Override Existing** matches by name. Check **Preview**, select **Save** and retry failed rows only.
+- **Import from sub-fest** — Festival owners can select another sub-fest in the same festival. Check category names, collection keys and values and programme codes in the preview. Override existing rules only if intended. Review skipped rows after import.

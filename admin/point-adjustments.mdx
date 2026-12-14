@@ -1,35 +1,30 @@
 ---
-title: "Point adjustments"
-description: "Add bonus or penalty points for teams and candidates."
+title: "Appeals and point adjustments"
+description: "Review appeals, record bonuses and deductions, and check automatic penalties."
 ---
 
-Point adjustments let you add or subtract points outside the normal result flow.
+## Review an appeal
 
-## Prerequisites
+1. With appeal editing access, open **Notifications** → **Appeals** and filter by **Pending**.
+2. Read the request and check the team, programme, candidate and relevant records. Add optional **Remarks** explaining your decision.
+3. Select **Approve** or **Reject**. Only the requester can cancel a pending appeal. Approval records the decision. If the points need to change, make the correction separately.
 
-- Teams and candidates exist.
-- You know the reason for the adjustment.
+## Add or revoke points
 
-Open `Subfest > Results > Point Adjustment`.
+1. With adjustment editing access, open **Results** → **Point Adjustment** → **Point Adjustment**. Choose **Add Bonus** to award points or **Add Negative** to deduct them.
+2. Under **Apply To**, select a candidate, a team or both. Check whose total should change. Link a programme if applicable.
+3. Enter a positive **Points** value for either action. To deduct three, choose **Add Negative** and enter 3. Give a **Reason**, add **Remarks** if useful and select **Save**.
+4. Check **Summary** and [topper lists](/admin/toppers). To correct a record, choose **Edit**. To stop counting one or more adjustments, select them and choose **Revoke**. Revoked entries can't be edited.
 
-<Steps>
-  <Step title="Choose the target">
-    Select whether the adjustment applies to a team, a candidate, or both.
-  </Step>
-  <Step title="Select the record">
-    Choose the candidate or team. Link a programme if the adjustment belongs to a specific programme.
-  </Step>
-  <Step title="Choose add or subtract">
-    Select whether points should be added or removed.
-  </Step>
-  <Step title="Enter points and reason">
-    Add the point value and a reason for the adjustment.
-  </Step>
-  <Step title="Save the adjustment">
-    Save and verify the points update.
-  </Step>
-</Steps>
+## Import adjustments
 
-<Warning>
-  Point adjustments can change rankings. Review toppers after saving an adjustment.
-</Warning>
+With import permission, choose **Import**. Prepare up to 500 rows with **Type** set to BONUS or NEGATIVE, positive **Points**, and **Chest No** or **Team**. Include the **Reason**, plus **Programme** and **Remarks** where relevant. Upload, check **Preview** and select **Save**. Check saved rows before retrying to avoid duplicate adjustments.
+
+## Configure automatic deductions
+
+1. Open **Rules**. Review **Approval** first. It's on by default. Changing it takes effect immediately. Turning it on moves previously applied automatic deductions back to **Pending approval**, which can change standings.
+2. Choose rules for absence, registration shortfall, missing entries, undersized groups or breaking a [curb](/admin/curbs) minimum or maximum. Shortfall, missing entries and undersized groups apply to teams. For other rules check the target before entering **Points**. Select **Save**.
+3. Under **Summary**, check coverage by rule. Wait for registration to close for registration-based checks. Choose **Run** for one rule or **Run all**. Absence is also checked when results are generated and attendance is corrected.
+4. In **Pending approval**, check the entry and reason. Choose **Approve** or **Reject**. Use **Approve all** only after checking the full set. Pending deductions don't count.
+
+Rerunning rules preserves manual entries, edited deductions and revocations. A rejected deduction won't be recreated for the same case. Check the affected totals again after reviewing the queue.

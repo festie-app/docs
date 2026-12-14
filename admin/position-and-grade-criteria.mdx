@@ -1,41 +1,25 @@
 ---
-title: "Position & Grade Criteria"
-description: "Configure how many points candidates earn for winning or getting grades."
+title: "Position and grade criteria"
+description: "Award points for ranks and grade thresholds and choose defaults for each programme type."
 ---
 
-Every festival has its own point system. Festie allows you to define exactly how many points a First Place, Second Place, or an A-Grade is worth, and to set up different rules for individual vs group programmes.
+Open **Settings** at festival level. Owners can edit both sets of rules. Other organizers need permission for the criteria they change. To change the marks judges enter, use [judgement criteria](/admin/judgement-criteria).
 
-Navigate to `Settings > Criteria`.
+## Award points by rank
 
-## 1. Position Criteria
-Position criteria define the points awarded for securing a rank (1st, 2nd, 3rd, etc.).
+1. Choose **Position Criteria** → **Add Position Criteria**. Enter a **Name**. Optionally start from **Templates** such as **Podium 5-3-1** or **10-7-5**.
+2. Enter **Position**, **Points** of zero or more, **Rank** and **Min %** from 0 to 100. For example, set First to rank 1, five points and a minimum of 70% if the winner must reach that threshold.
+3. Select **Add** for each row. Review ranks and select **Create Position Criteria**.
 
-<Steps>
-  <Step title="Default Criteria">
-    You will see a default set (e.g., `Podium 5-3-1`, which gives 5 points to 1st, 3 to 2nd, and 1 to 3rd).
-  </Step>
-  <Step title="Create New Rules">
-    If group programmes give more points (e.g., 15 for 1st, 10 for 2nd), click to add a new Position Criterion. Name it `Group Podium 15-10-8` and assign the respective points to Rank 1, Rank 2, etc.
-  </Step>
-  <Step title="Set a Global Default">
-    Click the "Set as Default" button on your most common rule (usually the individual one). When you create a new programme, it will automatically use this default rule unless you manually change it in the programme's settings.
-  </Step>
-</Steps>
+## Award points by grade
 
-## 2. Grade Criteria & Percentages
-Grade criteria define the points awarded for achieving an A, B, or C grade. More importantly, **they control how the system auto-calculates grades**.
+1. Open **Grade Criteria** → **Add Grade Criteria** and enter a **Name**. Try **A/B/C Grades** or **A+/A/B/C Grades** under **Templates**.
+2. Enter **Grade**, **Points** and the lower threshold in **% From**. For example, A from 70 and B from 60 makes 68% a B. Enter the points for B separately.
+3. Choose **Add** for each grade and **Create Grade Criteria**.
 
-<Steps>
-  <Step title="Define Grade Points">
-    Set how many points an A Grade is worth (e.g., 5 points).
-  </Step>
-  <Step title="Set Percentage Thresholds">
-    You must define the percentage required to achieve the grade. For example:
-    - **A Grade:** 70% to 100%
-    - **B Grade:** 60% to 69%
-    - **C Grade:** 50% to 59%
-  </Step>
-  <Step title="How it Works with Scores">
-    When you use **Manual Score** entry, the system adds up the marks from all the judges. It then calculates the percentage of the total possible score. Finally, it looks at your Grade Criteria and **automatically assigns the correct grade** to the candidate!
-  </Step>
-</Steps>
+## Set defaults and update rules
+
+1. On the corresponding page, select **Manage default position criteria** or **Manage default grade criteria**.
+2. Choose defaults separately for **Individual**, **Group** and **Team** at festival or sub-fest level. Selections take effect immediately. A programme's own setting takes priority, followed by its sub-fest and then festival default for that type.
+3. To change a rule, choose **Edit**, update the rows and select **Save Changes**. At **Regenerate affected results?**, check the programmes before selecting **Regenerate**. Checked or published results can block changes. Ask the [results organizer](/admin/result-release) to review them first.
+4. To retire a rule, switch programmes and defaults away from it, then choose **Delete** and confirm.

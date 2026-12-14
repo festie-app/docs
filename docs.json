@@ -52,7 +52,8 @@
                   "quickstart",
                   "getting-started/sign-in-and-account",
                   "getting-started/create-your-first-festival",
-                  "getting-started/navigation-map"
+                  "getting-started/navigation-map",
+                  "getting-started/troubleshooting"
                 ]
               }
             ]
@@ -66,7 +67,9 @@
                 "pages": [
                   "admin/dashboard",
                   "admin/festival-management",
+                  "admin/sub-fest-settings",
                   "admin/apps-and-plugins",
+                  "admin/ai-assistant",
                   "admin/categories-and-teams",
                   "admin/position-and-grade-criteria",
                   "admin/judgement-criteria",
@@ -93,7 +96,11 @@
                   "admin/open-registration",
                   "admin/registrations",
                   "admin/topic-registration",
+                  "admin/judge-management",
                   "admin/judgement-sheets-and-call-letters",
+                  "admin/event-operations",
+                  "admin/volunteer-panels",
+                  "admin/communication",
                   "admin/schedules",
                   "admin/schedule-conflicts"
                 ]
@@ -152,6 +159,8 @@
                 "pages": [
                   "media/content-files",
                   "media/templates",
+                  "media/screens",
+                  "media/visitors",
                   "media/public-website",
                   "media/gallery-and-downloads"
                 ]

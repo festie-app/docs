@@ -3,11 +3,23 @@ title: "Judgement criteria"
 description: "Set the scoring columns judges use, and change max marks even after judges have scored."
 ---
 
-A judgement criteria is the set of scoring columns judges fill in, such as "Presentation /30". Each column has a name, a max mark and an optional description. You pick a judgement criteria for each programme in the programme's judgment settings.
+Choose the columns a judge scores, such as Presentation out of 30. Owners and organizers with editing access can manage them. To turn results into points, set [position and grade criteria](/admin/position-and-grade-criteria).
 
-Festival owners, and roles that can edit judgement criteria, can add, edit and delete them.
+## Create a scoring rubric
 
-## Edit a judgement criteria
+1. At festival level, open **Settings** → **Judgement Criteria** → **Add Judgement Criteria**.
+2. Give it a unique **Name** of up to 100 characters. Enter at least one distinct **Column** name of up to 255 characters.
+3. Enter **Max mark** above zero and up to 999999.99, with at most two decimal places. Use **Description** to tell judges what to look for.
+4. Use **Add column** for additional criteria and the arrows to put them in order. Select **Create**. Open the rubric to check the total and choose **Set as default** if it should be your starting choice.
+
+## Set judging defaults
+
+1. In the sub-fest, open **Settings** → **Judgment** with settings editing access. Choose **Open**, **Closed** or **Scheduled** and set the judging window. Review **Open window on assignment** before assigning judges.
+2. Decide which candidate fields and concept information judges see, whether to show a timer and whether comments or a selfie are required. If you lock scores on submission, judges need help to correct them.
+3. Choose how to handle ties. If you use a tie-breaking column, check that it exists in the selected rubric.
+4. Select **Save**. Check individual [programmes](/admin/programmes) for overrides before judging starts.
+
+## Edit a rubric
 
 1. Go to **Settings** > **Judgement Criteria**.
 2. Find the criteria and click **Edit** in its row actions. The **Edit Judgement Criteria** dialog opens.
@@ -28,7 +40,7 @@ You can change max marks even after judges have scored with the criteria. Festie
 
 ### What you see in the review
 
-- **Rescaled:** programmes whose results are not generated yet. Every judge's score in a changed column is scaled to the new max mark. For example, if Presentation goes from 30 to 45, a score of 15 becomes 22.5. A judge's total of 53/100 becomes 79.5/150.
+- **Rescaled:** programmes whose results are not generated yet. Every judge's score in a changed column is scaled to the new max mark. For example, if Presentation goes from 30 to 45, a score of 15 becomes 22.5. If every column increases by the same factor of 1.5, a total of 53/100 becomes 79.5/150.
 - **Kept at /100** (shows the old total): programmes whose results are generated, checked or published. They keep the marks you already announced. Festie moves them to an automatic copy of the criteria with the old max marks, named like "Elocution (old /100)". You will see this copy in your **Judgement Criteria** list.
 - **Blocked:** shown when you added or removed columns while programmes without generated results have scores. You see "Columns can't be added or removed while these programmes have scores. Change only max marks, or remove their scores first." **Confirm** stays disabled until you fix this.
 
@@ -43,7 +55,7 @@ If the columns don't all change by the same ratio, you see "Columns change by di
 - Programme rounds are handled the same way as programmes.
 - Programmes judged by manual result or manual score are not affected, and don't stop the change.
 
-## Delete a judgement criteria
+## Delete a rubric
 
 1. Go to **Settings** > **Judgement Criteria**.
 2. Click **Delete** in the criteria's row actions and confirm.

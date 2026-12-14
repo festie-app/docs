@@ -1,46 +1,41 @@
 ---
-title: "Candidate Entry"
-description: "Add candidates (participants) to your festival manually."
+title: "Manage candidates"
+description: "Add or link a participant, assign teams and categories, upload photos and export lists."
 ---
 
-Candidates are the students or participants who will be competing in the programmes. There are two ways to add candidates in Festie: you can add them one-by-one, or you can bulk import them using an Excel file.
+Open **Candidates** in your sub-fest. You need candidate viewing access to see the list and editing access to change it. Team managers have [separate controls](/team-manager/overview). To add many people, [import candidates](/admin/import-candidates).
 
-## Prerequisites
+## Add a candidate
 
-- Categories and Teams are properly configured.
-- Chest number rules have been decided (whether manual or auto-generated).
+1. Select **Add Candidate** (**Add** on a phone).
+2. If **Chest No** appears, enter a number and wait for the check. If the person already competes in this sub-fest, open their existing record. If the number belongs to someone elsewhere in the festival, link that record only if it is the same person. Otherwise use a different number.
+3. Enter **Name** and **Gender**. You can add an **Avatar**, **Register No**, date of birth, email, **WhatsApp Number** and **Parent's WhatsApp Number**. The register number is the institution's identifier.
+4. Select the [team and category](/admin/categories-and-teams) and [subcategories](/admin/sections) as applicable. If **Chest No** is hidden, Festie assigns it when you register. If no [numbering rule](/admin/candidate-chest-number-rules) matches, check the classification or ask the owner to add a rule.
+5. Select **Register**, check the classification and confirm. Find the candidate in the list before adding [programme registrations](/admin/registrations).
 
----
+## Review or correct a record
 
-## Adding Candidates Manually
+Open the candidate to see **Programmes**, **Results**, **Adjustments** and **Gallery** as access allows. Select **Edit Candidate**, make the correction and select **Save Changes**. Registrations can lock team and category changes. Review affected entries before withdrawing anyone.
 
-To add a candidate one-by-one, go to `Subfest > Candidates` and click the **Add Candidate** button.
+Check any [sync prompt](/admin/sub-fest-settings#check-the-destinations-and-recover-from-a-missed-change) when you add, change or delete a candidate. To remove a record, withdraw programme registrations first, then select **Delete** and confirm.
 
-<Steps>
-  <Step title="Chest Number">
-    Enter the candidate's Chest Number. If you have "Chest Number Auto Generation" enabled in the settings, this field will be filled automatically.
-  </Step>
-  <Step title="Basic Details">
-    Add the required and optional identity details:
-    - **Admission / Register Number:** Institutional ID of the student.
-    - **Name:** The full name of the candidate.
-    - **Date of Birth & Gender:** Optional demographics.
-    - **Email & Contact:** For communication purposes.
-  </Step>
-  <Step title="Candidate Avatar">
-    Upload a photo or avatar of the candidate from your device. Once uploaded, the avatar will be visible on their profile.
-  </Step>
-  <Step title="Team and Category">
-    Assign the candidate to their respective **Team** (e.g., Red Team) and **Category** (e.g., Junior).
-  </Step>
-  <Step title="Academic Details">
-    Provide their Class and Stream (if applicable). Note that you can configure and change class/stream options in the settings.
-  </Step>
-  <Step title="Save">
-    Click **Save**. The candidate will now successfully appear in your Candidates list.
-  </Step>
-</Steps>
+## Assign several candidates
 
-<Note>
-  Once candidates are added, their profile pages will display their specific programmes, results, point adjustments, and gallery items.
-</Note>
+Select rows and choose an action. Check the resulting list, especially when assigning by age or section.
+
+- **Assign Category** → **Select Category** assigns a specific category. For **Automatic**, choose age or section and check the matching details. Finish with **Assign Category**.
+- **Assign to Team** works for unassigned candidates. Unassign the previous team before moving someone.
+- Add candidates to a section. Choose only one item per set. To switch, remove the old assignment first.
+- Use the corresponding unassign action to clear a category, team or section without deleting the candidate.
+
+## Upload photos together
+
+1. Open **Bulk Avatar**. Name each image after the chest or admission number. Upload up to 100 images at a time, each at most 1 MB.
+2. Check the matches and crops. For **No match**, correct the filename or use **Assign Avatar** and drag the file to the correct candidate.
+3. Use **Override current profiles** only to replace existing pictures. Select **Upload** and check the profiles.
+
+## Download or work across sub-fests
+
+Use **Export** for candidate details, **Export Registrations** for programme entries or **Export Avatars** for photos. For printable IDs, select candidates and choose [Download Chest Card](/admin/judgement-sheets-and-call-letters#download-id-cards).
+
+Festival owners can also open **Global Candidates** at festival level to add or edit shared profiles, export the list or upload photos in bulk. Check which person you are editing before changing shared details.

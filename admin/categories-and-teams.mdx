@@ -1,42 +1,27 @@
 ---
-title: "Categories and Teams"
-description: "Configure participant categories (age/level groups) and manage competing teams."
+title: "Categories and teams"
+description: "Set eligibility, calculate maximum points and import categories and teams."
 ---
 
-Before you add candidates, you must define the Categories they belong to (such as Sub Junior or Senior) and the Teams they represent (like Green House or Blue House).
+In your sub-fest, open **Candidate**. You need edit access to the list you're changing. Imports have separate permissions. Your festival may use different terms, such as **House** for **Team**.
 
-## Prerequisites
+## Create a category
 
-- You have admin access to the festival.
-- You have accessed the Dashboard.
+1. Open **Categories** → **Add Category**. To start from a preset, choose **Senior** or **Junior** under **Templates**.
+2. Enter a unique **Category Name** and an optional **Description**.
+3. Choose **Single** to assign candidates to this category. To run a programme across categories, choose **Common** and select the single categories under **Member categories**. For example, a common debate can include both Junior and Senior.
+4. Review **Advanced Settings** and select **Create Category**.
 
----
+Use **Edit** → **Save Changes** to update a category. Move its candidates first if you want to switch from Single to Common. Before you **Delete** a category, remove its candidate and programme assignments.
 
-## Managing Categories
+## Calculate maximum points
 
-Categories group candidates by their age or educational level. To manage categories, click on the **Category** option from the dashboard tasks or use the search (`Ctrl + K`).
+In **Advanced Settings**, enter **Candidate Max Points** and **Team Max Points** for percentage rankings. The example 100 in an empty field doesn't set the value.
 
-<Steps>
-  <Step title="Review Default Categories">
-    By default, Festie creates four categories for you: *Sub Junior*, *Junior*, *Senior*, and *Higher Secondary*.
-  </Step>
-  <Step title="Edit or Delete">
-    Click on any category to edit its name or description. For example, you can rename "Junior" to "Junior Girls" if you are separating by gender. You can also delete unused categories.
-  </Step>
-  <Step title="Advanced Settings (Points)">
-    In the category edit page, you will see **Advanced Settings** for *Candidate Max Point* and *Team Max Point*. 
-    
-    By default, these are set to 100. For normal festivals, you can ignore this and leave it at 100. 
-    However, if candidates in the Senior category can only participate in 5 items (max 50 points) while Junior candidates can participate in 10 items (max 100 points), setting the correct `Candidate Max Point` ensures the system calculates the "Toppers" fairly based on percentages.
-
-    Skill toppers don't use these values. They use each skill's own max points. See [Set a skill's max points](/admin/skills#set-a-skills-max-points).
-  </Step>
-  <Step title="Create a New Category">
-    To add a new category, use the **Template** option. You can select an existing category (like Junior) as a base template, rename it, and click **Create Category**.
-  </Step>
-</Steps>
-
----
+1. Open **Candidate Max Points Calculator**. Add the programme counts and maximum score per programme for **Position** or **Grade** and **Individual** or **Group**. For example, five individual programmes worth ten points each contribute 50.
+2. Select **Calculate** and check the total.
+3. For teams, choose **Uniform** for one maximum or **Per team** to enter exceptions. A team without an override uses the category maximum.
+4. Save the category. [Skills](/admin/skills) have separate maximum points.
 
 ## Import max points for many categories
 
@@ -83,36 +68,23 @@ Use one row for each category.
 
 ---
 
-## Managing Teams
+## Create and manage teams
 
-Teams group candidates for registrations, overall scoring, and reports. Navigate to the **Teams** section from the dashboard or search bar.
+1. Open **Candidate** → **Teams** → **Add Team**. If the page is missing, ask an organizer to check **Teams** in **Settings** → **General** and your access.
+2. Enter **Team Name**. Optionally set **Team Display Name**, **Color Code**, **Logo** and **Motto**.
+3. Leave **Participates in all categories** selected or clear it and choose the categories the team can enter.
+4. Select **Create Team**. To change details, choose **Edit** → **Save Changes** or **Edit Team** in the profile.
 
-<Steps>
-  <Step title="Review Default Teams">
-    By default, Festie creates four teams: *Yellow House*, *Green House*, *Blue House*, and *Red House*.
-  </Step>
-  <Step title="Edit Team Details">
-    Click on a team to edit it. You can configure:
-    - **Team Name:** The official name (e.g., "Green Team").
-    - **Display Name:** A shorter name shown publicly on the website (e.g., just "Green").
-    - **Color Code:** Choose a specific color variant to represent the team.
-    - **Logo:** Upload a team logo file from your device.
-    - **Motto:** Enter the team's slogan, if any.
-  </Step>
-  <Step title="Category Participation Rules">
-    By default, the **"Participates in all categories"** option is checked. Leave this checked for normal festivals.
-    
-    However, if a team only competes in specific categories (e.g., they only have candidates for Junior Boys but not Seniors), uncheck this box and select the specific categories they are active in.
-  </Step>
-  <Step title="Import Teams (Bulk Upload)">
-    If you have a large festival with many teams, you can bulk import them instead of adding them one by one.
-    1. Click the **Import** button.
-    2. Download the **Sample Excel** file.
-    3. Fill the Excel file with your team data and save it.
-    4. Drag and drop the Excel file into Festie, preview the data, make any necessary adjustments, and click **Save**.
-  </Step>
-</Steps>
+Filter by category, membership or count. Open a profile to review candidates, eligible and entered programmes, total points, published points and adjustments. If you have manager access, use **Manage users** to [manage invitations](/admin/users-and-roles).
 
-<Note>
-  Assigning distinct colors, short display names, and logos helps admins, judges, and the public identify team standings and results much faster.
-</Note>
+Select multiple teams and choose **Participate in all categories** to clear their previous category limits. Before you **Delete** one or more teams, move their candidates.
+
+## Import categories or teams
+
+1. In **Categories** or **Teams**, select **Import** → **Sample Excel**. Fill in a CSV or XLSX file with one record per row.
+2. Upload it and map **Name** once. Select **Override Existing** only to update matching records.
+3. Select **Preview** with the row count, check the names and select **Save**. Review skipped and failed rows before retrying.
+
+To reuse categories from another sub-fest, ask a festival owner to open **Categories** → **Import from sub-fest**, select the source, preview the rows, review **Override existing** and select **Import**.
+
+Next, [create sub-categories](/admin/sections) or [add candidates](/admin/candidates).

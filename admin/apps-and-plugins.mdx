@@ -1,6 +1,6 @@
 ---
 title: "Apps and plugins"
-description: "Enable WhatsApp for your festival, choose sub-fest notifications and check message activity."
+description: "Connect apps, review access, disconnect integrations and manage WhatsApp notifications."
 ---
 
 Open **Apps** in your festival. The **Apps** tab lists connected and available apps together. Festival owners also see **Plugins**, where they can turn on WhatsApp for the festival.
@@ -9,7 +9,27 @@ Open **Apps** in your festival. The **Apps** tab lists connected and available a
 
 Press **Ctrl K** and type the name of an available or connected app. Select the result under **Apps** to jump to its card. Festival owners can also search for **WhatsApp** and select the result under **Plugins**.
 
-If you have access to **AI Assistant**, search for it by name and select it to open the assistant panel.
+If you have access to [AI Assistant](/admin/ai-assistant), search for it by name to open the assistant panel.
+
+## Connect an app
+
+You need permission to view apps. An owner or someone with permission to manage apps must authorize the connection.
+
+1. Open **Apps** → **Apps** and look under **Available now**. Click **Open app**. In the new tab, start the connection from the app.
+2. On **Connect with Festie**, confirm the app name, what it can read and where it will take you after authorization.
+3. Choose **Festival** and select at least one entry under **Fests**. Give the app access only to the events it needs.
+4. Click **Authorize** with the app name, or **Cancel** to return without authorizing. Check **Connected** when you return to Festie.
+
+For an invalid connection request, restart from the app. If you see **No festival you can connect**, check the signed-in account or ask the festival owner to authorize the app.
+
+## Change access or disconnect
+
+1. Under **Connected**, click **View access**. An app can have several connections. Expand the one you intend to change.
+2. Under **Fests with access**, change the selection and click **Save**. Keep at least one fest. **Select all** grants access to the whole list.
+3. If updates stopped and you see **Webhooks paused**, choose **Resume webhooks** to resume delivery to the app.
+4. To end a connection, choose **Revoke** → **Confirm revoke**. That connection loses access immediately. Check other connections separately. To use a **Revoked** connection again, start a new authorization from the app.
+
+For messages to participants, see [communications](/admin/communication).
 
 ## Enable WhatsApp
 

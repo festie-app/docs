@@ -1,48 +1,21 @@
 ---
-title: "Import Candidates"
-description: "Bulk import candidates using Excel and manage duplicates."
+title: "Import candidates"
+description: "Upload a candidate list, handle matching chest numbers or bring participants across from another sub-fest."
 ---
 
-If you have a large number of candidates to add, adding them one-by-one can be tedious. Festie provides a bulk import option using Excel.
+## Upload a spreadsheet
 
-## Prerequisites
+1. With candidate import access, open the sub-fest's **Candidates** → **Import**. Download **Sample Excel**.
+2. Enter **Name** and **Gender** for each candidate. In manual mode include **Chest No**. In [automatic mode](/admin/candidate-chest-number-rules), omit it and check that the team and category match a rule.
+3. Add optional admission numbers, dates of birth, WhatsApp numbers, team and category names and section columns using the sample headings. Check [section names](/admin/sections) before uploading.
+4. Upload a CSV or XLSX file. Festie takes only the first 500 data rows. Split larger lists before uploading.
+5. Match the columns. In manual mode, leave **Override Existing** off to skip matching chest numbers. Turn it on only to update the same person. It can replace shared festival profile details and change team and category assignments. Automatic numbering has no override option.
+6. Select **Preview** with the row count. Correct or remove invalid rows and select **Save**. Check failed and skipped rows against the [candidate list](/admin/candidates). Retry only the missing entries.
 
-- Categories and Teams must already exist in Festie.
-- Your candidate data is organized in a spreadsheet.
+## Import from another sub-fest
 
-Navigate to `Subfest > Candidates` and click the **Import** button.
+Festival owners can use **Candidates** → **Import from sub-fest**. Select the source, review the candidates and check that team and category names match the destination. The same people are linked across events.
 
----
-
-## Import Configuration Options
-
-Before uploading your file, Festie gives you two important options:
-
-1. **Override Existing:** 
-   Check this box if you are re-uploading data to fix mistakes. If a Chest Number in your Excel file matches a candidate already in the system, Festie will update (override) their existing profile with the new data from the spreadsheet instead of creating a duplicate. This is extremely useful if you realize you assigned students to the wrong team and want to quickly fix it via Excel.
-   
-2. **Auto Generate Chest Number:**
-   If you haven't assigned chest numbers in your Excel file, check this box. Festie will automatically generate and assign chest numbers to the imported candidates based on your system rules.
-
----
-
-## The Import Process
-
-<Steps>
-  <Step title="Download the Sample Excel">
-    Download the provided sample Excel file from the import page. This file contains the exact column structure Festie needs.
-  </Step>
-  <Step title="Prepare Your Data">
-    Fill the sample spreadsheet with your candidates' names, teams, categories, and other details. Save the file.
-  </Step>
-  <Step title="Upload the File">
-    Drag and drop your completed Excel file into the import area.
-  </Step>
-  <Step title="Preview and Edit">
-    Once uploaded, you will see a preview of all the candidates to be imported. 
-    You can directly edit any mistakes, add new rows, or delete rows right from this preview screen without needing to go back to Excel.
-  </Step>
-  <Step title="Save the Import">
-    Click **Save**. A confirmation message will show that the candidates were successfully added, and they will now appear in your Candidates list.
-  </Step>
-</Steps>
+<Warning>
+  Overriding existing assignments can clear a team or category when no matching name exists in the destination. Create missing teams and categories before you confirm the import.
+</Warning>

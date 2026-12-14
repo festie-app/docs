@@ -7,8 +7,7 @@ Reports help you audit the festival during and after the event.
 
 ## Prerequisites
 
-- Relevant setup and event data is entered.
-- Templates exist if you plan to download formatted documents.
+Ask the owner for access to reports and the underlying data. For example, a registration report also needs registration viewing access. If a report is empty, check the selected sub-fest and clear filters before changing the data.
 
 ## Open reports
 
@@ -37,6 +36,31 @@ Use **Search reports** to find a report by name or description. You only see the
 | **Program Report** | An all-in-one view of each programme: details, schedule, registrations, and results. |
 
 Report names follow your festival's terminology settings. For example, "Program" may show as your own word for a programme.
+
+## Check limits and registrations
+
+- In **Candidate Curb Report** or **Team Curb Report**, compare the count with the minimum and maximum in brackets. Use **Any Violation**, **Min Violation** or **Max Violation** to find entries to check. Compare mandatory and optional violations before [changing a rule](/admin/curbs).
+- In **Program Registrations**, expand a programme to see entries, teams and required topics. Each group counts once. Compare the team and category summary, or filter by type, category, section, team and **Has Registrations**.
+- In **Team Quota Report**, check the allowed range in **Programme Detail**. For individual programmes, green means within range, yellow means below the minimum and red means missing or above the maximum. For groups, each box counts members. Green meets the minimum, yellow falls short and red is empty. **Not participating** means the team's categories exclude this programme.
+- In **Topic Registration**, only programmes requiring topics with at least one registration appear. Check **Team Summary** for counts and expand a row under **Programmes** for detail. **Topic not registered** means no submission, **Pending** awaits review, **Approved** is accepted, **Needs revision** asks for changes and **Rejected** is declined. A dash means an eligible team has no entry.
+- In **Substitution**, expand a programme to see who replaced whom. Check **Substitution Count** against the approved changes.
+
+## Check attendance, results and points
+
+1. Open **Attendance Report**. Compare **Total Registered** with **Presentees** and **Absentees**. **Not Marked** and **In Progress** need follow-up. **Fully Marked** includes the attendance percentage. **All Absent** means everyone was marked absent. **No Registrations** means nobody was expected.
+2. In **Program Result**, expand a programme and check **Result Status** and **Results Count**. Compare generated and published results. For the schedule and registrations alongside results, open **Program Report**.
+3. In **Candidate Report**, filter by **With Points**, **No Points** or **Adjusted**. **Points** are earned from results, **Total** includes adjustments and **Published** counts only published results. **Programs** shows published versus total. Compare **Percent** and **Published %** against the maximum possible points (**Max**).
+4. Open **Topper Lists** and select a list. Compare **Rank**, **Points**, **Percent** and **Programs** to see which performances contributed to the ranking.
+
+For scheduled items only, open [Schedule](/admin/schedules) and choose **Time order**, **Category order**, **Venue order** or **Overall report**. Total duration adds programme durations. Simultaneous events each contribute time.
+
+## Save a view or download a report
+
+1. Search and apply filters. Where available, select **Save as** to keep a view. Use **Rename** or **Delete View** to manage it. Deleting a view leaves the underlying entries intact.
+2. Select rows if the report offers selection. Open **Export** and choose at least one field. Use **Select all in column** to include a whole group of fields.
+3. Choose **Export Excel** or **Export PDF** where offered. The two judgement reports below are for viewing only.
+
+Open **Template Exports** to track generated files. Check the file type, status and last update. Under **Action**, choose **Download** for a completed job with a file. Wait until a queued or running job finishes before deleting it.
 
 ## Track judging with the Program Judgement Report
 
@@ -132,3 +156,14 @@ On a phone, each judge shows as a card with their counts. Tap a card to open it.
 <Tip>
   Reports become more useful after candidates, programmes, registrations, schedules, and results are entered.
 </Tip>
+
+## Compare trends in Analytics
+
+Each **Analytics** page needs separate access. Open it under the area you want to review in your sub-fest.
+
+- **Candidate** → **Analytics** shows leaders by points or registrations. Compare categories, teams, sections and gender, and check how many candidates have profile pictures.
+- **Programme** → **Analytics** shows **Schedule Assignment**, **Judge Allocation** and **Venue Allocation**. Compare programme status with registration and substitution counts to find work still pending.
+- **Results** → **Analytics** shows the **Result Publishing Timeline**. Pending means the total less the published count. Compare points, ties and publication batches to see what changed between announcements.
+- **Toppers** → **Analytics** shows published lists. Review overall rankings first, then use **Select scope** when there are several groups. If the page opens but data is unavailable, ask the owner to check both topper and results analytics access.
+
+Team charts are hidden when teams are turned off.

@@ -1,40 +1,34 @@
 ---
-title: "Import Programmes"
-description: "Bulk import your competition list using Excel."
+title: "Import programmes"
+description: "Import a spreadsheet, reuse programmes from another sub-fest or update durations by code."
 ---
 
-If you have a large list of programmes for your festival, you can bulk import them using Festie's Excel import feature, saving you the time of adding them one-by-one.
+Open **Programmes** in the destination sub-fest. You need programme import access. Set up the [categories](/admin/categories-and-teams) and any criteria, collections, skills and venues you plan to use first.
 
-## Prerequisites
+## Import a spreadsheet
 
-- Categories and Criteria must already be configured.
-- Your programme list is ready in a spreadsheet.
+<Warning>
+Remove existing festival codes from the file if you only want new programmes. An existing code can update a shared name, settings or schedule even with **Override Existing** off. Review [shared programme details](/admin/programmes#add-a-programme) before importing.
+</Warning>
 
-Navigate to `Subfest > Programmes` and click the **Import** button.
+1. Choose **Import** → **Sample Excel**. Split large files into batches. Only the first 500 rows of each CSV or XLSX are read.
+2. Fill **Program Code**, **Name**, **Type (INDIVIDUAL/GROUP)** and **Category**. Use unique codes, ignoring case. Enter **INDIVIDUAL**, **GROUP** or, when teams are enabled, **TEAM**. Use **DRAFT** for new events.
+3. Use existing criteria names, comma-separated team or category lists, **Skill** and a column such as **collection(Stage)** for each collection key. For a schedule, include the exact venue name, start in **YYYY-MM-DD HH:MM** and duration.
+4. Upload and map each column once. Click **Preview (n)**. Correct cells or remove invalid rows. Check collection matches because unmatched values may be dropped.
+5. Click **Save**. Compare **Uploaded**, **Saved** and **Failed**. Correct the failed rows and use **Import another** for those rows only.
 
----
+After **Draft**, locked fields can fail. You cannot switch to or from **Team** by spreadsheet. Collections and skills can change even after publication. Results and points stay the same. [Regenerate affected topper lists](/admin/toppers#when-toppers-need-regeneration).
 
-## The Import Process
+## Copy from another sub-fest
 
-<Steps>
-  <Step title="Download the Sample Excel">
-    Download the sample Excel file from the import page. This ensures you have the correct column headers required by Festie.
-  </Step>
-  <Step title="Fill the Spreadsheet">
-    Add your programme codes, names, types, categories, judgement types, and other settings into the corresponding columns.
-  </Step>
-  <Step title="Upload the File">
-    Drag and drop your completed spreadsheet into the upload area. If any columns aren't automatically mapped, you can manually map them using the dropdowns.
-  </Step>
-  <Step title="Preview and Edit">
-    The system will display a preview of all the programmes you are about to import. 
-    You can click into the fields right on this preview screen to correct any mistakes, adjust missing data, or delete invalid rows.
-  </Step>
-  <Step title="Save the Import">
-    Click **Save**. You will see a success message (e.g., "60 programmes saved") and the new programmes will instantly populate in your list.
-  </Step>
-</Steps>
+1. As festival owner, choose **Import from sub-fest** and select a source in the same festival.
+2. Select up to 500 programmes. Rows marked **Exists** are skipped unless you choose **Override Existing**, which can replace existing tags.
+3. Click **Import**. If it fails, resolve the reported issue before repeating the batch. This links the same programmes and copies settings, criteria and rounds. Existing marks or results protect the target round structure.
+4. Verify each category and skill by name and each collection by key and value. An unmatched category can be empty and unmatched tags are omitted. Review restrictions, topics, entrants and judges separately.
 
-<Note>
-  If the import updates programmes that already exist, their collections and skills are saved at any result status, even after results are published. Results and points don't change. Topper lists that use those skills or collection keys are marked **Needs regeneration**. See [Topper Lists](/admin/toppers#when-toppers-need-regeneration).
-</Note>
+## Update durations
+
+1. Choose **Import durations** → **Sample Excel**. Use up to 500 rows with an existing **Programme Code**.
+2. For **Duration Type**, use **Duration based** with one row per programme. For **Round based**, first set up **Elimination** or **Cumulative** and use one row per round. Optional **Round Name** allows up to 100 characters.
+3. Set **Duration Mode** to **Overall** or **Per participant**. Enter a whole number from 1 to 1,440 in **Duration (Minutes)**.
+4. Upload, choose **Preview** and click **Save**. One invalid row skips the entire code. Correct and retry all rows for that code together.

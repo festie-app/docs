@@ -1,33 +1,54 @@
 ---
-title: "Results Entry"
-description: "Enter positions and grades for programmes manually or via judge scores."
+title: "Enter and review results"
+description: "Record awards, enter paper marks, approve online scores and check scanned papers."
 ---
 
-Festie supports three types of result entry: **Manual Result**, **Manual Score**, and **Online Judgement**. 
+Open **Results** in the sub-fest and select a programme. Ask the organizer for evaluation access if your view is read-only. Under **More actions**, use **Judgement** to check the method, **Score settings** to review awards and **History** to inspect changes. For rounds, open the relevant round. Changing method can require **Remove all scores**, which discards the existing marks. Keep a copy before changing methods.
 
-## 1. Manual Result (Fastest)
-Use this if your judges have already calculated everything on paper, and you just need to enter who came 1st, 2nd, and 3rd.
+## Enter awards with Manual Result
 
-1. Navigate to `Subfest > Results`.
-2. Select a programme and ensure its judgement type is set to **Manual Result**.
-3. You will see a list of registered candidates.
-4. Simply select the Position (e.g., First) and Grade (e.g., A Grade) for the winning candidates.
-5. Click **Save Result**.
+1. Open **Result** and enable **Position**, **Grade** or both.
+2. Select awards for each entry. If a lower position has a higher grade than a better position, check both entries and correct the grade order.
+3. Click **Save Results** (**Save** on mobile). Check **History** before using **Reset Result** to clear an outcome.
 
 ### Sort the candidate list
 
 In the **Candidate** column, click the sort icon. Choose **No sorting**, **Code letter**, **Registrations**, **Chest Number**, or **Name**. Choose **Ascending** or **Descending** when you select a sort option. Festie remembers the choice on this device.
 
-## 2. Manual Score (Calculated)
-Use this if you want the system to calculate the final positions based on raw scores given by multiple judges.
+## Enter paper marks with Manual Score
 
-1. Navigate to `Subfest > Results`.
-2. Select a programme and change its judgement type to **Manual Score**.
-3. Click **Manage Judges** and add your judges (e.g., Judge A, Judge B, Judge C).
-4. Enter the maximum possible score for each judge (e.g., Out of 10 or 20).
-5. For each candidate, enter the raw score given by each judge.
-6. Click **Save Changes** and then click **Generate Result**.
-7. Festie will automatically calculate the totals and assign 1st, 2nd, and 3rd positions!
+1. Open **Scores**. Check [judge assignments](/admin/judge-management) and each judge’s **Out Of** value.
+2. Click **Edit score** and enter each mark within that maximum.
+3. Select **Save** to keep marks for review. When ready, click **Generate result**, or use **Save & generate** in one step. Enable at least one of **Position** and **Grade**.
+
+## Approve online scores
+
+1. For **Online Judgement**, open **Judge wise**. Review each judge’s submitted marks and check for missing entries.
+2. Click **Approve**. Choose **Approve this only** to approve the current judge, or **Approve all** after checking every submission. Pending submissions or saved scores awaiting verification can block generation.
+3. Choose **Generate result**. Review totals, grades and ties before [releasing results](/admin/result-release).
+
+Percentages use total marks divided by total possible marks, multiplied by 100. For example, 8 out of 10 and 12 out of 20 give 20 out of 30, or 66.67%. Substituted-out entries are excluded. Check the tie settings and lead judge when marks are equal. For multiple rounds, check whether the final round or cumulative marks count.
+
+## Judge rounds and choose who advances
+
+1. Open the [programme](/admin/programmes) → **Rounds** and select the round. If you need judges, choose **Add judge**, select the person and choose **Judge**, **Chief judge** or **Substitute**. Select **Add**.
+2. For scored rounds, use the judge's menu to **Enter scores** or review online submissions. Choose **Verify scores** where available, then **Generate result**. For a manual result round, choose **Enter result**, fill in **Out of** and each **Score** from zero to that maximum, then select **Save result**.
+3. In an elimination round before the final, select at least one result row. For a shortlist, enter a number in **Top N** and choose **Select top**. This selects exactly the first rows up to that count. Check ties at the cutoff and adjust the selection yourself.
+4. Choose **Promote** with the selected count. Check the **Promoted** badges and the next round's entries. Promoting again replaces the previous selection. The next round's scores or result lock the earlier choice.
+5. Finish every round before generating the programme result. **Elimination** uses the last round. **Cumulative** adds marks and possible marks across rounds. A missing entry contributes zero against that round's maximum.
+
+Before using **Remove result** or **Remove scores**, check the round and save a copy. Removing an elimination round's result clears its promotions. If the next round already has marks, ask the organizer to review those records before making corrections.
+
+## Correct generated results
+
+For a programme without rounds, open **Edit result** where available. After correcting scores, review **Save & regenerate** carefully. A checked result leaves its release draft. A published result is unpublished before regeneration. Check and publish the corrected result again. For rounds, correct the relevant round separately.
+
+## Check scanned papers
+
+1. Open **Participants** for a programme and look for **PAPERS**, or use the **Papers** tab. Select the candidate. If you can view files but cannot edit them, ask for evaluation editing access.
+2. Click **Add File** and choose **Capture**, **Upload From Gallery** or **Upload File**. When scanning, use **Auto detect**, adjust the corners or select **Full image**. Click **Next**, choose a filter, **Apply** and **Save**.
+3. Use **Open PDF** or **Download** to check the candidate, page order and legibility. Click **Verify** when complete.
+4. To correct a file, reorder pages, add a page before or after another page, or remove an incorrect page. Check the rebuilt PDF and verify it again. **Remove All Files** removes the entire set.
 
 ## Enter a total for an online judge
 
@@ -108,5 +129,5 @@ This filter only shows on the **All** and **Scored** tabs. It is most useful on 
 </Note>
 
 <Note>
-  Saving a result does **not** automatically publish it to the public website. You must use the Result Release feature to make it public.
+  Saving a result does **not** automatically publish it to the public website. Use [Result release](/admin/result-release) to make it public.
 </Note>

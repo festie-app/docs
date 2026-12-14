@@ -1,0 +1,55 @@
+---
+title: "Troubleshooting and common questions"
+description: "Find a missing page, resolve blocked entries and check why a schedule, result or file is missing."
+---
+
+## Why is a menu or action missing?
+
+1. Check the festival, sub-fest and active role. If you manage several teams, check the team too. [Switch to the right workspace](/getting-started/navigation-map) before searching with **Ctrl K**.
+2. Ask the organizer to check [your role and assignment](/admin/users-and-roles). Search results depend on access and enabled features. A role may allow viewing a page but prevent changes.
+3. Ask an owner to check **Settings** → **Plan** → **Plan Limits**. Under **Usage**, select **Recalculate** to refresh counts. Check [billing and limits](/admin/billing) before changing the plan.
+4. If you cannot sign in at all, follow [account recovery](/getting-started/sign-in-and-account).
+
+## Why is registration blocked?
+
+- **Candidate missing** — Check the [chest number](/admin/candidate-chest-number-rules) and sub-fest. Adding a candidate creates a participant record. [Registering](/admin/registrations) enters that participant in a competition.
+- **Entry rejected** — Check whether the programme is in **Draft**. Look for an existing entry, including group membership. Check allowed teams, categories, group size and [curbs](/admin/curbs).
+- **A manager cannot enter someone** — Check [team access](/admin/sub-fest-settings) and the [registration window](/admin/open-registration). A [topic](/admin/topic-registration) can have a different deadline.
+- **Spreadsheet incomplete** — Candidate and programme imports read the first 500 rows per file. Review failed rows and existing codes before retrying. See [candidate imports](/admin/import-candidates) and [programme imports](/admin/import-programmes).
+
+## Why do people see different times or results?
+
+| Symptom | Check first |
+| --- | --- |
+| A changed time still looks old | Open **Schedule** → **Editor**. [Publish the affected programme](/admin/schedules#publish-selected-changes) and check the sub-fest time zone. |
+| A judge saved marks but the organizer cannot generate results | Check **Participants** for missing submissions. The judge may need to [submit saved drafts](/judge/score-entry). The organizer can then [approve scores](/admin/results-entry). |
+| A judge cannot edit | Check the judgement window, role, lock and generated results. If the organizer sees **Edited** on old totals, review [how to revert edited totals](/admin/results-entry#revert-edited-totals). |
+| The result exists but visitors cannot see it | Check the [release](/admin/result-release) under **Published**, the [website](/media/public-website) and the selected sub-fest. Saving a draft does not publish it. |
+| Rankings look stale | Compare **Published programmes** with **All programmes**. Check the list’s own publication state and [regenerate affected lists](/admin/toppers#when-toppers-need-regeneration). |
+
+## Where is my download?
+
+1. Reconnect and reopen **Background work** or search for **Background jobs**. Check for an existing request before starting another.
+2. For **Partially completed**, download the completed files first. Correct errors and retry the remaining items. For an expired link, choose **Download** again.
+3. If a programme poster is unavailable because positions are tied, choose **Candidate Result Poster**. See [documents and downloads](/admin/judgement-sheets-and-call-letters).
+4. If you are a visitor, ask the organizer to confirm publication and file generation. See [visitor help](/media/visitors).
+
+## Terms you may see
+
+- **Festival** is the overall event. A **sub-fest** is a workspace with its own competitions and entries.
+- **Programme** means a competition. A **registration** is an entry in one programme. Your organizer can change these [labels](/admin/sub-fest-settings).
+- **Curb** means a participation rule across a set of programmes.
+- **Evaluated** means scores exist. **Results generated** means an outcome has been calculated. A **release** can publish or withdraw selected results.
+- **Topper list** ranks entries across programmes using the list’s rules.
+
+## Report a problem
+
+Open the profile menu → **Feedback** and choose **Bug**. In **Details**, describe the page, steps, expected outcome and what happened in up to 5,000 characters. Leave out personal information and login details. Click **Send feedback**. See [communications](/admin/communication) for other feedback options.
+
+## Find help outside the dashboard
+
+- For a walkthrough, open [Help](https://festie.app/help) and use **Search video tutorials** to find a topic. Choose **Play**, **Clear** the search or **View full playlist on YouTube**. For a reply, use **WhatsApp Support** or **Email Support** on Help. A confirmation on the contact page does not establish that your message reached support.
+- If a link is missing, choose **Back to Home**. For a suspected outage, contact support for current information. The status page does not provide live monitoring.
+- [Compare plans](https://festie.app/pricing) and durations for Trial, Basic, Pro and Ultra. **Start Free Trial** opens trial setup. To buy a plan, follow [billing](/admin/billing).
+- Read the [terms](https://festie.app/terms), [privacy policy](https://festie.app/privacy), [cookie policy](https://festie.app/cookies) and [refund policy](https://festie.app/refund).
+- For product background, see [About](https://festie.app/about), [testimonials](https://festie.app/testimonials) and the [blog](https://festie.app/blog). For integrations, start with [API reference](https://festie.app/api-reference).

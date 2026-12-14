@@ -1,0 +1,79 @@
+---
+title: "Sub-fest settings"
+description: "Set event defaults, choose what managers and volunteers can do, and share selected changes between sub-fests."
+---
+
+Open the sub-fest you want to change, then **Settings**. On a phone, use the section menu. If you can view a setting but cannot save, ask the owner to check your [editing access](/admin/users-and-roles). Festival-wide labels and syncing rules have separate permissions.
+
+## Set event details and defaults
+
+1. Open **General** → **Overview**. Enter the name and a unique **Slug**. Use lowercase letters and numbers, with single hyphens between words.
+2. Check **Time Zone**. Changing it changes how times appear while keeping each scheduled event at the same instant. You can also enter the host, location, start date and end date.
+3. Review the settings below and select **Save**. If a later setting fails, reopen **Overview** to see which details already saved before retrying.
+
+| Setting | What to choose |
+| --- | --- |
+| **Teams** | On by default. Before switching it off, review assignments and team rankings and remove team-type programmes. Festie blocks the change while those programmes exist. Switching off teams hides **Team Access**. |
+| **Ranking Style** | Dense, the default, ranks a tie as 1, 1, 2. Standard skips the next place, giving 1, 1, 3. |
+| **Common programme points** | Leave off to count team points under the candidate's category. Turn on to count them under the common category. |
+| **Manual score default judges** | Choose 1 to 20 judges. The default is 3. |
+
+To copy or delete the event, see [Festival management](/admin/festival-management).
+
+## Set a substitution window
+
+1. Under **General**, turn on **Allow Substitution**. It starts off and affects programmes that use the default.
+2. Set **Substitution Allow within** in minutes or hours. Use zero or more. The default window is 30 minutes. For a programme starting at 10 am, a 30-minute window opens at 9:30 am and closes at 10 am.
+3. Set the required **Fallback Substitution Close Time** for programmes without a schedule. Select **Save**.
+
+## Choose the labels people see
+
+1. Switch to the festival and open **Settings** → **Terminology**.
+2. Pick a preset for each term. For example, choose **Student** for **Candidate**, **House** for **Team** or **Event** for **Programme**. You can also change category, subcategory, curb, registration, topic and announcement labels.
+3. Select **Save**. Labels change across the festival. To undo a change, select the original term and save again.
+
+## Control team manager access
+
+Open the sub-fest's **Settings** → **Team Access**. Wait for each switch to save before changing another.
+
+1. Under **Candidates**, choose **Add**, **Import** and **Edit**. All three start on. Import needs Add. **Download chest cards** starts off. If available, use **Verify WhatsApp number** to require verification.
+2. In **Field requirements**, set each **Add / import** field to **Required**, **Optional** or **Hidden**. Name and gender stay required. For **Chest No**, choose **Auto** or **Required**. Set **Can edit** separately for later changes.
+3. To limit a control to specific teams, select **Teams** → **Edit**, choose at least one team and select **Save**. Select all to remove the restriction. Check [registration access](/admin/registrations) separately.
+4. Under **Topics**, use **Cross-team topic view** to allow viewing other teams' topics while registration is open. Choose **View candidate / group details**, **View team details** and **View topic files** independently.
+5. Under **Menus**, choose the destinations managers can see. Dashboard stays available.
+
+## Control stage volunteer access
+
+Open **Settings** → **Stage Volunteer Access**. Changes save automatically.
+
+- Under **Menus**, keep at least one destination visible. Hiding **Attendance** also hides scanning.
+- Under **Attendance**, choose QR or manual attendance options, undo access and group member controls. For code letters, check **Generate**, **Random wheel**, **Regenerate**, **Edit**, **History** and **Reset** separately.
+- Under **Status**, enable **Programme steps** before **Timer**, then **Timer warning**. You can also control judge steps, the judgement sheet, programme topic and candidate topics independently.
+
+## Choose scoring and document defaults
+
+- Open **Settings** → **Judgment**, adjust the defaults and select **Save**. Check [programme settings](/admin/programmes) for programmes with their own choices.
+- Open **Settings** → **Templates**. Choose a programme certificate, candidate poster and programme poster, or **None** for any unused default. Enable **Auto-generate certificates** or **Auto-generate posters** for generation on result publication. Use **Compress images** for smaller files or leave it off for full quality. Select **Save**.
+
+## Sync changes between sub-fests
+
+Use a rule when several sub-fests need the same future changes. Any member sub-fest can be the starting point. A rule does not copy existing records when you create it.
+
+<Warning>
+  Supported deletions can sync too. Turning sync off stops future copies. It does not undo changes already made.
+</Warning>
+
+1. At festival level, open **Settings** → **Syncing rules**. Single festivals do not have this option. In a multiple festival, sub-fests form one group. In a hierarchy, they must share both a level and a parent.
+2. Choose **+ Rule** and select a group if prompted. You need two available sub-fests in the same group. Those marked **Has a rule** already belong to another rule.
+3. Enter a **Name** of up to 255 characters and an optional **Description** of up to 500. Select at least two **Sub-fests**.
+4. Choose a mode for each area. **Sync off** is the default. **Sync on** copies supported changes automatically. **Ask every time** lets you decide for each change. Use **Mark all as ask every time** to start with a prompt for every area.
+5. Select **Save**. Reopen the rule to change members or modes. Use the pencil for **Edit name and description**.
+
+Choose separately for candidates, teams, categories (including skills), subcategories, programmes, collections, curbs, WhatsApp, team access, stage volunteer access, judgment and trophies. WhatsApp copies notification rules and result recipient choices. Setup and categories stay local.
+
+### Check the destinations and recover from a missed change
+
+1. When **Sync?** appears, check the destinations. For an individual programme edit, only sub-fests running the same programme code appear. Choose **Only here** to make the change locally or **Sync** to include the listed destinations.
+2. Check **Synced** and any warnings. A failed copy leaves your original change in place. Inspect each destination before you repeat an action.
+3. Ask the owner to check access to missing destinations. Check matching names for categories and teams, programme codes and both the classification and value for collections. For team access, a partial name match applies to the matching teams. If none match, the destination list stays as it was. An unrestricted setting applies to all teams.
+4. Correct missing records or access and update the affected sub-fests. Choose **Only here** if prompted when repairing one destination.

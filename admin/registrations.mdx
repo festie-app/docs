@@ -1,51 +1,51 @@
 ---
 title: "Registrations"
-description: "Register individual and group programme participants."
+description: "Manage registration windows, register candidates, groups or teams and review substitutions."
 ---
 
-Use registrations to connect candidates to programmes.
+Open **Registrations** in the sub-fest. You need registration editing access to change entries. Organizers with access can register outside the team window. The programme must still be in **Draft**.
 
-## Prerequisites
+## Check progress and open registration
 
-- Candidates and programmes are created.
-- Registration is open for team managers, or you are registering as admin.
+1. In **Summary**, check progress by status, category and team. Select **Manage** and choose the programmes you want to change.
+2. Choose **Open now**, **Close** or **Schedule** with a **Start** and **End**. Check **Matched**, **Will change** and **Skipped**. Only draft programmes can change.
+3. Select **Apply** and confirm with **Apply**. Closing the window stops team edits and keeps existing entries.
+4. Under **Teams**, choose **Edit**, select the teams allowed to register and **Save**. Selecting all removes this restriction. [Topics](/admin/topic-registration) has its own team list and window.
 
-Open `Subfest > Registrations`.
+## Register or withdraw an entry
 
-## Individual registration
+1. In the registration list, find a programme by code. Filter by team, type, window, count or completion. On a phone, select the programme in the list to open the workspace.
+2. Check **Registration Settings** and choose a team when applicable. For an individual programme, search for the candidate and choose **Register**. Check that the candidate appears once.
+3. For a group programme, choose **Create Group**. Enter a unique group name and select members from one team. Stay between the minimum and maximum when you save or change members.
+4. For a team programme, check the automatically registered teams. You can register all eligible teams together. A team entry has no member list or substitutions.
+5. To withdraw, use the remove action on the registration and confirm **Remove Registration**. Removing a group withdraws the whole group. To change one member, edit the group instead.
 
-<Steps>
-  <Step title="Choose a programme">
-    Open the programme that needs registration.
-  </Step>
-  <Step title="Click register">
-    Select **Register**.
-  </Step>
-  <Step title="Search candidates">
-    Search and select the candidate from the list.
-  </Step>
-  <Step title="Save the registration">
-    Save and confirm the candidate appears in the programme.
-  </Step>
-</Steps>
+If someone is missing or blocked, check their main category, sub-category, team participation, duplicate entries, programme capacity and [curbs](/admin/curbs). Check **Schedule** → **Conflict Checker** for participants shared across programmes before scheduling them together. See [schedule conflicts](/admin/schedule-conflicts).
 
-## Group registration
+## Import and check entries
 
-<Steps>
-  <Step title="Open the group programme">
-    Choose the programme and team.
-  </Step>
-  <Step title="Select members">
-    Select the required number of candidates. Use search to find candidates outside the first visible list.
-  </Step>
-  <Step title="Review current members">
-    Check the current members list.
-  </Step>
-  <Step title="Update members if needed">
-    Use add or remove actions to change group members.
-  </Step>
-</Steps>
+1. With import access, choose **Import** and download **Sample Excel** for **Individual** or **Group**. Team entries use the programme workspace.
+2. Fill in **Program Code**. For individuals, put each chest number in a separate column such as **Chest No 1** and **Chest No 2**. For groups, put one group's comma-separated numbers in each **Group 1**, **Group 2** column.
+3. Upload and preview the file. Correct invalid codes and numbers before confirming. Check what saved before retrying failed rows. Use **Export** for an Excel or PDF copy.
 
-<Note>
-  Group programmes enforce the minimum and maximum member counts configured on the programme.
-</Note>
+## Review substitutions
+
+1. Open **Registrations** → **Substitutions**. Select **View** on a pending request.
+2. Check that the original entry still exists and the programme is in **Draft**. For a group, verify the member being replaced. The replacement must be a different eligible candidate from the same team who isn't already registered.
+3. Choose **Approve substitution** or **Reject substitution**. **Cancel without replacement** withdraws the original entry without adding a substitute. Reopen the programme and check its actual participant list.
+
+## Download team sheets
+
+1. With team sheet access, open **Registrations** → **Registration** → **Team Sheets**.
+2. Filter by programme category, candidate category, subcategory or collection as needed. Choose **Include programme code** and **Include chest no.** to identify entries.
+3. To organize programmes by collection, select **Group programmes by collection** and choose **Group by collection key**. For example, use a Stage or Non-stage classification to separate the lists.
+4. Choose at least one team or use **Select All**. Select **Export Excel** or **Export PDF**. Check the team names before distributing the sheets.
+
+## Register by candidate
+
+If you have a direct link to **Candidate Registration**, open it in your sub-fest. This view requires registration viewing access. Ask for editing access to add or remove entries.
+
+1. Select a **Candidate Category** and one **Team**. The matrix shows individual programmes in **Draft**.
+2. Filter candidates by **Gender**, **Has registrations** or subcategory. Search programmes by code or name and set **Status** to **Open** or **Closed**. You can change entries here only while registration is open.
+3. In **Grid**, tick the box where the candidate's row meets the programme column. In **Cards**, expand the candidate and select the programme. Each change saves immediately. Clear a checked box or deselect the programme to withdraw the entry.
+4. For **Team Full**, open the count under the programme name in **Grid** to compare team registrations with the limit. If a change fails, check the current selection, eligibility and [participation limits](/admin/curbs) before retrying.

@@ -1,29 +1,33 @@
 ---
-title: "Candidate chest number rules"
-description: "Configure automatic chest number generation for candidates."
+title: "Candidate chest numbers"
+description: "Choose manual or automatic numbering and preview changes before renumbering candidates."
 ---
 
-Chest numbers identify candidates across registrations, sheets, results, and reports.
+Open festival **Settings** → **Chest Number Generation**. If you cannot change the settings, ask the owner to check feature availability and your access to chest number rules.
 
-## Prerequisites
+## Choose how to number new candidates
 
-- You have admin access.
-- You know whether chest numbers should be automatic or manual.
+Turn **Automatic chest numbers** on to number new candidates by rule, or off to enter numbers by hand. The switch saves immediately. Existing numbers stay the same.
 
-Open the chest number rules setup from the dashboard task.
+1. With automatic numbering on, select **Manage chest number rules** → **Tables** → **Create Rule**.
+2. Choose the entire festival or a sub-fest. Within a sub-fest you can narrow the rule by team or category.
+3. Enter a **Prefix** of up to 20 characters and a whole number of at least 1 for **Start from**. Optionally set a **Separator** of up to five characters and **Digits** from 1 to 12. Check any warning about matching prefixes. For example, prefix J, a hyphen, three digits and a start of 1 give J-001.
+4. Select **Save Rule**. Arrange specific rules above general ones. The first matching active rule wins. Keep a general rule last if you need a fallback.
+5. To change a rule, edit it and select **Update Rule**. Use **Delete** to remove it. Check which rule will now cover those candidates before you [import](/admin/import-candidates).
 
-<Steps>
-  <Step title="Review the default rule">
-    Festie provides a simple rule for generating chest numbers.
-  </Step>
-  <Step title="Adjust the rule if needed">
-    Change the rule format to match your festival's numbering style.
-  </Step>
-  <Step title="Disable auto generation when needed">
-    Turn off automatic generation if admins will enter chest numbers manually.
-  </Step>
-</Steps>
+Use the up and down arrows to change priority. For a visual overview, open **Visualizer** → **Add Rule**. Choose **Whole subfest**, **By team** or **By category**. You can split a team by category or a category by team. Review each number preview and select **Save**. Save or discard pending changes before importing or regenerating. After a partial save, retry failed rules and check the order.
 
-<Tip>
-  Decide this before importing candidates. It is easier than correcting many candidate records later.
-</Tip>
+## Transfer rules
+
+1. Select **Export** to download the saved rules in order. Use **Import** for an XLSX or CSV file.
+2. Use the sample columns **Subfest**, **Team**, **Category**, **Prefix**, **Separator**, **Padding**, **Start From**, **Sort By** and **Active**. Use names from the destination festival, single categories and **Yes** or **No** for **Active**. Leave the first three columns blank for a festival-wide rule.
+3. Review new, updated and unchanged rows. Fix unknown names and duplicate targets. Select **Import** with the count of new and updated rows. Check the saved and failed counts. Retry failed rows after correction. Imported rules go first in sheet order.
+
+## Renumber existing candidates
+
+Saving a rule does not renumber anyone. Before generating, check whether you have already distributed chest cards or registration lists.
+
+1. Open **Regenerate**. If **Changed rules** appears, review the rules and counts of numbers that would change.
+2. To target a specific group, choose **Custom**. Select one or more **Sub-fests**, then use **Narrow by** → **All**, **Teams** or **Categories**. Select the teams or categories if needed.
+3. Check how many numbers will change and how many will stay the same. If there are no candidates, check the scope. Select **Generate**.
+4. Check the count and verify the new numbers in [Candidates](/admin/candidates). Replace any lists or cards showing old numbers.

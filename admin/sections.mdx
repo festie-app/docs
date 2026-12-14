@@ -1,36 +1,28 @@
 ---
 title: "Sub categories"
-description: "Create sets such as class or department, limit them to categories, and assign candidates."
+description: "Group candidates by class, department or another classification."
 ---
 
-Sub categories group candidates beyond team and main category. A set (for example `Class`) holds items (`1`, `2`, `3`). A candidate can be in one item per set.
+Each candidate can belong to one item in each set. For example, a candidate can be in Class 8 and the Science department. You can create both sets before adding candidates.
 
-## Prerequisites
+## Create a set
 
-- Candidates are added or imported.
-- Categories exist if you want to limit a set to some of them.
+1. In your sub-fest, open **Candidate** → **Sub Categories** → **Add**. You need permission to edit sub-categories.
+2. Enter a unique **Set name** such as Class. Enter the first item and choose **Add sub category** for each additional item. Use unique names within the set and keep names within 100 characters.
+3. Keep **All categories** selected or choose at least one eligible main category. Select **Save**.
 
-Open `Subfest > Candidate > Sub Categories`.
+Drag sets or items to reorder them. Under **Set actions**, add items, rename the set or change **Scope**. Check the number of assignments you'll lose before narrowing the scope. Changing a candidate's main category also clears assignments that no longer apply.
 
-<Steps>
-  <Step title="Create a set">
-    Add a set such as `Class`, `Stream`, or `Department`.
-  </Step>
-  <Step title="Add items">
-    Add items such as `1`, `2`, `3`, or `Science`, `Maths`.
-  </Step>
-  <Step title="Choose categories">
-    Keep **All categories**, or pick the main categories the set applies to. Use **Scope** on a set to change this later.
-  </Step>
-  <Step title="Assign candidates">
-    Assign from the candidate form, the bulk **Add to sub category** action, or by chest number.
-  </Step>
-</Steps>
+## Assign or move candidates
 
-<Note>
-  If you narrow a set's categories, assignments of candidates in the removed categories are cleared. You see the count first. Changing a candidate's category also clears sub categories that no longer apply.
-</Note>
+1. Open an item and choose **Add Candidate**. For multiple candidates, choose **Add Bulk**, enter comma-separated chest numbers and select **Add Bulk**.
+2. Check the resulting list against your numbers. Some numbers may match while others are skipped.
+3. To move a candidate, remove them from the old item first, then add them to the new one. Check the set's scope if a candidate is missing.
 
-## Filters
+You can also assign items in the [candidate form](/admin/candidates) or use **Add to sub category** on selected candidates. Look for the set name when filtering registrations, schedules or reports.
 
-Each set appears as its own filter, named after the set, with its items as options. Use them on candidates, registrations, schedules and reports.
+## Import or remove items
+
+1. With import access, select **Import** → **Sample Excel**. Upload CSV or XLSX and map **Classification** to the set and **Value** to the item.
+2. Choose **Preview**, check the rows and **Save**. If adding multiple items fails, ask the owner to check your import access. A festival owner can also choose **Import from sub-fest**, select the source, review the preview and **Import**.
+3. To delete items, remove references from candidates, programmes and topper lists first. Use **Select**, check the items or choose **Select all**, then **Delete selected**. Use **Set actions** to delete a whole set.

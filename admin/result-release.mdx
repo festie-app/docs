@@ -1,50 +1,55 @@
 ---
-title: "Result Release"
-description: "Publish grouped results to your public website."
+title: "Publish or withdraw results"
+description: "Review a draft, share it with reviewers and publish or unpublish a group of results."
 ---
 
-Once results are entered, they remain private. The **Result Release** feature allows you to bundle several results together and publish them to the public website at once.
+Open **Results** → **Announcement** in the sub-fest. If your festival renamed **Announcement**, look for **Release** instead. You need editing access to manage releases. First [verify scores and generate results](/admin/results-entry). A saved score alone does not make a programme ready to publish.
 
-## Prerequisites
+## Prepare a release
 
-- Results must be entered and saved for the programmes you wish to publish.
+1. Select **Start Publishing Results** for your first release. Later, choose **New announcement** to publish or **New unpublish announcement** to withdraw results. If another organizer already saved a draft, choose **Continue Draft**. There is one shared draft.
+2. Optionally enter a **Announcement name**, **Venue** and **Note**. To change the name later, select **Rename Announcement**, enter the new name under **Release Name** and select **Save**.
+3. Choose generated results under **Available to publish** or published results to withdraw. Review any suggested selection before confirming it. Use **Clear all** to start over.
+4. Check the projected changes to team points and toppers. On a phone, open **View Toppers**.
+5. Select **Save Draft** to finish later. Selected programmes become checked for publication or withdrawal. Their public visibility stays the same. To release a programme from the draft, deselect it and save. **Delete Draft** clears the shared selection and restores the previous status.
 
-Navigate to `Subfest > Results > Release`.
+## Share a release for review
 
----
+<Warning>
+  A share link can reveal draft results before publication. The default **Anyone with the link** allows anyone who receives it to view the release.
+</Warning>
 
-## Publishing Results
+1. Open **Share**. For a private review, choose **Invited emails**, enter addresses under **Emails** and select **Add**. Reviewers must sign in with an invited address.
+2. To limit access, select **Set expiration date** and choose a future date.
+3. Select **Create link**, or **Save** for an existing link. Use **Copy link** or **Send invites** for invited reviewers.
+4. Use **Revoke** to stop access or **Enable link** to restore it. **New link** invalidates the old address.
 
-<Steps>
-  <Step title="Start Publishing">
-    Click **Start Publishing Results** and choose whether you want to Publish or Unpublish results.
-  </Step>
-  <Step title="Name the Release">
-    Give your release a descriptive name (e.g., `Morning Session Results` or `Release 1`). 
-  </Step>
-  <Step title="Select Programmes">
-    The system will show you a list of all programmes that have results ready but are not yet published. Select the ones you want to include in this release.
-  </Step>
-  <Step title="Preview Live Changes">
-    As you select programmes, look at the sidebar! Festie will dynamically show you how these specific results will affect the overall Team Points and who will become the new Candidate Toppers. 
-  </Step>
-  <Step title="Draft or Publish">
-    - Click **Save Draft** if you want to prepare the release but publish it later.
-    - Click **Publish Result** to immediately push it live to the website.
-  </Step>
-</Steps>
+## Publish or withdraw the selection
+
+1. Recheck the programme list and the direction of the change. Select **Publish Results** or **Unpublish Results**.
+2. Decide whether to **Regenerate toppers after release** and confirm. Wait for processing to finish. If the connection drops, check **Published** or **Unpublished** and the job status before retrying.
+3. Check the public result and [topper lists](/admin/toppers). Automatic poster and certificate generation can finish separately. Use **More actions** → **Export Excel** or **Export PDF** for a copy.
+
+To reverse the latest completed release when no draft exists, open it and use **Unpublish** or **Publish**. For an earlier release or a smaller change, prepare a new release in the opposite direction.
+
+## Start from selected results
+
+In **Results**, select programmes and choose **Publish results** or **Unpublish results**. Choose **Create draft announcement** or **Add to announcement draft** for review. **Delete draft and create announcement** discards the existing draft. Check with other organizers first.
+
+Use **Urgent publish** or **Urgent unpublish** only when you are ready to act immediately. The operation locks eligible programmes and skips ineligible ones. Check which results actually changed.
+
+## Correct a result
+
+Review **More actions** → **History** first. For a programme without rounds, **Save & regenerate** can remove it from the draft or unpublish it before recalculating results. Check the corrected results and publish again when ready. If score editing is locked, follow the prompt to remove generated results before editing scores. For programmes with rounds, open the affected round to make the correction.
 
 ## Send results by WhatsApp
 
 Admins with permission to edit results can send a published release by WhatsApp. First, [set up WhatsApp](/admin/apps-and-plugins) for this sub-fest. Under **Plugins → WhatsApp → Notifications**, turn on **Enable WhatsApp Notifications**. Open **Result Notifications**, turn on **Enable Result Notifications** and click **Save Changes**. Festie uses the [result notification recipient setting](/admin/apps-and-plugins#choose-who-receives-result-notifications) to choose the candidate's or parent's number.
 
-1. Go to **Results → Release** and open a published release from **Published**.
+1. Go to **Results → Announcement** and open a published release from **Published**.
 2. Open **More actions** and click **Send Notifications**.
 3. In the floating panel, look for **Result notifications**. The job shows how many messages are still pending, including retries.
 
 The menu shows **Queuing notifications…** while Festie starts the job. If you click again while the request is in progress, or if an archive update is blocking the send, an error toast tells you why.
 
 The job shows a completed send once WhatsApp accepts every message in the job. If any messages could not be sent, it shows how many were unsent.
-
-## Unpublishing Results
-If a mistake was made, you can start a new Release, select "Unpublish", and choose the incorrectly published programme to instantly remove its results from the public website.

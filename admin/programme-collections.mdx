@@ -1,67 +1,39 @@
 ---
-title: "Programme Collections"
-description: "Group programmes into specific collections to organize reports and apply participation limits."
+title: "Programme collections"
+description: "Classify programmes for reports, participation limits and topper lists."
 ---
 
-Collections allow you to group multiple programmes together for filtering, reporting, and applying participation limits (Curbs). For example, you can group all stage performances into a "Stage" collection and all writing events into a "Non-stage" collection.
+Create a classification such as Venue type before setting [curbs](/admin/curbs). For example, you can limit each candidate to three Stage programmes. You can set up the values before adding programmes. For abilities like writing, use [Skills](/admin/skills).
 
-## Prerequisites
+## Create a classification
 
-- Your programmes have already been created or imported.
-- You have decided how you want to categorize them (e.g., Stage vs Non-stage, Type A vs Type B).
+1. With collection editing access, open **Programme** → **Collections** → **Add**.
+2. Enter **Classification Name**, for example Venue type. Add values such as Stage and Non-stage.
+3. Select **Save Collection**. If access is denied, ask the owner to check your import permission too.
 
-Open **Programme** > **Collections** in the sidebar. The page shows your custom collections.
+Search or sort to find the classification. Use **Classification actions** → **Add collections** for more values. You can also rename or delete classifications and values. To delete several, select them together and check the selection before confirming.
 
-<Note>
-  Skills are no longer a tab on this page. They have their own page under **Programme** > **Skills**. See [Skills](/admin/skills).
-</Note>
+## Import values
 
-## Managing Collections
+1. With import access, choose **Import** → **Sample Excel**. Upload CSV or XLSX and map **Classification** to the classification name and **Value** to each value.
+2. Select **Preview**, check the rows and **Save**. Review failed rows before retrying.
 
-<Steps>
-  <Step title="Create a Collection">
-    By default, you might see collections like `Stage` or `Non-stage`. To create a new one, click to add a collection and give it a name (e.g., `Type A Programmes`).
-  </Step>
-  <Step title="Assign Programmes to the Collection">
-    Once the collection is created, open it and click **Add Programme**. 
-    Select all the programmes that belong to this specific collection (e.g., select all Type A programmes) and add them.
-  </Step>
-  <Step title="Review the Collection">
-    Check the list inside the collection to ensure the correct programmes were added.
-  </Step>
-</Steps>
+A festival owner can also use **Import from sub-fest**. Select a source, check the preview and choose **Import**.
 
-## Change collections after results
+## Assign programmes
 
-You can add programmes to a collection or remove them at any result status, even after results are checked or published. Results and points don't change.
-
-Topper lists grouped by that collection key get a **Needs regeneration** badge. Click **Regenerate** on them to update the standings. See [Topper Lists](/admin/toppers#when-toppers-need-regeneration).
+1. Open a value, select **Add Programme**, choose programmes and select **Add**. For **Add Bulk**, separate programme codes with commas or line breaks.
+2. Check the list for missing codes. To switch a programme between values in the same classification, remove the old assignment first.
 
 ## Add the remaining programmes to a collection value
 
-Use this when a collection key has exactly two values (for example, Category: Junior and Senior) and you want every programme that has neither value to get one of them.
+If you can edit all collections and the classification has exactly two values, you can fill one in bulk.
 
-Who can do it: admins who can edit collections. Admins limited to specific collections can't use it.
+1. Open the value you want to fill, for example Non-stage.
+2. Select **Add remaining** next to **Add Bulk**. Check the classification and destination, then select **Add**.
 
-<Steps>
-  <Step title="Open the collection value">
-    In **Collections**, open the value you want to fill (for example, Junior). The key must have exactly two values.
-  </Step>
-  <Step title="Choose Add remaining">
-    Click **Add remaining**, next to **Add Bulk**. It doesn't appear for keys with more or fewer than two values.
-  </Step>
-  <Step title="Confirm">
-    The popup asks "Add all programmes without Category to Junior?". The wording follows your festival's terms. Click **Add**.
-  </Step>
-</Steps>
+Every programme without either value gets Non-stage in this example, including programmes with checked or published results. Programmes already assigned to Stage stay there.
 
-Every programme that has neither value now gets the one you picked, and the list refreshes. Programmes that already have the other value are not changed. Programmes whose results are checked or published are skipped.
+## Change collections after results
 
-## Why use Collections?
-
-1. **Filtering Reports:** Later, when you want to print team sheets or view results, you can easily filter to show only "Stage" programmes.
-2. **Applying Curbs:** If you want to limit candidates to participating in a maximum of 3 "Stage" programmes, you need a "Stage" collection set up first so you can apply the limit specifically to that collection.
-
-<Tip>
-  Always create your collections *before* setting up your Curbs (participation limits), as you will need to select the collection when building the limit rule.
-</Tip>
+You can add or remove programmes even after results are checked or published. Results and points stay the same. Open affected [topper lists](/admin/toppers) marked **Needs regeneration** and select **Regenerate** to refresh the standings.

@@ -1,9 +1,9 @@
 ---
 title: "Back up and restore a festival"
-description: "Save a full copy of your festival, download it, and restore it when you need to."
+description: "Save a backup of your festival, download it, and restore it when you need to."
 ---
 
-A backup is a full copy of your festival. You can download it and keep it safe. On the Pro plan, you can restore it to bring your festival back to how it was.
+A backup saves your festival's setup and competition records at a point in time. Check [what's included](#whats-included) before relying on it. You can download it and keep it safe. On the Pro plan, you can restore it to bring your festival back to how it was.
 
 ## Who can do this
 
@@ -26,7 +26,7 @@ The table shows each backup's **Created** date, **Status**, **Size**, **Records*
 </Tip>
 
 <Note>
-  Festie keeps your last 10 backups. Older ones are removed automatically.
+  By default, Festie keeps your last 10 backups. Older ones are removed automatically.
 </Note>
 
 ## Download or delete a backup
@@ -65,10 +65,10 @@ The backup is removed for good.
 
 Restore is available on the Pro plan only. On other plans, the **Restore** section shows **Pro plan only.** and an **Upgrade to Pro** button.
 
-You can restore into any festival. Restoring replaces all of the festival's current data with the data in the backup.
+Open the festival you own that should receive the backup. You can restore from a different festival. Check the destination and the plan first. The default file size limit is 2 GB.
 
 <Warning>
-  Restoring deletes all current data in this festival and loads the backup instead. Festie backs up your current data first, so you can go back to it if you need to.
+  Restoring replaces the destination's competition records, settings and memberships. It keeps the destination's ownership and uploaded files. Festie backs up your current data first, so you can go back to it if you need to.
 </Warning>
 
 1. Open the festival you want to restore into.
@@ -95,7 +95,7 @@ When the restore is done, the **Restore** section shows:
 
 ### What happens after a restore
 
-- Admins, members, judges and panel users from the backup get access automatically. They sign in with the same accounts.
+- Admins, members, judges and panel users with matching accounts can regain access from the backup. Review [user access](/admin/users-and-roles) before resuming work. They sign in with the same accounts.
 - The festival keeps its own name and web address.
 - You stay the owner.
 
@@ -107,7 +107,7 @@ Only backup files made by Festie can be restored. If a file was edited or damage
 
 ## What's included
 
-A backup includes everything in your festival:
+The backup includes these records.
 
 - All sub-festivals, with their candidates, teams, categories, programmes, registrations, schedules, judges, scores, results and toppers.
 - Templates, the website, settings and roles.
@@ -115,12 +115,23 @@ A backup includes everything in your festival:
 
 A backup doesn't include:
 
-- Billing and payments
+- Ownership, billing and payments
 - API keys and connected apps
 - Activity logs and AI chats
-- Pending invitations and share links
+- Pending invitations, share links and message delivery records
 - Certificate verification records
 
 <Warning>
   Uploaded files, like images, logos and documents, aren't copied into the backup. A restored festival keeps using the original festival's files. If you rely on a restored copy, don't delete files from the original festival.
 </Warning>
+
+## Copy future changes between sub-fests
+
+To share selected changes across linked sub-fests, use [Syncing rules](/admin/sub-fest-settings#sync-changes-between-sub-fests). This applies to supported changes going forward. A restore replaces records from a saved backup.
+
+## Recover unfinished background work
+
+1. Open the floating **Background work** or **Downloads** panel. If minimized, choose the status button or find **Background jobs** in **Ctrl K**.
+2. Check the relevant section, such as **Downloads**, **To confirm**, **Results**, **Notifications**, **Duplicates** or **Template sync**. Verify judgement sheets waiting for confirmation. Where **Cancel** is available for template sync, use it to stop that job.
+3. After reconnecting, return to the tab and check the updated status. Wait for **Preparing download** to finish. Use **Download all** for several ready files.
+4. If a job failed, check what already finished before retrying from the original page. For example, check recipients before resending alerts. Use **Dismiss** on finished items after saving the files you need.
