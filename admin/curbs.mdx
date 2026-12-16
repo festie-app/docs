@@ -3,7 +3,7 @@ title: "Set participation limits"
 description: "Use curbs to limit entries, flag shortfalls and investigate blocked registrations."
 ---
 
-Open **Programme** → **Curbs** in your sub-fest. Ask the owner for editing access to change a curb or import access to upload a spreadsheet.
+Open **Programme** → **Curbs** in your sub-fest. Use the table to compare candidate and team limits, programme scope and enforcement. On a phone, each curb appears as a card. Ask the owner for the access you need to edit, generate or import curbs.
 
 ## Set quick category limits
 
@@ -32,8 +32,18 @@ Check **Candidate Curb Report** and **Team Curb Report** for overlapping limits.
 
 Check existing entries before retrying [registration](/admin/registrations), a substitution or an import. Withdraw an incorrect entry or ask the organizer to correct the rule. Raising the candidate limit alone cannot resolve a team limit.
 
-## Generate or import several curbs
+## Generate curbs from participation rules
 
-- **Auto-Curb Generator** — Enter instructions or upload a PDF, then select **Generate Curbs**. You can **Cancel**. Check the draft categories, programmes, limits and enforcement, edit them and select **Create Curbs** with the count.
+You need **Auto Curb Generator** access. Claude checks the programmes, categories and collections in the sub-fest you have open.
+
+1. Select **Auto-Curb Generator**. Enter **Participation rules** or choose a **Rule document** in PDF, TXT or CSV format. If your PDF is a scan, paste the rule text instead.
+2. Select **Generate Curbs**. To stop generation, select **Cancel**. If Claude asks you to clarify a rule, edit the instructions and generate again.
+3. Review each draft. **Applicable candidate categories** determine whose entries count. **Programme scope** determines which programmes count. **Pick programmes** uses a fixed list. **Filters** includes programmes that meet the filters, including ones added later. **Filters + extra programmes** also includes your manual selections.
+4. Check the match count, candidate and team limits, and **Mandatory maximums**. A mandatory maximum can block registrations. A minimum shortfall appears in reports. Use **Edit rules** to return to your instructions.
+5. For each existing curb you want to change, select **Approve update to** followed by its name. **No change** drafts need no action. Use **Quick Category Limits** to change a quick limit.
+6. Select **Apply reviewed drafts**. If a draft fails to save, fix it and retry from the remaining drafts. If the existing curb changed since generation, use **Edit rules** to generate a fresh draft.
+
+## Import several curbs
+
 - **Import Curbs** — Download **Sample Excel**. Upload CSV or XLSX with **Curb Name** and **Applicable Categories**. Only the first 250 rows are selected. Map optional scope, programme categories, collections, programme type, programme codes, candidate and team minimums and maximums, **Mandatory** and **Violation Message**. **Override Existing** matches by name. Check **Preview**, select **Save** and retry failed rows only.
 - **Import from sub-fest** — Festival owners can select another sub-fest in the same festival. Check category names, collection keys and values and programme codes in the preview. Override existing rules only if intended. Review skipped rows after import.
