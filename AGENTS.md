@@ -30,4 +30,3 @@
 ## Content boundaries
 
 - The public docs cover workflows for festival owners, organizers, judges, teams, and volunteers.
-- Festie Control is an internal portal for Super Admins. Do not add Control guides, screenshots, or navigation entries to this public docs site in any language.
