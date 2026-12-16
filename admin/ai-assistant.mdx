@@ -3,7 +3,7 @@ title: "Use the AI assistant"
 description: "Look up festival records, review and apply changes, and redo saved changes with Festie AI."
 ---
 
-Use the assistant to get help with Festie, look up your festival records and make changes you review in chat.
+Use the assistant to get help with Festie, look up festival records, and make changes. If agent connections are available for your festival, you can also use a compatible external assistant.
 
 ## What Festie AI can and cannot do
 
@@ -14,7 +14,7 @@ Use the assistant to get help with Festie, look up your festival records and mak
 - Answer questions about Festie’s [Terms of Service](https://festie.app/terms), such as payments, plan renewal or acceptable use
 - Explain Festie’s [Refund & Cancellation Policy](https://festie.app/refund)
 - Open a page or form for you
-- Prepare changes you have permission to make, then apply them after you review them
+- Apply routine schedule and venue changes you request, and prepare higher-impact changes for your review
 - Send programme congratulations by WhatsApp after you approve the send
 
 **It cannot:**
@@ -52,10 +52,25 @@ For a total, ask “How many programmes are in this sub-fest?” You can leave o
 
 Use **Ask AI** in the festival or sub-fest where you want to make a change. You can ask for bulk edits or imports, schedule changes, attendance updates, or changes to settings, programmes, participants, teams, registrations, forms, content and websites. For templates, you can ask to create, duplicate or rename a template, or to apply an existing template as a default. Which changes you can apply depends on your permissions.
 
-1. In **Ask anything...**, describe the change and select **Send**. For example, ask “Rename the West Hall venue to Main Hall.” Give the full name or code if several records have similar names.
-2. In **AI changes**, check each record and the proposed values. If the review asks about syncing, select **Sync changes** to include the listed sub-fests or **Only this sub-fest** to keep the change local.
-3. Select **Apply changes** to proceed or **Cancel** to discard the review.
-4. Check the outcome in chat. If your connection drops during application, reopen the chat and check the review. Select **Check status** if it appears.
+1. In **Ask anything...**, describe the change. For example, ask “Rename the West Hall venue to Main Hall.” Give the full name or code if several records have similar names.
+2. To request a routine schedule or venue change, select **Apply changes** in the message box. Festie applies eligible changes with your current permissions and reports the outcome in chat. Select **Send** when you want to ask a question or review a proposed change first.
+3. For higher-impact actions such as publishing a schedule, check each record and proposed value in **AI changes**. If the review asks about syncing, select **Sync changes** to include the listed sub-fests or **Only this sub-fest** to keep the change local.
+4. In the review, select **Apply changes** to proceed or **Cancel** to discard it.
+5. Check the outcome in chat. If your connection drops while changes are being applied, reopen the review to check its status. Select **Check status** if it appears.
+
+## Connect an external AI agent
+
+Festival owners and sub-fest admins can connect an assistant that supports remote MCP and Festie sign-in. Each connection uses the festival and access scope you select. What the agent can see and change depends on your current Festie permissions. The external agent may have fewer read tools than Festie AI, especially for restricted admin roles. Form responses are available in Festie AI.
+
+1. Open **Ask AI** and select **Connect an AI agent**. You can also open it from **Ctrl K** when available.
+2. Select **Copy server URL** and add the URL as a remote MCP server in your assistant. Follow the assistant's sign-in prompts to return to Festie.
+3. Check the assistant name and callback address. Select a **Festival** and **Access scope**. Owners can select festival-level access or a sub-fest. Admins select an assigned sub-fest.
+4. For an agent that requests write access, select **Allow changes with my Festie permissions** if you want it to make changes. Leave the box clear for read access. Select **Connect**.
+5. To try a schedule check, return to **Connect an AI agent**, select **Copy example prompt**, and paste it into the connected assistant. Select **Download skills** if your assistant can import workflow skills.
+
+An agent with write access can apply eligible routine changes. For higher-impact changes, open the review link from the assistant. In Festie, check **AI changes** and select **Apply changes** or **Cancel**. Check the outcome before asking the agent to try a change again.
+
+To disconnect an agent, open **Connect an AI agent**. Find the agent under **Connected agents** and select **Revoke access**.
 
 ## Send congratulations from chat
 
