@@ -3,7 +3,7 @@ title: "Programmes and settings"
 description: "Create an individual, group or team competition, control who enters and choose how to score it."
 ---
 
-Open a sub-fest and select **Programmes**. You need permission to add programmes. Editing individual settings, importing and uploading concept notes can require separate access. If you cannot find a programme, clear your filters and ask an owner to check which categories you can access.
+Open a sub-fest and select **Programmes**. You need permission to add programmes. Editing individual settings, importing programmes and importing concept notes can require separate access. If you cannot find a programme, clear your filters and ask an owner to check which categories you can access.
 
 ## Filter programmes on desktop
 
@@ -56,11 +56,19 @@ To review [curbs linked to the programme](/admin/curbs), open **Overview** and c
 
 To remove one programme, choose **Delete Programme**. For several, select them and click **Delete**. Check the sync destinations before confirming. Every selection must be accessible and in **Draft**. Deletion removes the link here and can affect matching codes in synced sub-fests. Removing the last active link retires the shared programme.
 
-## Update concept notes
+<a id="update-concept-notes"></a>
 
-1. Choose **Upload Concept Note** (**Concept Note** on mobile). Choose **Enter Manually**, or use **Upload Document (PDF, TXT, DOCX)** or **Paste Text** followed by **Analyze & Draft with AI**.
-2. Check the programme matches and edit each draft. Use **Load More** for more programmes.
-3. Clear filters and review all loaded notes before **Save Changes (n)**. Saving includes loaded rows hidden by filters. Blank notes can clear existing notes across linked sub-fests.
+## Import concept notes
+
+With permission to import concept notes, you can update existing programmes at any status, including **Published**.
+
+1. Open **Programmes** in your sub-fest and choose **Import Concept Notes**. Look in the actions menu if it is condensed, or press **Ctrl K** and search for **Import Concept Notes**.
+2. Use **Sample Excel** to get a template, then click **Choose file** and select your CSV or XLSX file. Include up to 500 rows, with one note per **Programme Code**. Notes are plain text and keep their line breaks.
+3. Map the **Programme Code** and **Concept Note** columns and click **Preview**. Festie matches exact codes in your current sub-fest, ignoring letter case and spaces at either end.
+4. Check the matched programmes and edit any codes or notes directly in the preview. **Will replace existing note** marks a row that will overwrite a saved note. **Shared with other sub-fests** means the update will also appear in every sub-fest linked to that programme.
+5. Select **Import notes (n)**. Blank notes leave saved notes intact, and rows with errors are skipped. **Result** lists how many notes were imported, how many were blank and which rows had errors.
+
+To edit a single note when editing is available, open the programme's **Overview**, select **Edit** in **Concept Note** and click **Done** when finished.
 
 ## Find programmes across sub-fests
 

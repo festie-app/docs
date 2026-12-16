@@ -1,9 +1,9 @@
 ---
 title: "Use the AI assistant"
-description: "Look up festival records, find past conversations and rate replies from Festie AI."
+description: "Look up festival records, review and apply changes, and redo saved changes with Festie AI."
 ---
 
-Use the assistant to get help with Festie and to look up your festival records.
+Use the assistant to get help with Festie, look up your festival records and make changes you review in chat.
 
 ## What Festie AI can and cannot do
 
@@ -14,11 +14,15 @@ Use the assistant to get help with Festie and to look up your festival records.
 - Answer questions about Festie’s [Terms of Service](https://festie.app/terms), such as payments, plan renewal or acceptable use
 - Explain Festie’s [Refund & Cancellation Policy](https://festie.app/refund)
 - Open a page or form for you
+- Prepare changes you have permission to make, then apply them after you review them
+- Send programme congratulations by WhatsApp after you approve the send
 
 **It cannot:**
 
-- Create, edit, delete or confirm anything. If you ask for a change, it tells you it cannot make it
-- Remember anything from your other conversations
+- Delete a festival or sub-fest, or delete records in bulk
+- Change access, roles or ownership, or change scores or results
+- Send other external messages
+- Edit template layers or the template canvas
 - Issue, approve or check the status of a refund
 - Give legal advice. The [Terms of Service](https://festie.app/terms) and [Refund & Cancellation Policy](https://festie.app/refund) pages are the authoritative text
 
@@ -35,8 +39,6 @@ Select **Ask AI** in the header. On a phone, select the AI icon. You can also pr
 
 Festie AI opens your latest saved chat for the current festival or sub-fest. You see placeholders while the chat loads. If you have no saved chats there, you see a welcome message.
 
-If a main Control admin turns off Festie AI, **Ask AI**, **AI Assistant**, and **AI Chats** disappear. You can reopen your saved chats when the assistant is turned back on.
-
 ## Get help or find records
 
 1. In **Ask anything...**, describe the task. For instructions, try “How do I schedule a registration window?” For current data, try “Which Junior programmes have no judges assigned?”
@@ -45,6 +47,31 @@ If a main Control admin turns off Festie AI, **Ask AI**, **AI Assistant**, and *
 4. On desktop in a sub-fest, use **Enter fullscreen** for a longer answer and **Exit fullscreen** to return to your workspace.
 
 For a total, ask “How many programmes are in this sub-fest?” You can leave out the programme name and code. If Festie AI can’t confirm the total, ask it to open the [programme list](/admin/programmes) so you can check the count there.
+
+## Review and apply changes
+
+Use **Ask AI** in the festival or sub-fest where you want to make a change. You can ask for bulk edits or imports, schedule changes, attendance updates, or changes to settings, programmes, participants, teams, registrations, forms, content and websites. For templates, you can ask to create, duplicate or rename a template, or to apply an existing template as a default. Which changes you can apply depends on your permissions.
+
+1. In **Ask anything...**, describe the change and select **Send**. For example, ask “Rename the West Hall venue to Main Hall.” Give the full name or code if several records have similar names.
+2. In **AI changes**, check each record and the proposed values. If the review asks about syncing, select **Sync changes** to include the listed sub-fests or **Only this sub-fest** to keep the change local.
+3. Select **Apply changes** to proceed or **Cancel** to discard the review.
+4. Check the outcome in chat. If your connection drops during application, reopen the chat and check the review. Select **Check status** if it appears.
+
+## Send congratulations from chat
+
+You can ask Festie AI to run **Send congratulations**, the action on the **Programmes** page. The programme results must be published in the current sub-fest. WhatsApp result notifications must be on, and you need permission to edit results. [Set up programme congratulations](/admin/programmes#send-congratulations-by-whatsapp)
+
+1. In the sub-fest, open **Ask AI**. Ask to send congratulations for the programmes you name. Say whether you want text only or posters where available.
+2. In **AI changes**, check the programme names and WhatsApp recipient count. Check whether the review shows **Text only** or **With available posters**.
+3. Select **Apply changes** to queue the messages. Open **Notifications** to check delivery.
+
+To repeat a send, ask “Redo that” in the chat. Festie AI checks who is eligible now and usually skips recipients WhatsApp already accepted. To message all eligible recipients again, ask “Redo that and resend to everyone.” Check the new recipient count and approve the fresh review.
+
+## Redo a saved change
+
+1. Open the chat where you made the change and ask “Redo that.” If Festie AI offers more than one past change, tell it which one you mean.
+2. Check the **Redo changes** review. Festie AI skips changes that are already in place and flags records that have changed since the original action. If a step needs to be handled in Festie, the review tells you which one.
+3. Select **Apply changes** for changes you want to reapply. If all steps are skipped, select **Finish review**.
 
 ## Open a page from chat
 
@@ -80,7 +107,9 @@ Select **Like** or **Dislike** below a finished reply. Select the other option t
 
 The assistant only shows data you have permission to see. Admin roles see what their role's permissions allow. To ask about a team's dashboard, you need permission to view teams. If you are limited to one team, you only see your own team. Only the festival owner can ask about the schedule across all sub-fests, connected apps, the festival website's publish state and page settings, screens, websites, domains, website analytics, website frames, media managers, invitations, the festival monitor, subscription and referrals.
 
-The [Auto-Curb Generator](/admin/curbs#generate-or-import-several-curbs) and [concept note tools](/admin/programmes#update-concept-notes) are separate. They can draft rules and programme descriptions for you. Review the drafts before saving.
+Use the **Auto-Curb Generator** to draft participation rules. Review the drafts before applying them. [Generate curbs from participation rules](/admin/curbs#generate-curbs-from-participation-rules)
+
+Use **Import Concept Notes** on **Programmes** to add notes from a spreadsheet. [Import concept notes](/admin/programmes#import-concept-notes)
 
 ## Find or remove a conversation
 
@@ -92,5 +121,3 @@ The [Auto-Curb Generator](/admin/curbs#generate-or-import-several-curbs) and [co
 Choose **New conversation** in **Chats** or **New AI conversation** in the chat header to start a separate task.
 
 Use **Delete AI conversation** for one discussion. **Delete all** removes all your conversations in the current festival or sub-fest view.
-
-Main Control admins can review and delete conversations. Other Control admins can review conversations and ratings if they have **AI Chats** access for the festival. If Festie AI identifies a request it could not answer, it can flag the reply for those admins to review.
