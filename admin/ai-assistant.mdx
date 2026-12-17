@@ -62,8 +62,14 @@ Use **Ask AI** in the festival or sub-fest where you want to make a change. You 
 
 Festival owners and sub-fest admins can connect an assistant that supports remote MCP and Festie sign-in. Each connection uses the festival and access scope you select. What the agent can see and change depends on your current Festie permissions. The external agent may have fewer read tools than Festie AI, especially for restricted admin roles. Form responses are available in Festie AI.
 
+On a trial, you can connect an assistant and see its available tools. Your festival shares up to 10 tool requests across all organizers and connected assistants. Each request shows an upgrade message. You need an active Basic or Pro plan for tools to run, including when they read or change festival data. Signing in and viewing the tool list use none of the 10 requests. Festie AI prompts inside the app have their own allowance.
+
 1. On the **Festival Dashboard**, find **Run your fest from your AI agent** above the profile and website cards. It also appears on the sub-fest dashboard, above **Getting started**.
-2. Select **Connect your AI agent** and pick your assistant. Follow the steps under **Choose your agent**: add Festie, then sign in. Web assistants such as Claude and ChatGPT connect only if your Festie server allows them.
+2. Select **Connect your AI agent** and choose **Claude**, **ChatGPT**, **Cursor**, **Gemini** (CLI), **Windsurf** (now Devin Desktop), or **Other**. Follow the setup steps for your assistant. Copy the server URL or configuration shown into your assistant, then sign in to Festie. If the assistant asks for an authentication method, choose **OAuth**.
+
+   - In Claude, if the connector asks how to register, you can use **Claude’s OAuth client** or **Automatic registration (DCR)**. Festie supports both options.
+   - In ChatGPT, choose **OAuth** when adding the MCP server.
+
 3. Check the assistant name and callback address. Select a **Festival** and **Access scope**. Owners can select festival-level access or a sub-fest. Admins select an assigned sub-fest.
 4. For an agent that requests write access, select **Allow changes with my Festie permissions** if you want it to make changes. Leave the box clear for read access. Select **Connect**.
 5. To try a schedule check, return to **Connect an AI agent**, pick a prompt under **Try a prompt**, copy it and paste it into the connected assistant. To import workflow skills, select **Download skills**.
