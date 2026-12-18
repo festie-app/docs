@@ -12,6 +12,17 @@ description: "Upload a candidate list, handle matching chest numbers or bring pa
 5. Match the columns. In manual mode, leave **Override Existing** off to skip matching chest numbers. Turn it on only to update the same person. It can replace shared festival profile details and change team and category assignments. Automatic numbering has no override option.
 6. Select **Preview** with the row count. Correct or remove invalid rows and select **Save**. Check failed and skipped rows against the [candidate list](/admin/candidates). Retry only the missing entries.
 
+## Prepare a list in Ask AI
+
+You need candidate import access in the sub-fest's Admin panel.
+
+1. Open **Ask AI** and select the paperclip next to **Send**. Choose a [supported spreadsheet, PDF, or photo](/admin/ai-assistant#ask-about-an-attached-file) up to 5 MB. For a workbook with more than one worksheet, select the **Chat files** icon and choose the worksheet with your candidate list.
+2. Send “Import the candidates from this file.” Festie suggests an import type and matches columns automatically. Check that the import type is **Candidates** and use **First record** to verify where the first row's values will go. If the detected header row or a column match needs a correction, select **Edit mapping**. You can import up to 500 spreadsheet rows at a time, or up to 100 rows from a photo or PDF.
+3. Select **Review import**. If the mapping is ready, Festie opens **Preview** directly. If **Map** opens, check the columns and any rows flagged as unreadable, then select **Preview**. Compare the preview with your source file and correct any mistakes or missing details.
+4. Select **Save** to import the candidates.
+
+Select **Download CSV** in Ask AI to keep a copy of the prepared table. You can reopen the chat to use the original attachment again.
+
 ## Import from another sub-fest
 
 Festival owners can use **Candidates** → **Import from sub-fest**. Select the source, review the candidates and check that team and category names match the destination. The same people are linked across events.

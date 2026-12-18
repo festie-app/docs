@@ -1,6 +1,6 @@
 ---
 title: "Use the AI assistant"
-description: "Look up festival records, apply changes, and redo saved changes with Festie AI."
+description: "Look up festival records, apply changes, and check background jobs with Festie AI."
 ---
 
 Use the assistant to get help with Festie, look up festival records, and make changes. If agent connections are available for your festival, you can also use a compatible external assistant.
@@ -15,7 +15,9 @@ Use the assistant to get help with Festie, look up festival records, and make ch
 - Explain Festie’s [Refund & Cancellation Policy](https://festie.app/refund)
 - Open a page or form for you
 - Apply supported changes you request, including updates to schedules, venues and registrations
+- Read attached spreadsheets, PDFs, and photos and prepare supported imports
 - Queue programme congratulations by WhatsApp
+- Check the progress of background jobs, including schedule generation and document exports
 
 **It cannot:**
 
@@ -39,6 +41,23 @@ Select **Ask AI** in the header. On a phone, select the AI icon. You can also pr
 
 Festie AI opens your latest saved chat for the current festival or sub-fest. You see placeholders while the chat loads. If you have no saved chats there, you see a welcome message.
 
+## Ask about an attached file
+
+1. In **Ask AI**, select the paperclip next to **Send** and choose a file up to 5 MB. Use CSV, TSV, XLS, XLSX, ODS, PDF, JPG, JPEG, or PNG. PDFs can have up to five pages.
+2. The composer shows a photo thumbnail or a file icon and filename. To remove the file before sending, select **×** in the photo’s top-right corner or next to the filename. Use the **Chat files** icon to choose a **Worksheet** when the workbook has multiple sheets.
+3. Ask a question about the selected file and select **Send**. The file moves from the composer into your sent message.
+
+You can ask follow-up questions about a sent file right away or after reopening the chat. To attach a saved file to a new message, choose it from **Chat files**. Each chat holds up to five files. Deleting the chat removes all its files.
+
+## Prepare an import
+
+1. Attach a file and ask Festie to import it. For example, send “Import programmes from this file.” The available import types depend on the current festival or sub-fest and your permissions.
+2. Check the suggested destination and column matches. Festie automatically looks for the header row in a spreadsheet. **First record** shows how values from the first data row match the destination fields. If you need to correct the header row, destination, or column matches, select **Edit mapping**. If Festie needs you to pick a destination, select **Choose import type**.
+3. Select **Review import**. Ready mappings can open the destination's preview directly. If the import screen asks you to check the mapping, make the corrections there and open the preview. Compare the rows with your source file and check any flagged rows. A photo or PDF can contain up to 100 import rows. Use **Download CSV** in Ask AI to keep a copy of the prepared table.
+4. Save or apply the import from the import screen when the preview is ready.
+
+Reading a file with AI or asking it to match columns uses the festival's AI prompt allowance. Adding a file and matching columns from known spreadsheet headers use no prompts. [Prepare a candidate list in Ask AI](/admin/import-candidates#prepare-a-list-in-ask-ai)
+
 ## Get help or find records
 
 1. In **Ask anything...**, describe the task. For instructions, try “How do I schedule a registration window?” For current data, try “Which Junior programmes have no judges assigned?”
@@ -48,11 +67,23 @@ Festie AI opens your latest saved chat for the current festival or sub-fest. You
 
 For a total, ask “How many programmes are in this sub-fest?” You can leave out the programme name and code. If Festie AI can’t confirm the total, ask it to open the [programme list](/admin/programmes) so you can check the count there.
 
+For a report or preview, try “Show the schedule changes since the last publication” or “Which programmes are ready for certificate generation?” The assistant uses your current permissions. Some reports require access to all records in the sub-fest.
+
+## Talk to Festie Support
+
+Festival owners and sub-fest admins who can use **Ask AI** can ask the Festie Support team for help. To start a new request, Festie AI needs to be available. Trial festivals also need a prompt remaining when you ask to hand off the chat.
+
+1. In **Ask AI**, type “I want to speak to a human” and select **Send**. Describe the issue if Festie AI asks what you need help with.
+2. Read the reply from the Festie guides and check **Sources** when shown. If Festie AI can’t find an answer in the guides, it tells you. The reply explains that asking again will share the visible messages in this chat with Festie Support.
+3. If you still need a person, type “I want to speak to a human” again and select **Send**. The chat shows **Waiting for support**. You can send more details while you wait.
+
+Staff replies appear as **Festie Support**. Open the **Festie Support replied** notification to return to the same chat. You can also open **Chats** from the conversation title and select **Support chats**. If AI is unavailable or the festival has used its AI prompts, open **Support chats** from the header or **Ctrl K** to see your existing requests. If the issue continues after the chat is resolved, select **Reopen support**. For a separate AI question, select **New AI chat** when available.
+
 <a id="review-and-apply-changes"></a>
 
 ## Apply changes from chat
 
-Use **Ask AI** in the festival or sub-fest where you want to make a change. You can ask for bulk edits or imports, schedule changes, attendance updates, or changes to settings, programmes, participants, teams, registrations, forms, content and websites. For templates, you can ask to create, duplicate or rename a template, or to apply an existing template as a default. Which changes you can apply depends on your permissions.
+Use **Ask AI** in the festival or sub-fest where you want to make a change. You can ask for bulk edits or imports, schedule changes, attendance updates, or changes to settings, programmes, participants, teams, registrations, forms, content and websites. If you own the festival, you can ask for bulk candidate changes from the festival dashboard. For templates, you can ask to create, duplicate or rename a template, or to apply an existing template as a default. Which changes you can apply depends on your permissions.
 
 1. In **Ask anything...**, describe the change. For example, ask “Rename the West Hall venue to Main Hall.” Give the full name or code if several records have similar names.
 2. Select **Send**. Festie applies supported changes you request using your current permissions.
@@ -92,9 +123,19 @@ To disconnect an agent, choose **Open setup** from the dashboard menu. You can a
 You can ask Festie AI to run **Send congratulations**, the action on the **Programmes** page. The programme results must be published in the current sub-fest. WhatsApp result notifications must be on, and you need permission to edit results. [Set up programme congratulations](/admin/programmes#send-congratulations-by-whatsapp)
 
 1. In the sub-fest, open **Ask AI**. Ask to send congratulations for the programmes you name. Say whether you want text only or posters where available.
-2. Select **Send**. When the reply says the messages are queued, open **Notifications** to check delivery.
+2. Select **Send**. When the reply says the messages are queued, ask about delivery in the same chat or open **Notifications**.
 
 To repeat a send, ask “Redo that” in the chat. Festie AI checks who is eligible now and usually skips recipients WhatsApp already accepted. To message all eligible recipients again, ask “Redo that and resend to everyone.”
+
+## Check a background job
+
+You can check schedule generation and imports, participation rule drafts, document and trophy exports, and programme congratulations delivery. A queued job is waiting to run or still in progress.
+
+1. Go back to the same festival or sub-fest and open the **Ask AI** chat where you requested the work. Ask “Did the schedule finish?” or “Is my document export ready?”
+2. If the assistant finds several jobs, tell it which one to check. It checks one job at a time and reports the current status.
+3. If the reply links to **Template Exports**, open it to find the finished file. You can also open **Reports** and select **Template Exports** if you have access. [Track generated files](/admin/reports)
+
+For a connected AI agent, ask it to check the job in the same festival or sub-fest. Include the reference from its change receipt if the agent asks which job to check.
 
 ## Redo a saved change
 
@@ -125,9 +166,9 @@ Select **Like** or **Dislike** below a finished reply. Select the other option t
 
 - **Programmes:** programmes, rules, collections, topics, skills, judging criteria and programme analytics
 - **Participants:** candidates, teams, categories, sub categories and substitutions. You can also ask about a team's dashboard: its members, entries, absences and alerts
-- **Registrations and schedules:** registrations, schedules, scheduling conflicts, venues and the schedule across all sub-fests
-- **Judging and results:** judges, results, toppers, point adjustments, auto-minus, trophies and appeals
-- **Content:** forms and responses, news, gallery, files, downloads, team notifications and templates
+- **Registrations and schedules:** registration eligibility, topic history, schedules, draft changes, scheduling conflicts, venues and the schedule across all sub-fests
+- **Judging and results:** judges, result reports and archives, toppers, point adjustments, auto-minus, trophies and appeals
+- **Content:** forms and responses, news, gallery, files, downloads, team notifications, templates and export readiness
 - **Screens and website:** screens, websites, domains, website analytics, website frames, and whether the festival website is published and its page settings
 - **People:** users, roles, media managers and invitations
 - **Festival:** sub-fests, dashboard, festival monitor, saved views, activity log and connected apps
@@ -135,7 +176,7 @@ Select **Like** or **Dislike** below a finished reply. Select the other option t
 
 The assistant only shows data you have permission to see. Admin roles see what their role's permissions allow. To ask about a team's dashboard, you need permission to view teams. If you are limited to one team, you only see your own team. Only the festival owner can ask about the schedule across all sub-fests, connected apps, the festival website's publish state and page settings, screens, websites, domains, website analytics, website frames, media managers, invitations, the festival monitor, subscription and referrals.
 
-Use the **Auto-Curb Generator** to draft participation rules. Review the drafts before applying them. [Generate curbs from participation rules](/admin/curbs#generate-curbs-from-participation-rules)
+Ask Festie AI to draft participation rules, or open the **Auto-Curb Generator**. Review the drafts before applying them. [Generate curbs from participation rules](/admin/curbs#generate-curbs-from-participation-rules)
 
 Use **Import Concept Notes** on **Programmes** to add notes from a spreadsheet. [Import concept notes](/admin/programmes#import-concept-notes)
 
