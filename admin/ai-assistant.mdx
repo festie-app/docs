@@ -51,10 +51,12 @@ Sent files stay with their messages. You can ask follow-up questions about them 
 
 ## Prepare an import
 
-1. Attach a file in **Ask AI** and send “Import these programmes.” Use the name of the record type you want to import. The available types depend on your permissions and the current festival or sub-fest.
-2. Check the chat reply. It shows how many records Festie matched, how the first record’s values map to Festie fields, and any columns it will skip. If the match looks wrong, reply **No** and correct the source file or use the manual importer for that record type.
-3. Reply **Yes** in the same chat to run the import, or **No** to cancel. If you switch files or chats, reload, or send another message before confirming, ask Festie to import the file again.
-4. Read the result in chat. If Festie points out a validation issue, correct the file and ask again. For schedule imports, Festie queues a job. Include the job ID from the reply when you ask whether it has finished.
+1. Attach a file in **Ask AI** and send “Import these programmes.” Use the name of the record type you want to import. You can also import point adjustments, skill and category max points, and user invitations. Importing invitations sends the invitation emails. The available types depend on your permissions and the current festival or sub-fest.
+2. Check the chat reply. Festie checks the records against your festival or sub-fest. It shows the record count, the first record, and any columns it will skip. If it finds a problem, such as a team or programme name that doesn’t match, it tells you in chat. Correct the file and ask again.
+3. Select **Import** above the message box to run the import. The button shows the record count, for example **Import 12**. Select **Cancel** to stop. Typed replies such as “Yes” or “No” don’t confirm or cancel. If you type another message, Festie drops the pending import. Ask again to bring it back.
+4. Read the result in chat. Festie shows how many records were imported, skipped or failed, and up to five record errors. For schedule imports, Festie queues a job and posts the result in the same chat when it finishes.
+
+A prepared import expires after 15 minutes. Ask again to refresh it. If you reopen the chat before you answer, the buttons come back for the latest pending import.
 
 AI requests to read a file or match columns use the festival's prompt allowance. Adding a file and automatically matching known spreadsheet headers use no prompts. [Import a candidate list in Ask AI](/admin/import-candidates#prepare-a-list-in-ask-ai)
 
