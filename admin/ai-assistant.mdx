@@ -1,6 +1,6 @@
 ---
 title: "Use the AI assistant"
-description: "Look up festival records, review and apply changes, and redo saved changes with Festie AI."
+description: "Look up festival records, apply changes, and redo saved changes with Festie AI."
 ---
 
 Use the assistant to get help with Festie, look up festival records, and make changes. If agent connections are available for your festival, you can also use a compatible external assistant.
@@ -14,8 +14,8 @@ Use the assistant to get help with Festie, look up festival records, and make ch
 - Answer questions about Festie’s [Terms of Service](https://festie.app/terms), such as payments, plan renewal or acceptable use
 - Explain Festie’s [Refund & Cancellation Policy](https://festie.app/refund)
 - Open a page or form for you
-- Apply routine schedule and venue changes you request, and prepare higher-impact changes for your review
-- Send programme congratulations by WhatsApp after you approve the send
+- Apply supported changes you request, including updates to schedules, venues and registrations
+- Queue programme congratulations by WhatsApp
 
 **It cannot:**
 
@@ -48,15 +48,17 @@ Festie AI opens your latest saved chat for the current festival or sub-fest. You
 
 For a total, ask “How many programmes are in this sub-fest?” You can leave out the programme name and code. If Festie AI can’t confirm the total, ask it to open the [programme list](/admin/programmes) so you can check the count there.
 
-## Review and apply changes
+<a id="review-and-apply-changes"></a>
+
+## Apply changes from chat
 
 Use **Ask AI** in the festival or sub-fest where you want to make a change. You can ask for bulk edits or imports, schedule changes, attendance updates, or changes to settings, programmes, participants, teams, registrations, forms, content and websites. For templates, you can ask to create, duplicate or rename a template, or to apply an existing template as a default. Which changes you can apply depends on your permissions.
 
 1. In **Ask anything...**, describe the change. For example, ask “Rename the West Hall venue to Main Hall.” Give the full name or code if several records have similar names.
-2. To apply a routine schedule or venue change directly, open **Send options** and select **Send and apply routine changes**. Festie applies eligible changes with your current permissions and reports the outcome in chat. Select **Send** to ask a question or review a proposed change first.
-3. For higher-impact actions such as publishing a schedule, check each record and proposed value in **AI changes**. If the review asks about syncing, select **Sync changes** to include the listed sub-fests or **Only this sub-fest** to keep the change local.
-4. In the review, select **Apply changes** to proceed or **Cancel** to discard it.
-5. Check the outcome in chat. If your connection drops while changes are being applied, reopen the review to check its status. Select **Check status** if it appears.
+2. Select **Send**. Festie applies supported changes you request using your current permissions.
+3. Check the outcome in chat. If your connection drops during a change, check the affected records in Festie before asking for the same change again.
+
+When a sub-fest sync rule is set to **Ask every time**, changes apply only to the current sub-fest. With **Sync on**, Festie can also update the configured sub-fests where you have permission to make that change.
 
 ## Connect an external AI agent
 
@@ -71,10 +73,13 @@ On a trial, you can connect an assistant and see its available tools. Your festi
    - In ChatGPT, choose **OAuth** when adding the MCP server.
 
 3. Check the assistant name and callback address. Select a **Festival** and **Access scope**. Owners can select festival-level access or a sub-fest. Admins select an assigned sub-fest.
-4. For an agent that requests write access, select **Allow changes with my Festie permissions** if you want it to make changes. Leave the box clear for read access. Select **Connect**.
-5. To try a schedule check, return to **Connect an AI agent**, pick a prompt under **Try a prompt**, copy it and paste it into the connected assistant. To import workflow skills, select **Download skills**.
+4. For an agent that requests write access, select **Allow changes with my Festie permissions** if you want it to make changes. Leave the box clear for read access.
+5. If you enabled changes, keep **Apply changes directly** selected under **How to apply changes** to apply changes as soon as the agent submits them. Choose **Require approval** to review each request in Festie before it runs. Select **Connect**.
+6. To try a schedule check, return to **Connect an AI agent**, pick a prompt under **Try a prompt**, copy it and paste it into the connected assistant. To import workflow skills, select **Download skills**.
 
-An agent with write access can apply eligible routine changes. For higher-impact changes, open the review link from the assistant. In Festie, check **AI changes** and select **Apply changes** or **Cancel**. Check the outcome before asking the agent to try a change again.
+With **Apply changes directly**, check the outcome in the connected assistant. For a sub-fest connection, **Ask every time** keeps the change within the selected sub-fest. **Sync on** can also update the configured sub-fests where you have permission.
+
+With **Require approval**, open the review link from the assistant and check **AI changes**. If Festie asks about syncing, select **Sync changes** or **Only this sub-fest**. Select **Apply changes** or **Cancel**. If Festie skips every change, select **Finish review**.
 
 To disconnect an agent, choose **Open setup** from the dashboard menu. You can also open the setup page from **Ask AI** or **Ctrl K** by selecting **Connect an AI agent**. Find the agent under **Connected agents** and select **Revoke access**.
 
@@ -83,16 +88,14 @@ To disconnect an agent, choose **Open setup** from the dashboard menu. You can a
 You can ask Festie AI to run **Send congratulations**, the action on the **Programmes** page. The programme results must be published in the current sub-fest. WhatsApp result notifications must be on, and you need permission to edit results. [Set up programme congratulations](/admin/programmes#send-congratulations-by-whatsapp)
 
 1. In the sub-fest, open **Ask AI**. Ask to send congratulations for the programmes you name. Say whether you want text only or posters where available.
-2. In **AI changes**, check the programme names and WhatsApp recipient count. Check whether the review shows **Text only** or **With available posters**.
-3. Select **Apply changes** to queue the messages. Open **Notifications** to check delivery.
+2. Select **Send**. When the reply says the messages are queued, open **Notifications** to check delivery.
 
-To repeat a send, ask “Redo that” in the chat. Festie AI checks who is eligible now and usually skips recipients WhatsApp already accepted. To message all eligible recipients again, ask “Redo that and resend to everyone.” Check the new recipient count and approve the fresh review.
+To repeat a send, ask “Redo that” in the chat. Festie AI checks who is eligible now and usually skips recipients WhatsApp already accepted. To message all eligible recipients again, ask “Redo that and resend to everyone.”
 
 ## Redo a saved change
 
 1. Open the chat where you made the change and ask “Redo that.” If Festie AI offers more than one past change, tell it which one you mean.
-2. Check the **Redo changes** review. Festie AI skips changes that are already in place and flags records that have changed since the original action. If a step needs to be handled in Festie, the review tells you which one.
-3. Select **Apply changes** for changes you want to reapply. If all steps are skipped, select **Finish review**.
+2. Check the outcome in chat. Festie AI skips changes that are already in place and flags records that have changed since the original action.
 
 ## Open a page from chat
 
