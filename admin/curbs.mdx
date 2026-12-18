@@ -34,14 +34,13 @@ Check existing entries before retrying [registration](/admin/registrations), a s
 
 ## Generate curbs from participation rules
 
-You need **Auto Curb Generator** access. Claude checks the programmes, categories and collections in the sub-fest you have open.
+You need **Auto curb generator** access and access to **Ask AI** in the current sub-fest.
 
-1. Select **Auto-Curb Generator**. Enter **Participation rules** or choose a **Rule document** in PDF, TXT or CSV format. If your PDF is a scan, paste the rule text instead.
-2. Select **Generate Curbs**. To stop generation, select **Cancel**. If Claude asks you to clarify a rule, edit the instructions and generate again.
-3. Review each draft. **Applicable candidate categories** determine whose entries count. **Programme scope** determines which programmes count. **Pick programmes** uses a fixed list. **Filters** includes programmes that meet the filters, including ones added later. **Filters + extra programmes** also includes your manual selections.
-4. Check the match count, candidate and team limits, and **Mandatory maximums**. A mandatory maximum can block registrations. A minimum shortfall appears in reports. Use **Edit rules** to return to your instructions.
-5. For each existing curb you want to change, select **Approve update to** followed by its name. **No change** drafts need no action. Use **Quick Category Limits** to change a quick limit.
-6. Select **Apply reviewed drafts**. If a draft fails to save, fix it and retry from the remaining drafts. If the existing curb changed since generation, use **Edit rules** to generate a fresh draft.
+1. Select **Auto-Curb Generator** under **Programme** → **Curbs**, or search for it with **Ctrl K**. **Ask AI** opens with a message you can edit.
+2. Add your participation rules to the message, or use the paperclip to attach a PDF up to 5 MB. Select **Send**.
+3. Check which candidate categories and programmes each draft covers. Verify the match count, candidate and team limits, and any changes to existing curbs. A mandatory maximum can block registrations. Ask for corrections in the same chat.
+4. Keep the same PDF selected if you used one. To approve all new curbs and updates, reply with exactly `Save curbs` immediately after reviewing the drafts. Festie saves the changes directly and skips unchanged curbs.
+5. Check the reply for saved or skipped curbs. If a curb changed during review, ask for a fresh draft. Edit quick limits in **Quick Category Limits**.
 
 ## Import several curbs
 

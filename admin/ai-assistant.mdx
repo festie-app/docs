@@ -43,7 +43,7 @@ Festie AI opens your latest saved chat for the current festival or sub-fest. You
 
 ## Ask about an attached file
 
-1. In **Ask AI**, select the paperclip next to **Send** and choose a file up to 5 MB. Use CSV, TSV, XLS, XLSX, ODS, PDF, JPG, JPEG, or PNG. PDFs can have up to five pages.
+1. In **Ask AI**, select the paperclip next to **Send** and choose a file up to 5 MB. Use CSV, TSV, XLS, XLSX, ODS, PDF, JPG, JPEG, or PNG. Ask AI extracts text from all PDF pages, up to 500,000 characters. It reads fully scanned PDFs directly. Very large documents may exceed the AI model’s limits.
 2. The composer shows a photo thumbnail or a file icon and filename. To remove the file before sending, select **×** in the photo’s top-right corner or next to the filename. Use the **Chat files** icon to choose a **Worksheet** when the workbook has multiple sheets.
 3. Ask a question about the selected file and select **Send**. The file moves from the composer into your sent message.
 
@@ -51,12 +51,12 @@ You can ask follow-up questions about a sent file right away or after reopening 
 
 ## Prepare an import
 
-1. Attach a file and ask Festie to import it. For example, send “Import programmes from this file.” The available import types depend on the current festival or sub-fest and your permissions.
-2. Check the suggested destination and column matches. Festie automatically looks for the header row in a spreadsheet. **First record** shows how values from the first data row match the destination fields. If you need to correct the header row, destination, or column matches, select **Edit mapping**. If Festie needs you to pick a destination, select **Choose import type**.
-3. Select **Review import**. Ready mappings can open the destination's preview directly. If the import screen asks you to check the mapping, make the corrections there and open the preview. Compare the rows with your source file and check any flagged rows. A photo or PDF can contain up to 100 import rows. Use **Download CSV** in Ask AI to keep a copy of the prepared table.
-4. Save or apply the import from the import screen when the preview is ready.
+1. Attach a file in **Ask AI** and send “Import these programmes.” Use the name of the record type you want to import. The available types depend on your permissions and the current festival or sub-fest.
+2. Check the chat reply. It shows how many records Festie matched, how the first record’s values map to Festie fields, and any columns it will skip. If the match looks wrong, reply **No** and correct the source file or use the manual importer for that record type.
+3. Reply **Yes** in the same chat to run the import, or **No** to cancel. If you switch files or chats, reload, or send another message before confirming, ask Festie to import the file again.
+4. Read the result in chat. If Festie points out a validation issue, correct the file and ask again. For schedule imports, Festie queues a job. Include the job ID from the reply when you ask whether it has finished.
 
-Reading a file with AI or asking it to match columns uses the festival's AI prompt allowance. Adding a file and matching columns from known spreadsheet headers use no prompts. [Prepare a candidate list in Ask AI](/admin/import-candidates#prepare-a-list-in-ask-ai)
+AI requests to read a file or match columns use the festival's prompt allowance. Adding a file and automatically matching known spreadsheet headers use no prompts. [Import a candidate list in Ask AI](/admin/import-candidates#prepare-a-list-in-ask-ai)
 
 ## Get help or find records
 
@@ -176,7 +176,7 @@ Select **Like** or **Dislike** below a finished reply. Select the other option t
 
 The assistant only shows data you have permission to see. Admin roles see what their role's permissions allow. To ask about a team's dashboard, you need permission to view teams. If you are limited to one team, you only see your own team. Only the festival owner can ask about the schedule across all sub-fests, connected apps, the festival website's publish state and page settings, screens, websites, domains, website analytics, website frames, media managers, invitations, the festival monitor, subscription and referrals.
 
-Ask Festie AI to draft participation rules, or open the **Auto-Curb Generator**. Review the drafts before applying them. [Generate curbs from participation rules](/admin/curbs#generate-curbs-from-participation-rules)
+Use **Auto-Curb Generator** in **Curbs** to open **Ask AI** with an editable message. Type your rules or attach a PDF, then review the drafts. Keep the same PDF selected if you used one. To approve all new curbs and updates, reply with exactly `Save curbs` immediately after reviewing the drafts. Festie saves the changes directly and skips unchanged curbs. [Generate curbs from participation rules](/admin/curbs#generate-curbs-from-participation-rules)
 
 Use **Import Concept Notes** on **Programmes** to add notes from a spreadsheet. [Import concept notes](/admin/programmes#import-concept-notes)
 
