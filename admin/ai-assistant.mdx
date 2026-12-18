@@ -72,16 +72,20 @@ On a trial, you can connect an assistant and see its available tools. Your festi
    - In Claude, if the connector asks how to register, you can use **Claude’s OAuth client** or **Automatic registration (DCR)**. Festie supports both options.
    - In ChatGPT, choose **OAuth** when adding the MCP server.
 
-3. Check the assistant name and callback address. Select a **Festival** and **Access scope**. Owners can select festival-level access or a sub-fest. Admins select an assigned sub-fest.
+3. Check the assistant name and callback address. Select a **Festival**. Under **Access scope**, choose one or more sub-fests in that festival. If you are an admin, choose from the sub-fests where you have an approved Admin panel assignment. If you own the festival and want festival-level access, select **Festival level** on its own.
 4. For an agent that requests write access, select **Allow changes with my Festie permissions** if you want it to make changes. Leave the box clear for read access.
 5. If you enabled changes, keep **Apply changes directly** selected under **How to apply changes** to apply changes as soon as the agent submits them. Choose **Require approval** to review each request in Festie before it runs. Select **Connect**.
 6. To try a schedule check, return to **Connect an AI agent**, pick a prompt under **Try a prompt**, copy it and paste it into the connected assistant. To import workflow skills, select **Download skills**.
 
-With **Apply changes directly**, check the outcome in the connected assistant. For a sub-fest connection, **Ask every time** keeps the change within the selected sub-fest. **Sync on** can also update the configured sub-fests where you have permission.
+When you connect several sub-fests, name the sub-fest you want the assistant to work in. The assistant works in one sub-fest at a time, and changes stay in that sub-fest.
+
+The assistant uses your current permissions. If you lose access to a selected sub-fest, it can still work in your other selected sub-fests where you have access. If you get access back, the assistant can use the same connection. If your Admin assignment was replaced, ask the assistant to resubmit any changes still awaiting approval under the previous assignment.
+
+With **Apply changes directly**, check the outcome in the connected assistant. If you connected a single sub-fest, **Ask every time** keeps the change within that sub-fest. **Sync on** can also update the configured sub-fests where you have permission.
 
 With **Require approval**, open the review link from the assistant and check **AI changes**. If Festie asks about syncing, select **Sync changes** or **Only this sub-fest**. Select **Apply changes** or **Cancel**. If Festie skips every change, select **Finish review**.
 
-To disconnect an agent, choose **Open setup** from the dashboard menu. You can also open the setup page from **Ask AI** or **Ctrl K** by selecting **Connect an AI agent**. Find the agent under **Connected agents** and select **Revoke access**.
+To disconnect an agent, choose **Open setup** from the dashboard menu. You can also open the setup page from **Ask AI** or **Ctrl K** by selecting **Connect an AI agent**. Under **Connected agents**, check the sub-fest names to find the right connection, then select **Revoke access**.
 
 ## Send congratulations from chat
 
