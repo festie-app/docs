@@ -85,7 +85,7 @@ Staff replies appear as **Festie Support**. Open the **Festie Support replied** 
 
 ## Apply changes from chat
 
-Use **Ask AI** in the festival or sub-fest where you want to make a change. You can ask for bulk edits or imports, schedule changes, attendance updates, or changes to settings, programmes, participants, teams, registrations, forms, content and websites. If you own the festival, you can ask for bulk candidate changes from the festival dashboard. For templates, you can ask to create, duplicate or rename a template, or to apply an existing template as a default. Which changes you can apply depends on your permissions.
+Use **Ask AI** in the festival or sub-fest where you want to make a change. You can ask for bulk edits or imports, schedule changes, attendance updates, or changes to settings, programmes, participants, teams, registrations, content and websites. If you own the festival, you can ask for bulk candidate changes from the festival dashboard. For templates, you can ask to create, duplicate or rename a template, or to apply an existing template as a default. Which changes you can apply depends on your permissions.
 
 1. In **Ask anything...**, describe the change. For example, ask “Rename the West Hall venue to Main Hall.” Give the full name or code if several records have similar names.
 2. Select **Send**. Festie applies supported changes you request using your current permissions.
@@ -95,12 +95,12 @@ When a sub-fest sync rule is set to **Ask every time**, changes apply only to th
 
 ## Connect an external AI agent
 
-Festival owners and sub-fest admins can connect an assistant that supports remote MCP and Festie sign-in. Each connection uses the festival and access scope you select. What the agent can see and change depends on your current Festie permissions. The external agent may have fewer read tools than Festie AI, especially for restricted admin roles. Form responses are available in Festie AI.
+Festival owners and sub-fest admins can connect an assistant that supports remote MCP and Festie sign-in. Each connection uses the festival and access scope you select. What the agent can see and change depends on your current Festie permissions. The external agent may have fewer read tools than Festie AI, especially for restricted admin roles.
 
 On a trial, you can connect an assistant and see its available tools. Your festival shares up to 10 tool requests across all organizers and connected assistants. Each request shows an upgrade message. You need an active Basic or Pro plan for tools to run, including when they read or change festival data. Signing in and viewing the tool list use none of the 10 requests. Festie AI prompts inside the app have their own allowance.
 
 1. On the **Festival Dashboard**, find **Run your fest from your AI agent** above the profile and website cards. It also appears on the sub-fest dashboard, above **Getting started**.
-2. Select **Connect your AI agent** and choose **Claude**, **ChatGPT**, **Cursor**, **Gemini** (CLI), **Windsurf** (now Devin Desktop), or **Other**. Follow the setup steps for your assistant. Copy the server URL or configuration shown into your assistant, then sign in to Festie. If the assistant asks for an authentication method, choose **OAuth**.
+2. Select **Connect your AI agent** and choose **Claude**, **ChatGPT**, **Cursor**, **Gemini** (CLI), **Windsurf** (now Devin Desktop), or **Other**. You can also press **Ctrl K** and open **Connect an AI agent**. For Claude or ChatGPT, you can [download the Festie plugin](#install-the-festie-plugin). To connect manually, follow the steps under **Set up** for your assistant. Copy the server URL or configuration shown into your assistant, then sign in to Festie. If the assistant asks for an authentication method, choose **OAuth**.
 
    - In Claude, if the connector asks how to register, you can use **Claude’s OAuth client** or **Automatic registration (DCR)**. Festie supports both options.
    - In ChatGPT, choose **OAuth** when adding the MCP server.
@@ -108,7 +108,7 @@ On a trial, you can connect an assistant and see its available tools. Your festi
 3. Check the assistant name and callback address. Select a **Festival**. Under **Access scope**, choose one or more sub-fests in that festival. If you are an admin, choose from the sub-fests where you have an approved Admin panel assignment. If you own the festival and want festival-level access, select **Festival level** on its own.
 4. For an agent that requests write access, select **Allow changes with my Festie permissions** if you want it to make changes. Leave the box clear for read access.
 5. If you enabled changes, keep **Apply changes directly** selected under **How to apply changes** to apply changes as soon as the agent submits them. Choose **Require approval** to review each request in Festie before it runs. Select **Connect**.
-6. To try a schedule check, return to **Connect an AI agent**, pick a prompt under **Try a prompt**, copy it and paste it into the connected assistant. To import workflow skills, select **Download skills**.
+6. To try a schedule check, return to **Connect an AI agent**, pick a prompt under **Try a prompt**, copy it and paste it into the connected assistant. To download workflow skills separately, select **Download skills**.
 
 When you connect several sub-fests, name the sub-fest you want the assistant to work in. The assistant works in one sub-fest at a time, and changes stay in that sub-fest.
 
@@ -119,6 +119,19 @@ With **Apply changes directly**, check the outcome in the connected assistant. I
 With **Require approval**, open the review link from the assistant and check **AI changes**. If Festie asks about syncing, select **Sync changes** or **Only this sub-fest**. Select **Apply changes** or **Cancel**. If Festie skips every change, select **Finish review**.
 
 To disconnect an agent, choose **Open setup** from the dashboard menu. You can also open the setup page from **Ask AI** or **Ctrl K** by selecting **Connect an AI agent**. Under **Connected agents**, check the sub-fest names to find the right connection, then select **Revoke access**.
+
+### Install the Festie plugin
+
+For Claude and ChatGPT, the plugin ZIP includes the Festie remote MCP connector and all Festie workflow skills. A public HTTPS Festie server is required.
+
+1. Open **Connect an AI agent** and select **Claude** or **ChatGPT** under **Choose your agent**.
+2. In **Claude plugin** or **ChatGPT plugin**, select **Download plugin**.
+3. Upload the ZIP to your assistant.
+   - Claude: Open **Plugins** → **Add** → **Upload plugin**, select the ZIP and open the installed plugin.
+   - ChatGPT: Open **Plugins** → **Add ZIP file**, select the ZIP and install the plugin.
+4. Connect Festie from the installed plugin, sign in and choose your access scope in Festie. Follow the same consent steps as when connecting manually.
+
+Your AI provider may restrict plugin uploads to certain accounts or workspaces. If ChatGPT marks the plugin **Desktop only**, use its desktop app. You can also connect manually using the setup steps in Festie.
 
 ## Send congratulations from chat
 
@@ -170,7 +183,7 @@ Select **Like** or **Dislike** below a finished reply. Select the other option t
 - **Participants:** candidates, teams, categories, sub categories and substitutions. You can also ask about a team's dashboard: its members, entries, absences and alerts
 - **Registrations and schedules:** registration eligibility, topic history, schedules, draft changes, scheduling conflicts, venues and the schedule across all sub-fests
 - **Judging and results:** judges, result reports and archives, toppers, point adjustments, auto-minus, trophies and appeals
-- **Content:** forms and responses, news, gallery, files, downloads, team notifications, templates and export readiness
+- **Content:** news, gallery, files, downloads, team notifications, templates and export readiness
 - **Screens and website:** screens, websites, domains, website analytics, website frames, and whether the festival website is published and its page settings
 - **People:** users, roles, media managers and invitations
 - **Festival:** sub-fests, dashboard, festival monitor, saved views, activity log and connected apps
