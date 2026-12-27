@@ -1,0 +1,159 @@
+---
+title: "Coupons"
+description: "Plan event meals, choose who eats and scan people in at the food counter."
+---
+
+Coupons helps you run food service at an event. Each person has a QR code, and your counter team scans it at the hall. Open it at [coupons.festie.app](https://coupons.festie.app).
+
+Coupons is a separate app with its own sign-in and its own plan. You can use it without a Festie festival.
+
+## Who can do what
+
+| Role | Access |
+| --- | --- |
+| **Owner** | Everything in the event, including general settings, the Festie connection, backup and adding other Owners |
+| **Admin** | Meals, people, registrations, reports, scanning and other users, except Owners |
+| **Counter Manager** | Scanning, their own scans and occupancy for their assigned halls |
+
+The person who creates the event is its primary owner. Their plan covers the event.
+
+## Create an event
+
+1. Open [coupons.festie.app](https://coupons.festie.app) and sign in or create an account.
+2. Choose **Create event**. If this is your first event, the form is already open.
+3. Enter the **Event name** and check the **Event address**.
+4. Choose **Create event**. The **Dashboard** opens.
+
+## Add people, teams and groups
+
+Groups decide who can eat at a meal. Teams show which team a person belongs to.
+
+1. Open **People** → **Teams** and choose **Create team**. Enter a **Team name** and **Short code**. Skip this if you don't use teams.
+2. Open **People** → **Groups** and choose **Create group**.
+3. Open **People** → **People** and choose **Register person**. Enter their **Person ID**, name and role. Add a team, group or phone number if you need it. The Person ID is the value in their QR code.
+
+To add many people, open **Import and export** on the **People** page and choose **Import people**. Use an Excel or CSV file. Check the rows marked **Need fixing** before you add them. Choose **Download tokens** in the same menu to save QR images.
+
+## Import candidates from Festie
+
+Only an **Owner** can connect Festie and import candidates. Admins may see the import button, but their import is refused.
+
+Candidates need a chest number in Festie. It becomes their Person ID, so their chest number QR code works at the counter. Candidates without one are skipped.
+
+### Connect once
+
+1. Open **Settings** → **Festie** and choose **Connect with Festie**.
+2. In Festie, choose the festival and fests, then authorize. You need permission to manage apps in that festival.
+
+### Import into a group
+
+1. Open **People** → **Groups** and choose **Import from Festie**.
+2. Choose who to import:
+   - **By date**: tick the **Fests**, choose a date and choose **Add date**. This finds candidates with programmes on that date.
+   - **By programme**: choose **Choose programmes** and pick them. Registered candidates are included even if the programme is not scheduled.
+3. Under **Import into**, choose **New group** or **Existing group**.
+4. Check how many candidates are new, already imported or skipped.
+5. Choose **Import into new group** or **Import into group**.
+
+Their teams are imported too.
+
+<Note>
+This is a one-time import. If more candidates register in Festie later, import again. People already imported are not added twice.
+</Note>
+
+## Add halls and food
+
+1. Open **Meals** → **Halls** and choose **Add hall**.
+2. Enter the **Hall name** and **Capacity**. Set the percentages for the warning and critical alerts.
+3. To list dishes, open **Meals** → **Food items**. You can also add dishes from **Food menu** on a meal. Food is optional.
+
+## Plan and publish a meal
+
+1. Open **Meals** → **Schedule** and choose **Add day**. Choose the date, tick the meals and check their times.
+2. Open a meal. Under **Who eats?**, choose **Choose people** and select groups or single people.
+3. Under **Which halls?**, choose **Choose halls**.
+4. Under **Who sits where?**, choose one:
+   - **Anyone can use any hall**.
+   - **Give each person a hall**, then choose **Place people**. Use **Auto-place** or move people yourself.
+5. Choose **Publish**.
+
+Your changes save as you work, but scanners use only the published plan. Publish again after each change.
+
+<Warning>
+If you give each person a hall, anyone without a hall can't eat until you place them and publish again. After you publish this way, you can't switch the meal back to any hall.
+</Warning>
+
+Meals open by themselves at their start time.
+
+## Scan at the counter
+
+1. Counter Managers open **Scanner**. Owners and Admins choose **Scan**.
+2. Choose the hall you are working in.
+3. Scan the person's QR code. If it won't scan, enter their Person ID under **Find by ID** and choose **Find**.
+4. Read the result before you let the person in.
+
+| Result | What it means |
+| --- | --- |
+| **Entry recorded** | The person can enter |
+| **Already entered** | They were scanned before. Choose **Reject**, or **Mark as exit** if they are leaving |
+| **Wrong hall** | They have a place in another hall |
+| **Not allowed for this meal** | They are not on this meal's list |
+| **Not registered** | The code does not match a person in the event |
+| **No meal right now** | No meal is open |
+
+For a booking coupon, choose **Admit all**, or choose how many adults and children are entering.
+
+### Work without a connection
+
+Open the scanner while connected before service starts, so the device can load the halls, meals and people. Keep the scanner open during service.
+
+| Works offline | Needs a connection |
+| --- | --- |
+| Scanning people's own QR codes | Scanning coupons from registration links |
+| Saving scans on the device | Getting newly published changes |
+
+Offline scans are checked again when the device reconnects, so a result can change. Before you close the scanner, wait until all scans are synced or choose **Sync now**.
+
+## Take bookings with a registration link
+
+Owners and Admins can let guests book meals without signing in. The primary owner's plan must include public registrations.
+
+1. Schedule the meals first.
+2. Open **Registrations** and choose **Create link**.
+3. Enter a **Registration title** and tick the **Included meals**. Each seat covers all of them.
+4. Choose the **Hall allocation**: any hall, a specific hall, or allocate later through seating.
+5. Under **Registration fee**, choose **Free** or **Paid**. For paid links, set the adult and child prices.
+6. Add seat limits and opening or closing dates if you need them.
+7. Choose **Publish link**, then **Copy link**.
+
+**Paid** works only if the plan includes paid bookings and online payment is available.
+
+Guests choose their seats and enter their name, WhatsApp number and email. One QR coupon covers their whole booking. It is sent by WhatsApp and email.
+
+Open a link's **Bookings** tab to find a booking. Open the booking to resend its coupon or choose **Request cancellation**. You can ask for a cancellation only before the coupon is used, and the coupon stays active until the request is approved.
+
+To stop new bookings, choose **Pause**. Existing coupons stay valid.
+
+Money from paid bookings goes to the primary owner's **My wallet**, in the profile menu. They can request a withdrawal there.
+
+## Invite users
+
+1. Open **Settings** → **Users** and choose **Add user**.
+2. Enter their email and choose a role. For a Counter Manager, choose their halls too.
+3. Choose **Copy link** and send it to them yourself.
+
+The link works once and expires after 7 days. They must sign in with the email you entered. If it expires, choose **Generate new link**.
+
+## View reports
+
+- **Reports** → **Charts** shows attendance trends.
+- **Reports** → **Downloads** has reports for meals, team-wise food, entries, capacity warnings and exceptions. Choose a report and filters, then download it as **Excel** or **PDF**.
+- **Activity** shows scans as they were recorded.
+
+Charts and downloads depend on the primary owner's plan.
+
+## Plan and limits
+
+Plans set limits for active events and for people in each event. Seats booked through registration links count as people. Some features, such as public registrations, paid bookings, charts, downloads and backups, are only in certain plans.
+
+See current plans on the [Coupons pricing page](https://coupons.festie.app/#pricing). When signed in, open [Plan and billing](https://coupons.festie.app/billing) to check your usage or upgrade. If you reach the event limit, archive a finished event or upgrade.

@@ -89,8 +89,23 @@ Festival owners and sub-fest admins can connect an assistant that supports remot
 
 On a trial, you can connect an assistant and see its available tools. Your festival shares up to 10 tool requests across all organizers and connected assistants. Each request shows an upgrade message. You need an active Basic or Pro plan for tools to run, including when they read or change festival data. Signing in and viewing the tool list use none of the 10 requests. Festie AI prompts inside the app have their own allowance.
 
+### Let your agent set itself up
+
+You can copy one setup prompt and paste it into your agent. The prompt is the same whichever agent you choose. It covers Claude Code, Codex, OpenCode, Cursor, Gemini CLI, Devin Desktop (Windsurf), Claude, ChatGPT and other agents.
+
+1. Open **Connect an AI agent** and select **Copy prompt** next to **Set up** and the assistant name. On a dashboard, you can instead select **Connect your AI agent**, then **Copy setup prompt**.
+2. Paste the prompt into your agent. It adds the Festie server and, if it can write files and supports Agent Skills, installs the Festie skills. Their names start with `festie-`. The prompt tells the agent to ask before it changes existing settings or replaces a skill file that differs.
+3. Sign in to Festie when the agent asks. Follow steps 3 to 5 under [Connect step by step](#connect-step-by-step) to choose your festival and access.
+4. Read the agent's report. It tells you where it added the server and skills, and what is left for you to do.
+
+Claude on the web or desktop (not Claude Code) and ChatGPT cannot set themselves up. They walk you through the steps instead. To get the skills there, [install the Festie plugin](#install-the-festie-plugin).
+
+If you see **Festie skills are still loading. Try again.**, wait a moment and copy the prompt again.
+
+### Connect step by step
+
 1. On the **Festival Dashboard**, find **Run your fest from your AI agent** above the profile and website cards. It also appears on the sub-fest dashboard, above **Getting started**.
-2. Select **Connect your AI agent** and choose **Claude**, **ChatGPT**, **Cursor**, **Gemini** (CLI), **Windsurf** (now Devin Desktop), or **Other**. You can also press **Ctrl K** and open **Connect an AI agent**. For Claude or ChatGPT, you can [download the Festie plugin](#install-the-festie-plugin). To connect manually, follow the steps under **Set up** for your assistant. Copy the server URL or configuration shown into your assistant, then sign in to Festie. If the assistant asks for an authentication method, choose **OAuth**.
+2. Select **Connect your AI agent** and choose **Claude**, **ChatGPT**, **Cursor**, **Gemini** (CLI), **Windsurf** (now Devin Desktop), or **Other**. You can also press **Ctrl K** and open **Connect an AI agent**. For Claude or ChatGPT, you can [download the Festie plugin](#install-the-festie-plugin). To connect manually, follow the steps under **Set up** for your assistant. Copy the server URL or configuration shown into your assistant, then sign in to Festie. If the assistant asks for an authentication method, choose **OAuth**. The Claude and ChatGPT web apps connect only if your Festie server allows them.
 
    - In Claude, if the connector asks how to register, you can use **Claude’s OAuth client** or **Automatic registration (DCR)**. Festie supports both options.
    - In ChatGPT, choose **OAuth** when adding the MCP server.

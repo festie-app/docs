@@ -112,6 +112,7 @@
                   "admin/result-release",
                   "admin/point-adjustments",
                   "admin/trophies",
+                  "admin/posters-and-certificates",
                   "admin/toppers",
                   "admin/reports",
                   "admin/billing",
@@ -163,6 +164,19 @@
                   "media/visitors",
                   "media/public-website",
                   "media/gallery-and-downloads"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Apps",
+            "icon": "grid-2",
+            "groups": [
+              {
+                "group": "Apps",
+                "pages": [
+                  "apps/faces",
+                  "apps/coupons"
                 ]
               }
             ]
