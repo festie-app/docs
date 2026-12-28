@@ -16,7 +16,7 @@ description: "Compare festival plans, check usage, change your subscription, con
 | Programmes | 25 | 150 | 350 |
 | Users | 3 | 10 | 20 |
 | Storage | 100 MB | 512 MB | 2,048 MB |
-| Website page views | No daily or monthly limit | No daily or monthly limit | No daily or monthly limit |
+| Website page views | Measured in [credits](#see-credits-used) | Measured in [credits](#see-credits-used) | Measured in [credits](#see-credits-used) |
 
 All three plans include these tools.
 
@@ -35,27 +35,60 @@ Basic and Pro are available for 3 months, 6 months or 1 year. See the current ra
 A new festival starts on a trial automatically. Each festival gets one trial, and you can't start it again after it ends. Choose Basic or Pro to continue. Only [festival owners](/admin/users-and-roles) can open the festival's billing settings. If you're an admin, ask an owner to check the plan.
 
 1. Open the festival and select **Settings → Billing**. Check the status, expiry date and the limits under **Usage**.
-2. Open **Usage** and select **Recalculate** to refresh counts across the festival. Check distinct users, candidates, programmes, sub-fests and storage. **WhatsApp credits** and **Website credits** show [your credits](#see-credits-used).
+2. Under **Usage**, select **Recalculate** to refresh counts across the festival. Check distinct users, candidates, programmes, sub-fests and storage. **WhatsApp credits** and **Website credits** show [your credits](#see-credits-used).
 3. Select **Resources** to open shared data or **Storage** to see what takes up space. Hidden files still count. Festie adds up the real size of all your files, then rounds the total up to the next MB.
 
 To free space, select **Clear** beside the file group and confirm with **Clear**. Clearing **Avatar originals** keeps cropped photos but limits future recropping. Clearing **Exports** removes finished files and leaves running exports alone. Save any files you need first.
 
 ## See credits used
 
-Credits show how much you use WhatsApp, your website and the API. They're for information only. Festie doesn't charge for them or block anything because of them, even when you have 0 available.
+Page views, WhatsApp messages and API requests are measured in credits. 1 credit is ₹1. Website, WhatsApp and API credits are separate, so you can't use one type for another.
 
-Only festival owners can see credits. Open **Settings → Billing** and find these cards under **Usage**.
+| Credit type | What 1 credit covers |
+| --- | --- |
+| **Website** | About 200 light page views, such as the home page. Or about 100 views of the schedule, gallery, news or downloads. Or about 40 views of result pages. |
+| **WhatsApp** | About 1 message that WhatsApp accepts. Login codes and messages about your Festie account, such as festival created or payment received, are free. |
+| **API** | About 100 standard calls. Light calls use less and heavy calls use more. [See API credits](/api/overview#see-api-credits-used). |
 
-- **WhatsApp credits** — Each message WhatsApp accepts uses 1 credit. Login codes and messages about your Festie account, such as festival created or payment received, aren't counted.
-- **Website credits** — 100 page views use 1 credit.
+These rates can change. **Add credits** shows an estimate at the current rates before you pay.
 
-Each card shows the credits used and the credits in your plan. Below that, you see how many are **available**. If your plan sets no WhatsApp amount, the card shows **No limit**.
+Only festival owners can see credit amounts. Open **Settings → Billing** and find **WhatsApp credits** and **Website credits** under **Usage**.
 
-Your plan's credits cover its whole term, for example 3 months. The count starts on the day your current plan started. It starts again when you change or renew your plan. Festie has converted your use from before credits existed automatically.
+The main number on each card is the credits you have available, such as **100 available**. It adds up your plan, gifted and bought credits. The line below shows the credits used, then any **gifted** or **bought** credits you still have, and the date to use bought credits by. This line starts with **Low** when few credits are left, **No credits left** at zero, or **No active plan** if no plan is running. If your plan sets no limit for that type, the card shows **No limit** with the credits used below, and you don't need credits for it.
 
-WhatsApp messages, website page views and API requests have no daily or monthly limit. Your website stays online however many views it gets. It goes offline only if you have no active plan or your plan has no website allowance.
+- **Plan credits** last until your plan ends. An upgrade or add-on during the same term doesn't reset what you've used. If you renew the same plan early, the new credits start when the current term ends.
+- **Bought credits** last 12 months. You need a running plan to use them.
 
-You can also see **WhatsApp credits** in a sub-fest under [**Plugins → WhatsApp → Overview**](/admin/apps-and-plugins#check-message-activity). **API credits** are under [**Website → Developer**](/api/overview#see-api-credits-used).
+Festie uses plan credits first, then gifted credits, then bought credits.
+
+You can also see **WhatsApp credits** in a sub-fest under [**Plugins → WhatsApp → Overview**](/admin/apps-and-plugins#check-message-activity), and on the festival's **WhatsApp analytics** page. **Website credits** are also at the top of [**Website → Analytics**](/media/public-website#check-visits). **API credits** are under [**Website → Developer**](/api/overview#see-api-credits-used).
+
+### When credits run low
+
+The person who created the festival gets an email when 20% of a credit type is left, and another when it reaches 0. At 0:
+
+- **Website** — Visitors see **This website is temporarily unavailable**. Stage screens and the website preview in the admin keep working. The website returns shortly after you add credits.
+- **WhatsApp** — Messages such as result updates stop. Login codes still go out.
+- **API** — Apps that use your API key [get an error](/api/overview#http-status-codes) until you add credits.
+
+Your website also goes offline if you have no active plan or your plan doesn't include a website.
+
+### Add credits
+
+Only festival owners can add credits, and the festival needs a running plan.
+
+1. Open **Settings → Billing** and find the card under **Usage**. For API credits, open **Website → Developer**.
+2. Select **Add credits**.
+3. Choose an amount, or enter a whole number under **Credits**. You can add 50 to 50,000 credits at a time. Check the estimate below it.
+4. Select **Pay** and complete the payment in the Razorpay window.
+
+Your credits are added when Festie confirms the payment. To get the invoice, see [download an invoice](#download-an-invoice).
+
+If your festival pays manually, **Add credits** opens a WhatsApp chat with the Festie team instead. The message already names the credit type and your festival. Send it to make your request.
+
+### Get a refund for unused credits
+
+Credits you bought online can be refunded if you haven't used them and they haven't expired. You get back ₹1 for each unused credit. To ask for a refund, [contact the Festie team](https://festie.app/contact).
 
 ## Increase a limit
 
@@ -176,7 +209,7 @@ For payment history across festivals you own, open your profile menu and select 
 
 ## Get your payment message on WhatsApp
 
-When Festie receives a plan payment, it sends a WhatsApp message to the festival's primary owner. That's the person who created the festival. Shared owners and admins don't get it.
+When Festie receives a payment for a plan or for credits, it sends a WhatsApp message to the festival's primary owner. That's the person who created the festival. Shared owners and admins don't get it.
 
 The message shows the amount and a payment ID, with the invoice attached as a PDF. You get it in either case:
 

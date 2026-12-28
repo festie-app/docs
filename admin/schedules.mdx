@@ -5,6 +5,10 @@ description: "Set up venues, schedule programmes and rounds, review conflicts an
 
 In the sub-fest, open **Schedule**. You need schedule editing access. Importing, automatic scheduling and publication can require additional permission. **Edits stay in draft until you publish them.** Other users keep seeing the published schedule.
 
+To follow the event live, select **Monitor my fest** at the top of the **Schedule** page. On a phone, open **More actions** (three dots) first. The button shows for the festival owner and for roles with festival monitor access. See [monitor the whole festival](/admin/dashboard#monitor-the-whole-festival).
+
+On a phone, **Print** and **Excel** are also in **More actions**. **Publish** appears with a count, such as **Publish (3)**, only when you have unpublished changes.
+
 ## Add venues
 
 1. Open **Venues** → **Add Venue**. Enter **Name** and any **Location**, **Capacity**, **Display Order**, **Description** and facilities.
@@ -34,7 +38,7 @@ If an organizer shares a festival schedule link, open it with festival schedule 
 
 ## Place programmes and breaks
 
-1. Open **Schedule** → **Editor**. Choose **Table view** or **Column view**. On mobile, open **More actions** for **Import**, **Export** and **Auto Schedule**.
+1. Open **Schedule**. On the **Overview** tab, choose **Calendar editor** or **Table editor**. If nothing is scheduled yet, choose **Open editor**. On a desktop, you can also use **Schedule** → **Editor** in the sidebar. To switch later, open **More actions** and choose **Open table** or **Open calendar**. On a phone, the same menu holds **Conflicts** with a red count, **Auto Schedule**, **Export** and **Import**. You only see the actions your role allows.
 2. In schedule settings, set **Gap between programmes (minutes)**, **Start time** and **End time**. Set **Colour cards by** to **Venue** or **Category** and click **Save**.
 3. Choose **Show panel**, select a programme or round and enter the date, time and duration. Check the duration if the editor supplies 30 minutes. Choose a venue and judges. Click **Add**. Avoid scheduling the whole programme alongside its rounds.
 4. To reschedule, open the slot and change its time or use **Remove** before adding a replacement. Select several slots to assign or remove judges or a venue together.
@@ -48,14 +52,16 @@ If an organizer shares a festival schedule link, open it with festival schedule 
 
 ## Download the draft schedule as Excel
 
-1. In the sub-fest, open **Schedule** → **Editor** and choose **Export**. On a phone, open **More actions** → **Export**. If Festie finds no programme slots to export, add a slot and try again.
+1. In the sub-fest, open the [schedule editor](#place-programmes-and-breaks) and choose **More actions** → **Export**. If Festie finds no programme slots to export, add a slot and try again.
 2. Open **Programme schedule.xlsx**. It includes the sub-fest's draft programme slots across all editor filters. Check programme names and codes, categories, venues, assigned judges by role, local dates and times, and durations before sharing the file.
 
 For a printable PDF of one venue or judge's schedule, follow [Print one venue or judge schedule](#print-one-venue-or-judge-schedule).
 
 ## Generate a draft automatically
 
-1. Choose **Auto Schedule** (beta). Under **Scope**, select **Unscheduled only** to keep existing slots or **Include existing schedules** to let those slots move.
+If you can use Auto Schedule, a popup introduces it the first time you open **Schedule** in a browser. Select **Try Auto Schedule** to start, or **Not now** to close it. It does not show again in that browser.
+
+1. In the editor, choose **Auto Schedule** (beta). On a phone, it is in **More actions**. Under **Scope**, select **Unscheduled only** to keep existing slots or **Include existing schedules** to let those slots move.
 2. Under **Days**, click **Add schedule day**. Set working hours under **Timing**, then set **Gap**. In **Breaks & sessions**, choose **Add break** or **Add session** as needed.
 3. Choose **Venues** and click **Add rule**. For a programme, collection, category or type, use **Must use** for a required venue or **Prefer** if alternatives are acceptable.
 4. Choose **Generate now**. You can **Cancel generation**. Review **Conflicts** and unplaced programmes. Adjust your constraints and **Regenerate**, **Discard draft** or choose **Apply schedule** to transfer the proposal to the editor. Applying does not publish it.

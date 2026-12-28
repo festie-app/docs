@@ -132,6 +132,7 @@ Festie Public API uses standard HTTP response codes to communicate success and f
 | `200` | OK | The request succeeded and returns the requested payload. |
 | `400` | Bad Request | Missing required parameter (e.g. `subFestId` missing) or invalid parameter format. |
 | `401` | Unauthorized | Missing `X-API-Key` header, inactive API key, or expired key. |
+| `402` | Payment Required | The festival has no API credits left. The response has the code `API_CREDITS_EXHAUSTED`. |
 | `403` | Forbidden | Your festival plan does not include the public API feature. |
 | `404` | Not Found | The requested candidate, programme, news item, or subfest was not found. |
 | `429` | Too Many Requests | Rate limit exceeded (per-minute requests threshold reached). |
@@ -139,16 +140,28 @@ Festie Public API uses standard HTTP response codes to communicate success and f
 
 ## See API credits used
 
-API credits show how much you use the API. They're for information only. Festie doesn't charge for them or block anything because of them, even when you have 0 available. API requests have no daily or monthly limit. Only the [per-minute limit](/api/authentication#rate-limits) for each key applies.
+API requests are measured in API credits. 1 credit is ₹1. API credits are separate from website and WhatsApp credits. There is no daily or monthly request limit, but each key has a [per-minute limit](/api/authentication#rate-limits).
 
 Only festival owners can see API credits, and your plan must include API access.
 
 1. Open **Website**, then select the **Developer** tab.
 2. Find the **API credits** card, above **API Keys**.
 
-The card shows the credits used and the credits in your plan. Below that, you see how many are **available**, or **No limit** if your plan sets no amount. The count covers the whole festival and starts on the day your current plan started. It starts again when you change or renew your plan.
+The main number on the card is the credits you have available, or **No limit** if your plan sets no limit. The line below shows the credits used. It also shows any **gifted** or **bought** credits you still have. The card covers the whole festival. Plan credits last until your plan ends, and bought credits last 12 months.
 
-About 100 standard calls use 1 credit. Light requests use less. Long lists and requests for the whole festival use more. Refused calls and server errors are free.
+To get more, select **Add credits** on the card. See [add credits](/admin/billing#add-credits).
+
+How much a call uses depends on how heavy it is. These rates can change.
+
+- **Light calls**, such as sub-fests and categories — about 330 calls for 1 credit.
+- **Standard calls**, such as programmes, candidates and schedules — about 100 calls for 1 credit.
+- **Heavy calls**, such as results lists, team results and toppers — about 40 calls for 1 credit.
+
+A response with more than 50 rows uses more. Refused calls and server errors are free.
+
+### When API credits run out
+
+At 0 credits, API calls return `402` with the code `API_CREDITS_EXHAUSTED`. Retrying doesn't help until the owner adds credits. Show your users a clear message or use saved data until then.
 
 <Tip>
   Next, check out [Authentication & Rate Limits](/api/authentication) to learn how to create your API key and handle the per-minute limit.

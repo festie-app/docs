@@ -131,7 +131,7 @@ Each key can make 120 requests per minute by default. The **Rate** column under 
 
 Wait until the next minute, then try again.
 
-There is no daily or monthly limit on API requests. Your plan must include API access. Festie counts your use in [API credits](/api/overview#see-api-credits-used) for information only.
+There is no daily or monthly limit on API requests. Your plan must include API access. Requests use [API credits](/api/overview#see-api-credits-used). When the festival has no API credits left, the API returns a `402` error with the code `API_CREDITS_EXHAUSTED`.
 
 ### Response headers
 
@@ -142,7 +142,7 @@ Successful responses still include the older daily and monthly headers, so exist
 | `X-Public-API-Access-Mode` | Your access mode (`API_KEY`). |
 | `X-Public-API-Daily-Limit`, `X-Public-API-Monthly-Limit` | A very large number that means "no limit". |
 | `X-Public-API-Daily-Remaining`, `X-Public-API-Monthly-Remaining` | The same very large number. It doesn't go down as you make requests. |
-| `X-Public-API-Daily-Reset`, `X-Public-API-Monthly-Reset` | The start of the next day or month in UTC. Nothing is blocked before then. |
+| `X-Public-API-Daily-Reset`, `X-Public-API-Monthly-Reset` | The start of the next day or month in UTC. These dates don't affect your credits. |
 
 ### Sample response headers
 
@@ -159,5 +159,5 @@ X-Public-API-Monthly-Reset: 2026-10-01T00:00:00.000Z
 ```
 
 <Tip>
-  Don't rely on the daily and monthly headers in new code. Handle `429` errors instead: wait, then retry. Cache responses on your server to make fewer requests.
+  Don't rely on the daily and monthly headers in new code. Handle `429` errors instead: wait, then retry. Don't retry `402` errors until the owner adds credits. Cache responses on your server to make fewer requests.
 </Tip>
