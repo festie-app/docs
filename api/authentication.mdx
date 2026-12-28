@@ -1,6 +1,6 @@
 ---
 title: "Authentication & Rate Limits"
-description: "Generate API keys, authenticate requests, and monitor quota headers in the Festie Public REST API."
+description: "Generate API keys, authenticate requests, and handle the per-minute rate limit in the Festie Public REST API."
 ---
 
 Festie Public API uses secret API keys to authenticate developer requests. Each API key belongs to a specific festival and carries individual rate limits and usage tracking.
@@ -10,14 +10,14 @@ Festie Public API uses secret API keys to authenticate developer requests. Each 
 To generate an API key for your festival:
 
 <Steps>
-  <Step title="Navigate to Festival Settings">
-    In the Festie admin portal, click **Settings** from the sidebar menu, then select the **API Keys** tab.
+  <Step title="Open the Developer tab">
+    In the Festie admin portal, open **Website**, then select the **Developer** tab.
   </Step>
   <Step title="Verify Subscription Feature">
-    Ensure your festival's plan includes the **Developer API** feature. If needed, upgrade to an eligible plan under [Settings → Plan](/admin/billing).
+    Ensure your festival's plan includes the **Developer API** feature. If needed, upgrade to an eligible plan under [Settings → Billing](/admin/billing).
   </Step>
   <Step title="Generate the key">
-    Enter a recognizable name for the key (e.g. `Stage-LED-Display` or `Mobile-App-Client`). Optionally choose an expiration date and time, then click **Generate Key**. Keys made here return published data only. To read unpublished data, see the [Internal API](/api/internal/authentication).
+    Under **API Keys**, enter a recognizable **Name** for the key (e.g. `Stage-LED-Display` or `Mobile-App-Client`). Optionally choose a date and time under **Expires At**, then click **Generate Key**. The key returns published data only unless you turn on **Internal access (unpublished data)**. To read unpublished data, see the [Internal API](/api/internal/authentication).
   </Step>
   <Step title="Copy and Store Key Securely">
     Your raw API key will be displayed once. Copy and save it in your environment variables or secret manager.
@@ -37,7 +37,7 @@ To generate an API key for your festival:
 
   **Why browser-side calls are not allowed:**
   1. **Security Vulnerability:** Any visitor opening browser DevTools (Inspect > Network) can see your `X-API-Key` and copy it.
-  2. **Quota Hijacking:** Once compromised, an attacker can exhaust your festival's daily and monthly API quotas.
+  2. **Key misuse:** Anyone with your key can send requests as your festival and use up the key's per-minute limit, which blocks your own requests.
   3. **No Direct Browser Access:** The Festie Developer API does not allow open cross-origin client usage with raw secrets.
 </Warning>
 
@@ -125,48 +125,39 @@ print(data["data"])
 ```
 </CodeGroup>
 
-## Rate Limiting & Quotas
+## Rate limits
 
-Festie protects API availability with a dual-layer quota mechanism:
+Each key can make 120 requests per minute by default. The **Rate** column under **API Keys** shows the limit for each key. If you go over it, the API returns a `429` error with the message `API key rate limit exceeded`.
 
-### 1. Per-Minute Rate Limit
-Each key is allocated a per-minute rate limit (defaults to `120` requests per minute, or as configured in your festival key settings). If exceeded within a 60-second sliding window, the API responds with:
+Wait until the next minute, then try again.
 
-```json
-{
-  "statusCode": 429,
-  "message": "Too Many Requests"
-}
-```
+There is no daily or monthly limit on API requests. Your plan must include API access. Festie counts your use in [API credits](/api/overview#see-api-credits-used) for information only.
 
-### 2. Plan Quotas & Response Headers
-Every successful API response includes custom headers indicating your daily and monthly quota status:
+### Response headers
+
+Successful responses still include the older daily and monthly headers, so existing clients keep working. The limit and remaining values are now a very large number that means "no limit".
 
 | Header | Description |
 | :--- | :--- |
-| `X-Public-API-Access-Mode` | Identifies your access mode (`API_KEY`). |
-| `X-Public-API-Daily-Limit` | Total requests allowed per UTC calendar day. |
-| `X-Public-API-Daily-Remaining` | Remaining requests available in the current day. |
-| `X-Public-API-Daily-Reset` | UTC ISO timestamp when the daily counter resets (e.g. `2026-09-04T00:00:00.000Z`). |
-| `X-Public-API-Monthly-Limit` | Total requests allowed in the current calendar month. |
-| `X-Public-API-Monthly-Remaining` | Remaining requests available in the current month. |
-| `X-Public-API-Monthly-Reset` | UTC ISO timestamp when the monthly counter resets. |
+| `X-Public-API-Access-Mode` | Your access mode (`API_KEY`). |
+| `X-Public-API-Daily-Limit`, `X-Public-API-Monthly-Limit` | A very large number that means "no limit". |
+| `X-Public-API-Daily-Remaining`, `X-Public-API-Monthly-Remaining` | The same very large number. It doesn't go down as you make requests. |
+| `X-Public-API-Daily-Reset`, `X-Public-API-Monthly-Reset` | The start of the next day or month in UTC. Nothing is blocked before then. |
 
-### Sample Header Inspection
+### Sample response headers
 
 ```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 X-Public-API-Access-Mode: API_KEY
-X-Public-API-Daily-Limit: 10000
-X-Public-API-Daily-Remaining: 9845
+X-Public-API-Daily-Limit: 9007199254740991
+X-Public-API-Daily-Remaining: 9007199254740991
 X-Public-API-Daily-Reset: 2026-09-04T00:00:00.000Z
-X-Public-API-Monthly-Limit: 250000
-X-Public-API-Monthly-Remaining: 247890
+X-Public-API-Monthly-Limit: 9007199254740991
+X-Public-API-Monthly-Remaining: 9007199254740991
 X-Public-API-Monthly-Reset: 2026-10-01T00:00:00.000Z
 ```
 
 <Tip>
-  Inspect `X-Public-API-Daily-Remaining` in your client code to dynamically back off or cache responses when remaining requests run low.
+  Don't rely on the daily and monthly headers in new code. Handle `429` errors instead: wait, then retry. Cache responses on your server to make fewer requests.
 </Tip>
-

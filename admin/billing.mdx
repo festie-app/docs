@@ -16,12 +16,7 @@ description: "Compare festival plans, check usage, change your subscription, con
 | Programmes | 25 | 150 | 350 |
 | Users | 3 | 10 | 20 |
 | Storage | 100 MB | 512 MB | 2,048 MB |
-| Website page views per day | 100 | 10,000 | 10,000 |
-| Website page views per month | 1,000 | 100,000 | 100,000 |
-| Public API requests per day | 0 | 0 | 50,000 |
-| Public API requests per month | 0 | 0 | 500,000 |
-| Included WhatsApp messages per day | 0 | 0 | 0 |
-| Included WhatsApp messages per month | 0 | 0 | 0 |
+| Website page views | No daily or monthly limit | No daily or monthly limit | No daily or monthly limit |
 
 All three plans include these tools.
 
@@ -39,34 +34,58 @@ Basic and Pro are available for 3 months, 6 months or 1 year. See the current ra
 
 A new festival starts on a trial automatically. Each festival gets one trial, and you can't start it again after it ends. Choose Basic or Pro to continue. Only [festival owners](/admin/users-and-roles) can open the festival's billing settings. If you're an admin, ask an owner to check the plan.
 
-1. Open the festival and select **Settings → Plan**. Check the status, expiry date and **Plan Limits**.
-2. Open **Usage** and select **Recalculate** to refresh counts across the festival. Check distinct users, candidates, programmes, sub-fests and storage. Website and WhatsApp quotas appear where available.
-3. Select **Resources** to open shared data or **Storage** to see what takes up space. Hidden files still count.
+1. Open the festival and select **Settings → Billing**. Check the status, expiry date and the limits under **Usage**.
+2. Open **Usage** and select **Recalculate** to refresh counts across the festival. Check distinct users, candidates, programmes, sub-fests and storage. **WhatsApp credits** and **Website credits** show [your credits](#see-credits-used).
+3. Select **Resources** to open shared data or **Storage** to see what takes up space. Hidden files still count. Festie adds up the real size of all your files, then rounds the total up to the next MB.
 
 To free space, select **Clear** beside the file group and confirm with **Clear**. Clearing **Avatar originals** keeps cropped photos but limits future recropping. Clearing **Exports** removes finished files and leaves running exports alone. Save any files you need first.
+
+## See credits used
+
+Credits show how much you use WhatsApp, your website and the API. They're for information only. Festie doesn't charge for them or block anything because of them, even when you have 0 available.
+
+Only festival owners can see credits. Open **Settings → Billing** and find these cards under **Usage**.
+
+- **WhatsApp credits** — Each message WhatsApp accepts uses 1 credit. Login codes and messages about your Festie account, such as festival created or payment received, aren't counted.
+- **Website credits** — 100 page views use 1 credit.
+
+Each card shows the credits used and the credits in your plan. Below that, you see how many are **available**. If your plan sets no WhatsApp amount, the card shows **No limit**.
+
+Your plan's credits cover its whole term, for example 3 months. The count starts on the day your current plan started. It starts again when you change or renew your plan. Festie has converted your use from before credits existed automatically.
+
+WhatsApp messages, website page views and API requests have no daily or monthly limit. Your website stays online however many views it gets. It goes offline only if you have no active plan or your plan has no website allowance.
+
+You can also see **WhatsApp credits** in a sub-fest under [**Plugins → WhatsApp → Overview**](/admin/apps-and-plugins#check-message-activity). **API credits** are under [**Website → Developer**](/api/overview#see-api-credits-used).
 
 ## Increase a limit
 
 For example, if you're on Basic and need more candidate places for the same event, check the available add-ons before upgrading. Only Pro lets you add sub-fests.
 
-1. On an active Basic or Pro plan, open **Settings → Plan** and select **Add on**. Trial users need to upgrade first.
-2. Select a **+** increment for the limit you need. Compare **Base** with the extra amount. Use **Reset** to start over.
-3. In **Summary**, check the price and the **Ends on** date before [paying](#confirm-the-amount-and-pay).
+1. On an active Basic or Pro plan, open **Settings → Billing** and select **Add on**. Trial users need to upgrade first.
+2. In the **Add-ons** window, select the **+** button beside the limit you need. Select it again to add more. You see your current limit and the new one. Use **Reset** to undo the change.
+3. Check **Ends on** and **Total** before [paying](#confirm-the-amount-and-pay). If you continue with nothing added, you see **Choose at least one add-on.**
 
-Each increment has a monthly rate. You pay for the time left in your current plan, including any partial month. Your add-on ends when the plan expires.
+Each increment has a monthly rate. You pay for the time left in your current plan, including any partial month. Your add-on lasts until the plan ends. If you renew, it's [charged again](#upgrade-or-renew).
 
 ## Upgrade or renew
 
-1. Open **Settings → Plan** and choose the action for your plan.
+1. Open **Settings → Billing** and choose the action for your plan.
    - **Trial** — Select **Upgrade** for Basic or Pro, including after expiry.
-   - **Basic** — Select **Upgrade** for Pro. After expiry, you can also select **Renew** to keep Basic.
-   - **Pro** — Select **Renew** after expiry. Renewal uses the existing plan and billing cycle.
-2. If you're upgrading from Trial, choose a plan and a **Billing cycle** of **3 months**, **6 months** or **1 year**.
-3. Check the price in **Summary**, then [continue to payment](#confirm-the-amount-and-pay).
+   - **Basic** — Select **Upgrade** for Pro. Select **Renew** to keep Basic.
+   - **Pro** — Select **Renew**. Renewal uses the existing plan and billing cycle.
+2. If you selected **Upgrade**, choose **3 months**, **6 months** or **1 year** on the plan you want, then select **Continue**. The checkout page opens. If a Basic plan is still running, your current billing cycle is kept.
+3. If you're upgrading to Pro, you can add extra limits under **Pro add-ons**. Compare **Base** with the extra amount. Use **Reset** to start over.
+4. Check **Total**, then [continue to payment](#confirm-the-amount-and-pay). For a renewal, also check **Ends on**.
 
-When you renew, the new term starts on the day you pay online. If you pay manually, it starts on the day Festie confirms your payment.
+You can't buy a new plan at checkout while Basic or Pro is running. Festie opens **Settings → Billing** instead. Use **Renew**, **Upgrade** or **Add on** there.
 
-If you upgrade from an active Basic plan, your billing cycle and expiry date stay the same. Festie charges Pro's regular price for the time remaining and subtracts the unused portion of what you paid for Basic. Check **Ends on** in **Summary**. If your Basic plan has expired, upgrading starts a new term at the regular Pro price.
+If you renew before your plan ends, the new term starts when the current one ends. After it ends, the new term starts on the day you pay online, or the day Festie confirms your manual payment.
+
+Renewing keeps any extra users, programmes, candidates, sub-fests and storage you have on top of the standard plan. You pay for them for the full billing cycle, as well as the plan price. The **Renew** window shows the plan price under **Plan** and lists the extras with their price under **Add-ons**. You can't remove add-ons in this window.
+
+If you upgrade from an active Basic plan, your billing cycle and expiry date stay the same. Festie charges Pro's regular price for the time remaining and subtracts the unused portion of what you paid for Basic. If your Basic plan has expired, upgrading starts a new term at the regular Pro price.
+
+Extra limits you pick under **Pro add-ons** are charged and included in your Pro plan. If a Basic plan is still running, you pay for them for the time left. Otherwise you pay for the full billing cycle you chose.
 
 <Warning>
   Basic supports only one sub-fest. Activating Basic converts your festival to a standalone event. The sub-fest takes the festival name. Its web address uses the festival subdomain as the sub-fest identifier. Choose Pro if you need multiple sub-fests.
@@ -94,7 +113,7 @@ Festie decides for each festival whether you pay online or manually. You can't c
 
 ### Apply a coupon code
 
-1. Select **Apply coupon code**. At checkout, a window opens. In the **Upgrade**, **Add on** or **Renew** window, a small popup opens.
+1. Select **Apply coupon code**. At checkout, a window opens. In the **Add-ons** or **Renew** window, a small popup opens.
 2. Enter your code and select **Apply**.
 3. Look for **Applied:** followed by your code. Check **Coupon discount** in the price summary.
 
@@ -106,13 +125,17 @@ To use a different code, select **Change**. To take the code off, select **Remov
 2. Pay with a method the window offers, such as card or UPI.
 3. If the payment fails, you see an error message. Try again in the same window.
 4. Wait for Festie to verify the payment. Your plan then activates.
-5. Open **Settings → Payments** to [download the invoice](#download-an-invoice).
+5. Open **Settings → Billing** to [download the invoice](#download-an-invoice).
+
+If Festie can't make the invoice PDF, your payment still goes through and your plan still activates. To get the invoice later, open **Settings → Billing** and select **Invoice** under **Payments**.
+
+If your connection drops while Festie confirms the payment, you see **Payment received, but not confirmed yet. Don't pay again. Check Billing in a few minutes.** Don't pay a second time. Wait a few minutes, then check your plan in **Settings → Billing**.
 
 If you close the Razorpay window before paying, Festie doesn't charge you. If you close it or the payment fails, you can try again.
 
 After **Upgrade**, **Renew** or **Add on**, Billing may show a **Request pending** card that says **Payment not completed.** Your current subscription stays in place.
 
-- Select **Pay now** to open the change again. Check your selection and continue to payment.
+- Select **Pay now** to open the change again with the same choices and coupon. Check them and continue to payment.
 - Select **Cancel plan** to drop the change.
 
 ### Pay manually
@@ -142,7 +165,7 @@ Only one plan change can be pending at a time. Other plan actions may be hidden 
 
 The **Payments** list shows your manual and online payments together, newest first. Failed payment attempts aren't listed. The **Online mode** or **Manual mode** label shows how your festival pays now.
 
-1. Open **Settings → Payments** in the festival. Select **Invoice** for the payment.
+1. Open **Settings → Billing** in the festival. Select **Invoice** for the payment.
 2. An existing PDF opens directly. Otherwise Festie uses your saved billing address if it is complete.
 3. If Festie needs an address, the **Billing address** window opens. It's filled in from your festival address. If there's none, it uses your saved billing address.
 4. Check the details and add anything missing. See [fill in a billing address](#fill-in-a-billing-address).

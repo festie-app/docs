@@ -37,7 +37,7 @@ If you are running a self-hosted instance or custom environment, replace `public
 
   Direct API requests from frontend browser code (e.g. client-side JavaScript in `<script>` tags, inline HTML, or static browser applications) are **strictly not permitted**.
 
-  - Exposing your `X-API-Key` in client-side HTML or browser code leaks full control over your festival API quota.
+  - Exposing your `X-API-Key` in client-side HTML or browser code lets anyone copy it and make requests as your festival.
   - You must make all API requests from your own backend server, Node.js service, Next.js / Remix / Nuxt server route, or serverless function.
   - Your backend then securely serves sanitized data to your frontend templates or mobile applications.
 </Warning>
@@ -52,10 +52,10 @@ To get started with the Festie Developer API:
 
 <Steps>
   <Step title="Enable Developer API in Festival Settings">
-    Log in to the Festie admin portal, go to `Festival > Settings > API Keys`. Verify that your current subscription includes the Developer API feature.
+    Log in to the Festie admin portal, open **Website**, then select the **Developer** tab. Verify that your current subscription includes the Developer API feature.
   </Step>
   <Step title="Generate an API Key">
-    Click **Generate Key**, specify a descriptive label (such as `Backend-Server` or `Results-Sync-Cron`), and save the generated key securely.
+    Under **API Keys**, enter a **Name** (such as `Backend-Server` or `Results-Sync-Cron`) and click **Generate Key**. Copy the key and store it securely.
   </Step>
   <Step title="Set Up Your Server Environment">
     Add `FESTIE_API_KEY` to your backend server's environment variables (`.env`). Never commit this key to version control or expose it to client-side bundles.
@@ -135,9 +135,22 @@ Festie Public API uses standard HTTP response codes to communicate success and f
 | `403` | Forbidden | Your festival plan does not include the public API feature. |
 | `404` | Not Found | The requested candidate, programme, news item, or subfest was not found. |
 | `429` | Too Many Requests | Rate limit exceeded (per-minute requests threshold reached). |
-| `503` | Service Unavailable | Quota tracking service temporarily unavailable. |
+| `503` | Service Unavailable | The API is temporarily unavailable. Wait a moment, then try again. |
+
+## See API credits used
+
+API credits show how much you use the API. They're for information only. Festie doesn't charge for them or block anything because of them, even when you have 0 available. API requests have no daily or monthly limit. Only the [per-minute limit](/api/authentication#rate-limits) for each key applies.
+
+Only festival owners can see API credits, and your plan must include API access.
+
+1. Open **Website**, then select the **Developer** tab.
+2. Find the **API credits** card, above **API Keys**.
+
+The card shows the credits used and the credits in your plan. Below that, you see how many are **available**, or **No limit** if your plan sets no amount. The count covers the whole festival and starts on the day your current plan started. It starts again when you change or renew your plan.
+
+About 100 standard calls use 1 credit. Light requests use less. Long lists and requests for the whole festival use more. Refused calls and server errors are free.
 
 <Tip>
-  Next, check out [Authentication & Rate Limits](/api/authentication) to learn how to create your API key and handle rate limit headers.
+  Next, check out [Authentication & Rate Limits](/api/authentication) to learn how to create your API key and handle the per-minute limit.
 </Tip>
 

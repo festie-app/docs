@@ -3,7 +3,7 @@ title: "Apps and plugins"
 description: "Connect apps, review access, disconnect integrations and manage WhatsApp notifications."
 ---
 
-Open **Apps** in your festival. The **Apps** tab lists connected and available apps together. Festival owners also see **Plugins**, where they can turn on WhatsApp for the festival.
+Open **Apps** in your festival. The page shows the banner first, then **Connected apps** when something is connected, then **Festie Apps** with the other apps. Festival owners also see **Plugins**, where they can turn on WhatsApp for the festival.
 
 ## Find an app or plugin
 
@@ -28,7 +28,7 @@ You can start the Festie connection from inside each app.
 
 You need permission to view apps. An owner or someone with permission to manage apps must authorize the connection.
 
-1. Open **Apps** → **Apps** and look under **Available now**. Click **Open app**. In the new tab, start the connection from the app.
+1. Open **Apps** → **Apps** and look under **Festie Apps**. Click **Open app**. In the new tab, start the connection from the app.
 2. On **Connect with Festie**, confirm the app name, what it can read and where it will take you after authorization.
 3. Choose **Festival** and select at least one entry under **Fests**. Give the app access only to the events it needs.
 4. Click **Authorize** with the app name, or **Cancel** to return without authorizing. Check **Connected** when you return to Festie.
@@ -37,7 +37,7 @@ For an invalid connection request, restart from the app. If you see **No festiva
 
 ## Change access or disconnect
 
-1. Under **Connected**, click **View access**. An app can have several connections. Expand the one you intend to change.
+1. Under **Connected apps**, click **View access**. An app can have several connections. Expand the one you intend to change.
 2. Under **Fests with access**, change the selection and click **Save**. Keep at least one fest. **Select all** grants access to the whole list.
 3. If updates stopped and you see **Webhooks paused**, choose **Resume webhooks** to resume delivery to the app.
 4. To end a connection, choose **Revoke** → **Confirm revoke**. That connection loses access immediately. Check other connections separately. To use a **Revoked** connection again, start a new authorization from the app.
@@ -88,7 +88,11 @@ If your sub-fest is linked to others through **Settings → Syncing rules** at t
 
 ## Check message activity
 
-For one sub-fest, open **Plugins → WhatsApp → Overview**. For the whole festival, the owner can open **Apps → Plugins** and click **View analytics** on the **WhatsApp** card. The **WhatsApp analytics** page opens with festival activity and daily and monthly plan usage.
+For one sub-fest, open **Plugins → WhatsApp → Overview**. For the whole festival, the owner can open **Apps → Plugins** and click **View analytics** on the **WhatsApp** card. The **WhatsApp analytics** page opens with activity for the whole festival.
+
+Festival owners see a **WhatsApp credits** card on both pages. It shows the credits used, the credits in the plan and how many are available. It covers the whole festival since the current plan started, even when you open it from a sub-fest. Credits are for information only. Festie doesn't charge for them, and messages have no daily or monthly limit. [See how credits are counted](/admin/billing#see-credits-used).
+
+Other admins with WhatsApp access see only the message activity. Its **Credits** figure covers that sub-fest and the days you choose.
 
 Choose **7 days**, **30 days** or **90 days**. The chart groups messages by day in UTC and excludes sign-in codes.
 
@@ -97,8 +101,8 @@ Choose **7 days**, **30 days** or **90 days**. The chart groups messages by day 
 | **Sent** | The provider accepted the message. Delivery and read status are unconfirmed. |
 | **Failed** | The send failed. Check **Failures and skips** for the reason. |
 | **Pending** | The message is waiting for a send outcome. |
-| **Skipped** | Festie skipped the send, for example because the festival reached its quota. |
-| **Credits** | The number of message credits used. |
+| **Skipped** | Festie skipped the send, for example because Festie's overall messaging capacity for the month was used up. Check **Failures and skips** for the reason. |
+| **Credits** | The number of message credits used in the days you chose. |
 
 Use **Notification types** to see which updates account for the activity. Festival totals may exceed the sum of the sub-fests. **Subfests and website** also includes website posters and older messages marked **Unassigned**.
 
